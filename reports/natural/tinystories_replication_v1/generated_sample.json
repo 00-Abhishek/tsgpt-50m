@@ -1,0 +1,35 @@
+{
+  "checkpoint_step": 6103,
+  "temperature": 0.8,
+  "top_p": 0.9,
+  "top_k": null,
+  "max_new_tokens": 200,
+  "repetition_penalty": 1.0,
+  "samples": [
+    {
+      "prompt": "One day, a little fox found a red box under a tree.",
+      "seed": 42,
+      "completion": " He was very excited and wanted to open it. He hopped inside and saw a small box. He wanted to open it. He grabbed the box and opened it. Inside was a big box with a lot of toys inside.\n\nThe fox opened the box and ran inside. He found a new toy car. He said, \"Wow, look what I found! Let's play with it!\" He gave the car to the bear and the bear said, \"I'm so happy!\" They played with the toys and had lots of fun.\n\nThe fox was very happy. He hugged the bear and thanked the bear. From that day on, the bear and the bear became good friends. They played together every day. The bear and the bear were very happy. They learned that sharing is fun and that it is important to share and be kind."
+    },
+    {
+      "prompt": "Lily wanted to help her friend, but she had lost her shoes.",
+      "seed": 43,
+      "completion": " She asked her mom, \"Mom, can I help you?\"\n\nHer mom smiled and said, \"Of course, sweetie. I will help you find your shoes.\"\n\nLily and her mom went to the store to buy the shoes. Lily saw her shoes and thought they looked like fun. She asked her mom, \"Can I see your shoes?\" Her mom said, \"Sure, but you have to wash your shoes first.\"\n\nLily was happy. She said, \"Thank you, mom. I'm proud of you.\" She put on her shoes and went back to her mom. Her mom said, \"You are welcome, Lily. You're a good friend.\" Lily smiled and said, \"I love you too, mom.\""
+    },
+    {
+      "prompt": "Tom planted a seed and waited for it to grow.",
+      "seed": 44,
+      "completion": " He saw a hole in the ground and he thought it would be a good place to grow.\n\nOne day, Tom found a big seed in the ground. He tried to plant it, but it was too heavy for him. He tried and tried, but it was too heavy for him. He was too small for him.\n\nTom had an idea. He decided to bury the seed in the dirt and look for it. He made a hole and put the seed in it. He watered it for a long time. He waited for the seed to grow.\n\nBut then he heard a loud noise. It was the seed. It was bigger than Tom. Tom was scared. He wanted to eat the seed, but he did not want to lose it.\n\nHe climbed on a tree and reached the top. He saw a big cloud. The cloud was not there. It was a snake. It was very big and very big. It had sharp teeth and claws."
+    },
+    {
+      "prompt": "The small boat was stuck beside the river.",
+      "seed": 45,
+      "completion": " He wanted to escape, so he decided to go in the river. He walked and walked until he saw a friendly fish. The fish was scared, so he started to run away. But the fish had to stay too fast. He kept walking and eventually he reached the river. He was very surprised.\n\nSuddenly, he saw something in the water. It was a frog! The frog was very friendly and he said, \"Hello! What are you doing here?\" The fish was very friendly and said, \"I am going to help you! I'm going to escape!\"\n\nThe fish replied, \"No! I'm too far away!\" The little fish was very sad and scared. But then he remembered the lesson he had not been so shy. He said, \"I'm here to help you find you, and you will find your way back home.\" The fish was very happy and thanked the frog for being so brave."
+    },
+    {
+      "prompt": "\"Why is the moon so bright?\" asked the little rabbit.",
+      "seed": 46,
+      "completion": "\n\n\"It looks like the moon, but it looks very pretty,\" said the rabbit.\n\n\"I know, but it's not the moon. It is very pretty,\" said the rabbit.\n\n\"Can we get it?\" asked the rabbit.\n\n\"Yes, we can,\" said the rabbit.\n\n\"Let's put it in a box,\" said the rabbit.\n\nThey took the box and carried it to the ground. The rabbit saw the box and the rabbit. It had a red hat and a pink dress.\n\n\"This is our castle!\" said the rabbit.\n\n\"No, you can't,\" said the rabbit. \"We have it. It is for the moon.\"\n\n\"Can we take it?\" asked the rabbit.\n\nThe rabbit did not know what to say.\n\n\"No, I don't want it,\" said the rabbit.\n\n\"But it's not fair. You have to share it"
+    }
+  ]
+}

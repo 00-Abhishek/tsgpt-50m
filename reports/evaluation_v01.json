@@ -1,0 +1,11 @@
+{
+    "model": "YouTubeGPT-v0.1",
+    "parameters": 13891584,
+    "checkpoint_step": 5000,
+    "validation_tokens_available": 2059780,
+    "evaluated_tokens": 2059776,
+    "validation_loss": 4.017557042112642,
+    "perplexity": 55.56519644901745,
+    "evaluation_seconds": 3.608405800001492,
+    "evaluation_tokens_per_second": 570827.150316394
+}

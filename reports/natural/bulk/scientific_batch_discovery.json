@@ -1,0 +1,74 @@
+﻿[
+    {
+        "requested_repository":  "openstax/osbooks-astronomy",
+        "repository":  "openstax/osbooks-astronomy",
+        "available":  true,
+        "revision":  "dff6acf8df597ceda73985308f838ed38417a606",
+        "tree_sha":  "7501863a09e8248a49dbb4022adc52d48c71b372",
+        "default_branch":  "main",
+        "size_kib":  193781,
+        "declared_license":  "NOASSERTION",
+        "url":  "https://github.com/openstax/osbooks-astronomy",
+        "license_approval":  "pending",
+        "content_approval":  "pending",
+        "training_ready":  false
+    },
+    {
+        "requested_repository":  "openstax/osbooks-biology-bundle",
+        "repository":  "openstax/osbooks-biology-bundle",
+        "available":  true,
+        "revision":  "bc1be223bd23a00cc68efb6195dc183f4e1e228a",
+        "tree_sha":  "4beff72591b8847ae483cfd128d7449fa678672f",
+        "default_branch":  "main",
+        "size_kib":  736186,
+        "declared_license":  "NOASSERTION",
+        "url":  "https://github.com/openstax/osbooks-biology-bundle",
+        "license_approval":  "pending",
+        "content_approval":  "pending",
+        "training_ready":  false
+    },
+    {
+        "requested_repository":  "openstax/osbooks-chemistry-bundle",
+        "repository":  "openstax/osbooks-chemistry-bundle",
+        "available":  true,
+        "revision":  "78b742a7fed1379705c5d882cee1ebfab7f58dc9",
+        "tree_sha":  "a6695b81059fa3b3258e58f7d4a33d71c9d0879e",
+        "default_branch":  "main",
+        "size_kib":  313790,
+        "declared_license":  "NOASSERTION",
+        "url":  "https://github.com/openstax/osbooks-chemistry-bundle",
+        "license_approval":  "pending",
+        "content_approval":  "pending",
+        "training_ready":  false
+    },
+    {
+        "requested_repository":  "openstax/osbooks-statistics-bundle",
+        "available":  false,
+        "error":  "The remote server returned an error: (404) Not Found.",
+        "training_ready":  false
+    },
+    {
+        "requested_repository":  "openstax/osbooks-concepts-of-biology",
+        "available":  false,
+        "error":  "The remote server returned an error: (404) Not Found.",
+        "training_ready":  false
+    },
+    {
+        "requested_repository":  "openstax/osbooks-physical-science",
+        "available":  false,
+        "error":  "The remote server returned an error: (404) Not Found.",
+        "training_ready":  false
+    },
+    {
+        "requested_repository":  "openstax/osbooks-environmental-science",
+        "available":  false,
+        "error":  "The remote server returned an error: (404) Not Found.",
+        "training_ready":  false
+    },
+    {
+        "requested_repository":  "openstax/osbooks-introduction-to-computer-science",
+        "available":  false,
+        "error":  "The remote server returned an error: (404) Not Found.",
+        "training_ready":  false
+    }
+]

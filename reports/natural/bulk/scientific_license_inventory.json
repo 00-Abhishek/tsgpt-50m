@@ -1,0 +1,89 @@
+﻿[
+    {
+        "repository":  "openstax/osbooks-astronomy",
+        "revision":  "dff6acf8df597ceda73985308f838ed38417a606",
+        "inventory_complete":  true,
+        "license_files":  [
+                              {
+                                  "path":  "LICENSE",
+                                  "size":  21442,
+                                  "sha":  "8395ca56cf8994cdd95c507d0efc74e655b404e2"
+                              }
+                          ],
+        "collection_files":  [
+                                 {
+                                     "path":  "collections/astronomy-2e.collection.xml",
+                                     "size":  12929,
+                                     "sha":  "be7f4b2036a968e1318ed47b5a6f40f7368b379d"
+                                 }
+                             ],
+        "module_count":  199,
+        "module_bytes":  4683597,
+        "license_approval":  "pending",
+        "content_approval":  "pending",
+        "training_ready":  false
+    },
+    {
+        "repository":  "openstax/osbooks-biology-bundle",
+        "revision":  "bc1be223bd23a00cc68efb6195dc183f4e1e228a",
+        "inventory_complete":  true,
+        "license_files":  [
+                              {
+                                  "path":  "LICENSE",
+                                  "size":  21442,
+                                  "sha":  "8395ca56cf8994cdd95c507d0efc74e655b404e2"
+                              }
+                          ],
+        "collection_files":  [
+                                 {
+                                     "path":  "collections/biology-2e.collection.xml",
+                                     "size":  20613,
+                                     "sha":  "3179026af88d65e6bde3ae9cb66aed10bfb5fcce"
+                                 },
+                                 {
+                                     "path":  "collections/biology-ap-courses-2e.collection.xml",
+                                     "size":  17134,
+                                     "sha":  "a3e48bc4bd561f2e7d3fc92c1a46d085292dae6b"
+                                 },
+                                 {
+                                     "path":  "collections/concepts-biology.collection.xml",
+                                     "size":  9659,
+                                     "sha":  "a7fec20b11a387dfb45202b1b4d37ceb746af217"
+                                 }
+                             ],
+        "module_count":  574,
+        "module_bytes":  15151888,
+        "license_approval":  "pending",
+        "content_approval":  "pending",
+        "training_ready":  false
+    },
+    {
+        "repository":  "openstax/osbooks-chemistry-bundle",
+        "revision":  "78b742a7fed1379705c5d882cee1ebfab7f58dc9",
+        "inventory_complete":  true,
+        "license_files":  [
+                              {
+                                  "path":  "LICENSE",
+                                  "size":  21442,
+                                  "sha":  "8395ca56cf8994cdd95c507d0efc74e655b404e2"
+                              }
+                          ],
+        "collection_files":  [
+                                 {
+                                     "path":  "collections/chemistry-2e.collection.xml",
+                                     "size":  14762,
+                                     "sha":  "bbe4193d87366b87b19777fe1bea992af97bd844"
+                                 },
+                                 {
+                                     "path":  "collections/chemistry-atoms-first-2e.collection.xml",
+                                     "size":  14778,
+                                     "sha":  "143c45344afdc36c90c8cd8ca2fee6af5ac961fb"
+                                 }
+                             ],
+        "module_count":  176,
+        "module_bytes":  9143961,
+        "license_approval":  "pending",
+        "content_approval":  "pending",
+        "training_ready":  false
+    }
+]

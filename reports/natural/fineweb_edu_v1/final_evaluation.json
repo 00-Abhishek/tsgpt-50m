@@ -1,0 +1,56 @@
+{
+  "step": 15265,
+  "checkpoint": "latest.pt",
+  "fineweb_validation": {
+    "split": "validation",
+    "targets": 976299,
+    "loss": 3.3126090072252654,
+    "perplexity": 27.456666747395246,
+    "elapsed_seconds": 8.7803
+  },
+  "alice": {
+    "split": "human",
+    "targets": 40891,
+    "loss": 3.4834164595213877,
+    "perplexity": 32.57080905644534,
+    "elapsed_seconds": 0.3446,
+    "contamination": "10/200 normalized sampled windows matched training; not a clean holdout"
+  },
+  "holdout_clean_v1": {
+    "sha256": "8eea045ab7213b9bddedb6a0ec3c7bc844a8f10565664598522b8229f74b8253",
+    "loss": 3.857731786576329,
+    "perplexity": 47.35781182913893,
+    "parts": [
+      {
+        "source": "python314",
+        "targets": 13638,
+        "loss_sum": 52152.983154296875,
+        "loss": 3.824093206796955,
+        "perplexity": 45.79125833234836
+      },
+      {
+        "source": "pandas30",
+        "targets": 12687,
+        "loss_sum": 48668.724609375,
+        "loss": 3.8361097666410497,
+        "perplexity": 46.34483108730056
+      },
+      {
+        "source": "scipy116",
+        "targets": 2446,
+        "loss_sum": 10243.755126953125,
+        "loss": 4.187962030643142,
+        "perplexity": 65.88837554934528
+      },
+      {
+        "source": "python315",
+        "targets": 13824,
+        "loss_sum": 53254.62255859375,
+        "loss": 3.8523309142501265,
+        "perplexity": 47.10272779201409
+      }
+    ],
+    "precision": "BF16 forward, FP32 cross entropy",
+    "method": "all targets, nonoverlapping contexts, reset per source, one EOT per source"
+  }
+}

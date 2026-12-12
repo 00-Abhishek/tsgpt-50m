@@ -1,0 +1,10 @@
+{
+  "split": "human",
+  "targets": 49460,
+  "loss": 6.90190367739161,
+  "perplexity": 994.1654856845056,
+  "elapsed_seconds": 0.6149,
+  "scope": "Human-authored Alice heldout; out-of-distribution, not comparable to TinyStories in-distribution validation",
+  "training_wall_seconds": 660.624,
+  "training_tokens_per_second": 151359.24822591973
+}

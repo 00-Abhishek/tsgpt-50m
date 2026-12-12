@@ -1,0 +1,107 @@
+{
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.5",
+  "seed": 42,
+  "synthetic_test_only": true,
+  "training_ready": false,
+  "environment": {
+    "datasketch": "2.0.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "configuration": {
+    "project": "YouTubeGPT",
+    "version": "v0.2",
+    "phase": "2.5",
+    "seed": 42,
+    "algorithm": {
+      "name": "minhash_lsh",
+      "shingle_size": 5,
+      "num_perm": 128,
+      "lsh_threshold": 0.75,
+      "jaccard_threshold": 0.85,
+      "verify_exact_similarity": true
+    },
+    "normalization": {
+      "casefold": true,
+      "normalize_whitespace": true,
+      "preserve_original_text": true
+    },
+    "execution": {
+      "device": "cpu",
+      "deterministic_order": true,
+      "allow_overwrite": false
+    },
+    "retention": {
+      "strategy": "first_unique_document",
+      "preserve_source_provenance": true
+    },
+    "policy": {
+      "synthetic_test_only": true,
+      "allow_unapproved_corpus": false,
+      "allow_training_promotion": false
+    },
+    "reporting": {
+      "save_statistics": true,
+      "save_manifest": true,
+      "include_raw_text": false
+    }
+  },
+  "config_sha256": "dc88180b36f7d81ed3bf49a198aa051f1eab9c95abf4e4a90b5fe061c8997335",
+  "engine_sha256": "7c3992b8683984681ab79772488c856135a8d1244176abfb4f4ca53dbd6acd5e",
+  "benchmark_sha256": "109cfe60da96cdad7ac4f2a4f18a1e58e4fab5f04952127e63d6f213be00ac31",
+  "dataset": {
+    "documents": 5000,
+    "words_per_document": 1000,
+    "expected_counts": {
+      "retained": 3500,
+      "exact_duplicate": 750,
+      "near_duplicate": 750
+    },
+    "minimum_near_similarity": 0.904397705544933,
+    "maximum_near_similarity": 0.9246376811594202,
+    "mean_near_similarity": 0.9063816040514853
+  },
+  "accuracy": {
+    "classification_accuracy": 0.9984,
+    "precision": 1.0,
+    "recall": 0.9946666666666667,
+    "f1": 0.9973262032085561,
+    "exact_duplicate_recall": 1.0,
+    "near_duplicate_recall": 0.9893333333333333,
+    "correct_duplicate_sources": 1492,
+    "source_accuracy_among_detected": 1.0,
+    "true_positive": 1492,
+    "false_positive": 0,
+    "true_negative": 3500,
+    "false_negative": 8,
+    "confusion": {
+      "retained -> retained": 3500,
+      "exact_duplicate -> exact_duplicate": 750,
+      "near_duplicate -> near_duplicate": 742,
+      "near_duplicate -> retained": 8
+    }
+  },
+  "performance": {
+    "processing_seconds": 6.609,
+    "documents_per_second": 756.59,
+    "baseline_memory_mib": 74.34,
+    "initial_memory_mib": 171.13,
+    "peak_sampled_memory_mib": 816.73,
+    "additional_memory_mib": 645.6
+  },
+  "engine_statistics": {
+    "processed": 5000,
+    "retained": 3508,
+    "exact_duplicates": 750,
+    "near_duplicates": 742,
+    "lsh_candidates": 742,
+    "exact_comparisons": 742,
+    "retention_ratio": 0.7016,
+    "duplicate_ratio": 0.2984,
+    "document_conservation": true,
+    "synthetic_test_only": true,
+    "training_ready": false
+  }
+}

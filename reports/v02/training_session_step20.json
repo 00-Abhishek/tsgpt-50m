@@ -1,0 +1,48 @@
+{
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.10",
+  "status": "paused",
+  "synthetic_test_only": true,
+  "training_ready": false,
+  "parameters": 40604800,
+  "resumed": false,
+  "session_start_step": 0,
+  "completed_steps": 20,
+  "session_updates": 20,
+  "session_tokens": 655360,
+  "total_token_exposures": 655360,
+  "initial_session_validation_loss": 7.303128814697265,
+  "final_validation_loss": 1.5069816768169404,
+  "best_validation_loss": 1.5069816768169404,
+  "best_perplexity": 4.513088256964953,
+  "validation_history": [
+    {
+      "step": 20,
+      "validation_loss": 1.5069816768169404,
+      "perplexity": 4.513088256964953
+    }
+  ],
+  "compute_seconds": 7.071968600000218,
+  "session_seconds": 9.512592699999914,
+  "mean_training_tokens_per_second": 92670.09471732946,
+  "peak_allocated_mib": 1534.08642578125,
+  "peak_reserved_mib": 1636.0,
+  "fingerprints": {
+    "configs\\v02\\train_config.json": "8459128430468cf245fd57ca90eb85c56f25d25f6abf485d3b31438084e2e3bc",
+    "train_v02.py": "9233ddc541f442f23d1588e13974e08e4bdc02a815682e33dee2c3ecb9d337d0",
+    "reports\\v02\\token_preparation.json": "33ee08e097f1132a578fa5e2eaeca415a60ffc6d63161b26b96cbd4423b54efc",
+    "tokenizer\\v02\\synthetic\\tokenizer.json": "dea1d2ec5df35b2051c6bdae4a0b7aa519369a2040d788db8d6ce7595726bfc0",
+    "data\\v02\\processed\\synthetic_tokens\\train.bin": "b85d9b30b0d450a9ad2e389d2a8e044bf27583fb3e9b0d0a54bfa09997233f94",
+    "data\\v02\\processed\\synthetic_tokens\\validation.bin": "f014836c30c9b51428f121001e0dc44917092c971dd74678f7d3303a948c98d6",
+    "model\\v02\\__init__.py": "3fa49735eb094a8bae0c69b530e667e3bf28627035c4b8aa22a9664691e2a9ea",
+    "model\\v02\\attention.py": "e6a4a9e0362a6a4f0493c833d0f74826c4644cee756a7a8e30c32c111cbdad25",
+    "model\\v02\\config.py": "7cdf933d6e17daa7ab55ad8fe7c32162e51e972b909f042a912ec7923c428a85",
+    "model\\v02\\gpt.py": "98e5746ec85c2e26df9e1100d8d4bbc49e146de239909148e3d91a5d9e533d34",
+    "model\\v02\\transformer.py": "067927b9238578330312cf848b6d2cb0736a8402500d00d92b7eb7c62726b901",
+    "training\\v02\\__init__.py": "1d7862968e3b222b66f55a8dad44c99b73d9d949441a3d2b3ffc984fa91fda52",
+    "training\\v02\\checkpoint.py": "d01217ba291a6ef2c3eeed6fb5b4018e55bc61b6eb3b6eee3a72ce06e8e3e2c5",
+    "training\\v02\\data_loader.py": "f50ec44dc3c960221d6ce261f85be0e05aa8f8cce0c6a3de43a84ac0c225c121",
+    "training\\v02\\scheduler.py": "6b6d7be769271c2c9815073e60a31f21caa9d125fb79c576a187a2511d4c41f9"
+  }
+}

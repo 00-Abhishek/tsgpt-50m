@@ -1,0 +1,42 @@
+{
+    "project": "YouTubeGPT",
+    "phase": "3.2.1",
+    "seed": 42,
+    "target_corpus_tokens": 50000000,
+    "sources": [
+        {
+            "id": "python_education",
+            "name": "Python educational documentation",
+            "publisher": "Python Software Foundation",
+            "repository": "https://github.com/python/cpython",
+            "revision": "v3.13.0",
+            "license": "PSF-2.0",
+            "license_url": "https://docs.python.org/3.13/license.html",
+            "license_verified": true,
+            "preserve_copyright": true,
+            "content_scope": [
+                "introductory_programming",
+                "data_structures",
+                "functions",
+                "classes",
+                "mathematics"
+            ],
+            "content_approval": "pending",
+            "enabled": false
+        }
+    ],
+    "processing": {
+        "preserve_paragraphs": true,
+        "preserve_punctuation": true,
+        "preserve_case": true,
+        "preserve_code_indentation": true,
+        "preserve_provenance": true,
+        "remove_navigation": true,
+        "exact_deduplication": true
+    },
+    "policy": {
+        "allow_unapproved_training": false,
+        "require_content_approval": true,
+        "require_privacy_screening": true
+    }
+}

@@ -1,0 +1,126 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.4.3",
+  "sample_size_per_source": 500,
+  "input_sha256": "2098ddc304af962a38aaac800d52eac7363a5e35be38a590e013d6c69a65c78d",
+  "sources": [
+    {
+      "dataset": "common-pile/libretexts_filtered",
+      "revision": "70388bca52b4a93515e14b1d56618fd7944988fd",
+      "statistics": {
+        "sampled_records": 500,
+        "nonempty_text_records": 500,
+        "total_characters": 4488106,
+        "total_words": 757019,
+        "records_with_id": 500
+      },
+      "record_fields": {
+        "added": 500,
+        "created": 500,
+        "id": 500,
+        "metadata": 500,
+        "source": 500,
+        "text": 500
+      },
+      "metadata_fields": {
+        "author": 500,
+        "book_url": 500,
+        "license": 500,
+        "provenance": 500,
+        "title": 500,
+        "url": 500
+      },
+      "metadata_types": {
+        "dict": 500
+      },
+      "license_distribution": {
+        "unrecognized": 500
+      },
+      "mean_characters": 8976.212,
+      "sample_method": "stream_prefix",
+      "training_ready": false
+    },
+    {
+      "dataset": "common-pile/pressbooks_filtered",
+      "revision": "1a1d3b50d77f834370f8eb4c0d174668dd1676bb",
+      "statistics": {
+        "sampled_records": 500,
+        "nonempty_text_records": 499,
+        "total_characters": 1208729,
+        "total_words": 195246,
+        "records_with_id": 500,
+        "missing_text_records": 1
+      },
+      "record_fields": {
+        "added": 500,
+        "created": 500,
+        "id": 500,
+        "metadata": 500,
+        "source": 500,
+        "text": 500
+      },
+      "metadata_fields": {
+        "author": 500,
+        "book_url": 500,
+        "institution": 500,
+        "license": 500,
+        "provenance": 500,
+        "subject": 500,
+        "title": 500,
+        "url": 500
+      },
+      "metadata_types": {
+        "dict": 500
+      },
+      "license_distribution": {
+        "unrecognized": 493,
+        "public domain": 7
+      },
+      "mean_characters": 2417.458,
+      "sample_method": "stream_prefix",
+      "training_ready": false
+    },
+    {
+      "dataset": "common-pile/oercommons_filtered",
+      "revision": "506b6159dadcbc0dc67611cea024eedb04232fb2",
+      "statistics": {
+        "sampled_records": 500,
+        "nonempty_text_records": 500,
+        "total_characters": 2118816,
+        "total_words": 340209,
+        "records_with_id": 500
+      },
+      "record_fields": {
+        "added": 500,
+        "created": 500,
+        "id": 500,
+        "metadata": 500,
+        "source": 500,
+        "text": 500
+      },
+      "metadata_fields": {
+        "author": 500,
+        "license": 500,
+        "provenance": 500,
+        "title": 500,
+        "url": 500
+      },
+      "metadata_types": {
+        "dict": 500
+      },
+      "license_distribution": {
+        "public domain": 208,
+        "unrecognized": 292
+      },
+      "mean_characters": 4237.632,
+      "sample_method": "stream_prefix",
+      "training_ready": false
+    }
+  ],
+  "total_records_sampled": 1500,
+  "elapsed_seconds": 22.354110300000684,
+  "document_text_exported": false,
+  "license_approval": "pending",
+  "content_approval": "pending",
+  "training_ready": false
+}

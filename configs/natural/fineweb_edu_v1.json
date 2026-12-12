@@ -1,0 +1,66 @@
+{
+  "project": "YouTubeGPT",
+  "experiment": "fineweb_edu_v1",
+  "seed": 42,
+  "dataset": {
+    "input": "data/natural/fineweb_edu_v1/acquisition.json",
+    "output_directory": "data/natural/fineweb_edu_v1",
+    "repository": "HuggingFaceFW/fineweb-edu",
+    "config": "sample-10BT",
+    "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+    "split_rule": "int(SHA256(UTF8(doc_id)),16)%1000; 0 validation; otherwise train"
+  },
+  "tokenizer": {
+    "type": "byte_level_bpe",
+    "vocab_size": 16384,
+    "min_frequency": 2,
+    "output_directory": "tokenizer/natural/fineweb_edu_v1",
+    "special_tokens": [
+      "<pad>",
+      "<unk>",
+      "<bos>",
+      "<eos>",
+      "<|endoftext|>"
+    ]
+  },
+  "model": {
+    "vocab_size": 16384,
+    "block_size": 512,
+    "n_layer": 8,
+    "n_head": 10,
+    "n_embd": 640,
+    "dropout": 0.0,
+    "bias": true
+  },
+  "training": {
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "micro_batch_size": 4,
+    "gradient_accumulation_steps": 32,
+    "learning_rate": 0.0006,
+    "min_learning_rate": 6e-05,
+    "weight_decay": 0.1,
+    "gradient_clip": 1.0,
+    "max_steps": 0,
+    "warmup_steps": 500,
+    "eval_interval": 500,
+    "checkpoint_interval": 1000,
+    "early_stopping_patience": 100000,
+    "human_eval_interval": 2000,
+    "torch_compile": false,
+    "compile_reason": "Native Windows eager CUDA is the existing stable path; no compile stability evidence in this environment."
+  },
+  "synthetic": false,
+  "budget": {
+    "max_token_passes": 1,
+    "target_training_tokens": 1000000000,
+    "fallback_training_tokens": 600000000,
+    "tokenizer_sample_reference_tokens": 200000000
+  },
+  "isolated_paths": {
+    "checkpoints": "checkpoints/natural/fineweb_edu_v1",
+    "reports": "reports/natural/fineweb_edu_v1",
+    "logs": "logs/natural/fineweb_edu_v1"
+  },
+  "actual_parameter_count": 50202880
+}

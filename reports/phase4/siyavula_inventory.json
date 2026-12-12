@@ -1,0 +1,1638 @@
+{
+  "repository": "Siyavula/siyavula-books",
+  "revision": "a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c",
+  "default_branch": "master",
+  "declared_license": "NOASSERTION",
+  "description": "This repository contains the source code from which we compile the Siyavula Everything* Series books. ",
+  "extensions": {
+    "(none)": 29,
+    ".tex": 263,
+    ".jpg": 278,
+    ".py": 6,
+    ".sh": 10,
+    ".pdf": 17,
+    ".eps": 264,
+    ".sty": 9,
+    ".png": 158,
+    ".lipson": 2,
+    ".pro": 1,
+    ".zip": 1,
+    ".dtx": 1,
+    ".ins": 1,
+    ".md": 1,
+    ".txt": 1
+  },
+  "directories": {
+    "CAPS": 178,
+    "NCS": 85,
+    "README.md": 1,
+    "license.txt": 1
+  },
+  "candidate_files": 265,
+  "candidate_bytes": 12836167,
+  "license_files": [
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_20-chapterGNUFreeDocumentationLicenselabelfdl.tex",
+      "bytes": 21440,
+      "sha": "6e5c7743eafa000fde512085b774ff7bc560a62f"
+    },
+    {
+      "path": "license.txt",
+      "bytes": 19466,
+      "sha": "1d658d6d37633decaec4382fcc8a2c05ac21bdf9"
+    }
+  ],
+  "files": [
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/EverythingMathsTitlePages.tex",
+      "extension": ".tex",
+      "bytes": 7622,
+      "sha": "c9219a8ba0eea0fa9aa5a4c07ba57714c0115ce8"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-AlgebraicExpressions.tex",
+      "extension": ".tex",
+      "bytes": 72972,
+      "sha": "0625b6b1317f10eea1e3edb1a961c12202555d22"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-AnalyticalGeometry.tex",
+      "extension": ".tex",
+      "bytes": 54331,
+      "sha": "55bff68361dcab324f2e98094cfea40679d2a6a8"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-AverageGradient.tex",
+      "extension": ".tex",
+      "bytes": 26791,
+      "sha": "7249237199fff28e1ed923e0b25d4a35125e7460"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-EquationsandInequalities.tex",
+      "extension": ".tex",
+      "bytes": 56115,
+      "sha": "a29193a1fb447d2884cc01cd937447c49693b31a"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-EstimatingSurds.tex",
+      "extension": ".tex",
+      "bytes": 14043,
+      "sha": "cb2a13c0cbd0aea8eb7e07e66cd42d168654e43c"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-ExerciseSolutions.tex",
+      "extension": ".tex",
+      "bytes": 152912,
+      "sha": "16e6177ef0ce8979213b4891bc1998817cec414d"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-Exponentials.tex",
+      "extension": ".tex",
+      "bytes": 18246,
+      "sha": "7ab6ebcad93e8eea688bd595d1e5b48ba0b5a88a"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-Finance.tex",
+      "extension": ".tex",
+      "bytes": 35271,
+      "sha": "1afca13be84b1327a4c12891a2ed4ece753fc1ff"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-FunctionsAndGraphs.tex",
+      "extension": ".tex",
+      "bytes": 157768,
+      "sha": "a86c89a2f8338f23c9f5dd95a476f0bf74e849ef"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-FunctionsAndGraphsAfrNEW.tex",
+      "extension": ".tex",
+      "bytes": 148032,
+      "sha": "0ce3823c23f680c07db3a64c18e807f704a8258e"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-Geometry.tex",
+      "extension": ".tex",
+      "bytes": 194411,
+      "sha": "7be15fd68c09073b19127c09d73da54e36ad039c"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-GeometryBasics.tex",
+      "extension": ".tex",
+      "bytes": 42742,
+      "sha": "309a039859204c5300d5c1fd98f8986db300993a"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-IrrationalNumbersAndRounding.tex",
+      "extension": ".tex",
+      "bytes": 14261,
+      "sha": "fc13461ed18636112811ad5529cc30d4405648cc"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-Measurement.tex",
+      "extension": ".tex",
+      "bytes": 137364,
+      "sha": "71853ff8de009a3797ed7d682a06937ce170e6dc"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-NumberPatterns.tex",
+      "extension": ".tex",
+      "bytes": 21832,
+      "sha": "f276115c19a8e36e049d81ec271c2c0f40e70fdb"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-Probability-images/Gr10-Probability.tex",
+      "extension": ".tex",
+      "bytes": 43563,
+      "sha": "0bc6cc642f120a38cd0b5762257fa25e52862fd6"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-Probability-images/makedice.tex",
+      "extension": ".tex",
+      "bytes": 2348,
+      "sha": "12eb6f0d9ae675cc82e36b69dabdf7800de544d2"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-Probability-images/venn_union_intersection.tex",
+      "extension": ".tex",
+      "bytes": 744,
+      "sha": "a8c5190aa1ce3ffade7ea74f3f230183ce704cf7"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-Probability-images/venn_union_intersection1.tex",
+      "extension": ".tex",
+      "bytes": 773,
+      "sha": "bc19f3ca0da432257a4798059248571cc5ab4510"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-Probability-images/venn_union_intersection2.tex",
+      "extension": ".tex",
+      "bytes": 2671,
+      "sha": "53929f44dbb89a68d02c1b07e61c7d6d53c0a110"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-Probability-images/venn_union_intersection3.tex",
+      "extension": ".tex",
+      "bytes": 829,
+      "sha": "384974c7486539513e3ebbeac4e9279d53495b9d"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-Probability.tex",
+      "extension": ".tex",
+      "bytes": 52898,
+      "sha": "2ccdc7d91b5c298ad22c14d5bd9d2c337e6256d4"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-ProductsAndFactors.tex",
+      "extension": ".tex",
+      "bytes": 102571,
+      "sha": "9e56d2c87c1674c3b77ae7ba7525137ac0f3a17e"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-RationalNumbers.tex",
+      "extension": ".tex",
+      "bytes": 25566,
+      "sha": "fa13bcec6e37755cf8cc40a0f1c9e28287aecc5a"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-Statistics.tex",
+      "extension": ".tex",
+      "bytes": 66248,
+      "sha": "a5fe71fd1a3679ab46a13b5d831ad27e29edbff4"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/Gr10-Trigonometry.tex",
+      "extension": ".tex",
+      "bytes": 87517,
+      "sha": "40b1744d0e30910ce947910c5009659c0794069c"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/main.tex",
+      "extension": ".tex",
+      "bytes": 1053,
+      "sha": "71aac87b4c303832f613c5420881cd1c8b4c56a5"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-afrikaans/preample.tex",
+      "extension": ".tex",
+      "bytes": 28347,
+      "sha": "34aa8d22d6d8b966d434499c522d1aad73656ba7"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/EverythingMathsTitlePages.tex",
+      "extension": ".tex",
+      "bytes": 616,
+      "sha": "ef1e48be9491699ac5c6c06b7bec4f94e1382aa4"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-AlgebraicExpressions.tex",
+      "extension": ".tex",
+      "bytes": 38072,
+      "sha": "ed75b8a1de1f6c20630fd2ee9e17a6c07c97fd7c"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-AnalyticalGeometry.tex",
+      "extension": ".tex",
+      "bytes": 29240,
+      "sha": "ad4f767cf22d762a66ea1a256e099dcaeebfd3b5"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-AverageGradient.tex",
+      "extension": ".tex",
+      "bytes": 532,
+      "sha": "d2291380d97ba89a9e80d19f8d6fb43180d4c109"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-EquationsandInequalities.tex",
+      "extension": ".tex",
+      "bytes": 37554,
+      "sha": "f7939205d62d45f06627565c484f795f1f4da0a8"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-EstimatingSurds.tex",
+      "extension": ".tex",
+      "bytes": 140,
+      "sha": "a22142b99a1dbb312ecf6e29291411a2e8e730f2"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-ExerciseSolutions.tex",
+      "extension": ".tex",
+      "bytes": 29,
+      "sha": "a767ba8095a7e8ceef2e21b62539c3c7358c79f1"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-Exponentials.tex",
+      "extension": ".tex",
+      "bytes": 14323,
+      "sha": "c54f2f22c0da49be933a92b8a86e62e9d36ff078"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-Finance.tex",
+      "extension": ".tex",
+      "bytes": 16256,
+      "sha": "44bbee45e66f402460b151f2f97059c287f58374"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-FunctionsAndGraphs.tex",
+      "extension": ".tex",
+      "bytes": 60548,
+      "sha": "55a8fad12df231e8f5deaf00d9bee13b95cbfe4e"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-Geometry.tex",
+      "extension": ".tex",
+      "bytes": 104830,
+      "sha": "f0d76025cfb18fac65a45c11b0b89a1e89289f1c"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-GeometryBasics.tex",
+      "extension": ".tex",
+      "bytes": 265,
+      "sha": "629335e5c2abc3a83af8fadaa179a7aaa572aaa2"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-Introduction.tex",
+      "extension": ".tex",
+      "bytes": 137640,
+      "sha": "afd551b110268afef8fe70f647cb69f2062ffad9"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-IrrationalNumbersAndRounding.tex",
+      "extension": ".tex",
+      "bytes": 227,
+      "sha": "70e0554cfc596441637994c8fe82c9ae82ff5b7e"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-Measurement.tex",
+      "extension": ".tex",
+      "bytes": 38471,
+      "sha": "18252040853b103ba69104db3d7d285dc3735499"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-NumberPatterns.tex",
+      "extension": ".tex",
+      "bytes": 8036,
+      "sha": "1267eb4207ff07458885765284fb6ad1e92d0d89"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-Probability.tex",
+      "extension": ".tex",
+      "bytes": 34708,
+      "sha": "379c07c55033f3eb7fa499548c053f794b94d4d0"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-ProductsAndFactors.tex",
+      "extension": ".tex",
+      "bytes": 141,
+      "sha": "03791c5bfbd50b5c78765c5c7bde4b0bdbd760a9"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-RationalNumbers.tex",
+      "extension": ".tex",
+      "bytes": 568,
+      "sha": "5ae482612791700fde2a0d4080b0096ef0d3c19a"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-Statistics.tex",
+      "extension": ".tex",
+      "bytes": 32567,
+      "sha": "68d9f37e30e4e299e237cac953b5828f07b7e3a2"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/TG_Gr10-Trigonometry.tex",
+      "extension": ".tex",
+      "bytes": 59325,
+      "sha": "13089e01d8adf6f94628300f642d4340dc5b2468"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/main.tex",
+      "extension": ".tex",
+      "bytes": 974,
+      "sha": "fba9f01607e119bd24d4465406404660bf08239c"
+    },
+    {
+      "path": "CAPS/mathematics/graad-10-onderwysersgids/preample.tex",
+      "extension": ".tex",
+      "bytes": 29440,
+      "sha": "01c2bcb08e442519fd95fdf9133703049187e706"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-AlgebraicExpressions.tex",
+      "extension": ".tex",
+      "bytes": 38175,
+      "sha": "3dd210a9d1d661c2af69456a6bd95cc1be9ed1da"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-AnalyticalGeometry.tex",
+      "extension": ".tex",
+      "bytes": 28644,
+      "sha": "0a7bb8f33dd7c05e256f9a111e471796c4ad3c4f"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-AverageGradient.tex",
+      "extension": ".tex",
+      "bytes": 532,
+      "sha": "d2291380d97ba89a9e80d19f8d6fb43180d4c109"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-EquationsandInequalities.tex",
+      "extension": ".tex",
+      "bytes": 36899,
+      "sha": "d2b875a4317bd1cd93f163460e79d1d8421d4bce"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-EstimatingSurds.tex",
+      "extension": ".tex",
+      "bytes": 140,
+      "sha": "a22142b99a1dbb312ecf6e29291411a2e8e730f2"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-ExerciseSolutions.tex",
+      "extension": ".tex",
+      "bytes": 29,
+      "sha": "a767ba8095a7e8ceef2e21b62539c3c7358c79f1"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-Exponentials.tex",
+      "extension": ".tex",
+      "bytes": 14255,
+      "sha": "971c107e75325a7042f2048464d2752b3a857609"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-Finance.tex",
+      "extension": ".tex",
+      "bytes": 16467,
+      "sha": "8d13d57ca152a4f03eaa82b352f717e4e752c378"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-FunctionsAndGraphs.tex",
+      "extension": ".tex",
+      "bytes": 60493,
+      "sha": "0ad11a7de3c18bfb93104722e2088b35a05a6b3f"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-Geometry.tex",
+      "extension": ".tex",
+      "bytes": 100688,
+      "sha": "e9be5e91d1ebc0655720d02c9f9cbd2f2b9fb00c"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-GeometryBasics.tex",
+      "extension": ".tex",
+      "bytes": 265,
+      "sha": "629335e5c2abc3a83af8fadaa179a7aaa572aaa2"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-Introduction.tex",
+      "extension": ".tex",
+      "bytes": 85944,
+      "sha": "05a5d4f84e861b93c3dc692f7fafffd913c05ed7"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-IrrationalNumbersAndRounding.tex",
+      "extension": ".tex",
+      "bytes": 227,
+      "sha": "70e0554cfc596441637994c8fe82c9ae82ff5b7e"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-Measurement.tex",
+      "extension": ".tex",
+      "bytes": 37993,
+      "sha": "2da6a60783082806b0ab8fa9255b1e7f881a2642"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-NumberPatterns.tex",
+      "extension": ".tex",
+      "bytes": 8011,
+      "sha": "085aa5f3afbbed2b7dca4232d25589777aff7c20"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-Probability.tex",
+      "extension": ".tex",
+      "bytes": 33650,
+      "sha": "4176e9477e39ee5ed570bb9e03786ad910395dd2"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-ProductsAndFactors.tex",
+      "extension": ".tex",
+      "bytes": 141,
+      "sha": "03791c5bfbd50b5c78765c5c7bde4b0bdbd760a9"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-RationalNumbers.tex",
+      "extension": ".tex",
+      "bytes": 568,
+      "sha": "5ae482612791700fde2a0d4080b0096ef0d3c19a"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-Statistics.tex",
+      "extension": ".tex",
+      "bytes": 31736,
+      "sha": "e9e5fa9aefdf4e82e45d2470c031f3da94040a9e"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/TG_Gr10-Trigonometry.tex",
+      "extension": ".tex",
+      "bytes": 56700,
+      "sha": "a9d8dacbecc1b8eff9f86d5cb8fff015e74c6f31"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/main.tex",
+      "extension": ".tex",
+      "bytes": 993,
+      "sha": "a40675bee74d89aaf93e01a8d25201dd23ca78fe"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10-teachersguide/preample.tex",
+      "extension": ".tex",
+      "bytes": 29317,
+      "sha": "7efd7f879325a24f2eade4041294a0008278a2ac"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/EverythingMathsTitlePages.tex",
+      "extension": ".tex",
+      "bytes": 6848,
+      "sha": "571283fc12617f1f136de7a39e307aed8242f9dc"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-AlgebraicExpressions.tex",
+      "extension": ".tex",
+      "bytes": 66483,
+      "sha": "bdc8f180112eeec06fa4b8d55b8cd2f1a0be988c"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-AnalyticalGeometry.tex",
+      "extension": ".tex",
+      "bytes": 51863,
+      "sha": "2aadbe38006704ab7b158554816b91295049460e"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-AverageGradient.tex",
+      "extension": ".tex",
+      "bytes": 26704,
+      "sha": "debde2aebcbc01d26bc61bc7f7183bdaf9c735e9"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex",
+      "extension": ".tex",
+      "bytes": 45543,
+      "sha": "5cc8e5b24f628f365ddee5dc0da6661837d06b78"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-EstimatingSurds.tex",
+      "extension": ".tex",
+      "bytes": 13943,
+      "sha": "2fec98876e7fa372ccaddce05baa0a841072cfbc"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-ExerciseSolutions.tex",
+      "extension": ".tex",
+      "bytes": 152201,
+      "sha": "ebf83e640c7632d871a48ea8e9d419639ef1a9f0"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Exponentials.tex",
+      "extension": ".tex",
+      "bytes": 20763,
+      "sha": "941703e4c364c4938861f89d60931889a6a276b1"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Finance.tex",
+      "extension": ".tex",
+      "bytes": 34252,
+      "sha": "d04312db6535ea7ad7ae765da10367d782ab5aea"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-FunctionsAndGraphs.tex",
+      "extension": ".tex",
+      "bytes": 153658,
+      "sha": "68a25c63bdf939ee2a2ab61fb58936256c3a0260"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Geometry.tex",
+      "extension": ".tex",
+      "bytes": 188228,
+      "sha": "4a6b06a8018bf9360cdbed9d7597279bee04fe33"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-GeometryBasics.tex",
+      "extension": ".tex",
+      "bytes": 42554,
+      "sha": "2a35ef780494a5042623b848b1d343b8546eb089"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-IrrationalNumbersAndRounding.tex",
+      "extension": ".tex",
+      "bytes": 14166,
+      "sha": "7755f1b676548ed3afce73c4697d432bb70dac81"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Measurement.tex",
+      "extension": ".tex",
+      "bytes": 135000,
+      "sha": "c1939ab316deec5641d61f8552d39cba9f349e07"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-NumberPatterns.tex",
+      "extension": ".tex",
+      "bytes": 21592,
+      "sha": "e32b09fdfa921f1a733ec9edfcc17b6330fb1911"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Probability-images/Gr10-Probability.tex",
+      "extension": ".tex",
+      "bytes": 43563,
+      "sha": "0bc6cc642f120a38cd0b5762257fa25e52862fd6"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Probability-images/makedice.tex",
+      "extension": ".tex",
+      "bytes": 2348,
+      "sha": "12eb6f0d9ae675cc82e36b69dabdf7800de544d2"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Probability-images/venn_union_intersection.tex",
+      "extension": ".tex",
+      "bytes": 744,
+      "sha": "a8c5190aa1ce3ffade7ea74f3f230183ce704cf7"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Probability-images/venn_union_intersection1.tex",
+      "extension": ".tex",
+      "bytes": 773,
+      "sha": "bc19f3ca0da432257a4798059248571cc5ab4510"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Probability-images/venn_union_intersection2.tex",
+      "extension": ".tex",
+      "bytes": 2671,
+      "sha": "53929f44dbb89a68d02c1b07e61c7d6d53c0a110"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Probability-images/venn_union_intersection3.tex",
+      "extension": ".tex",
+      "bytes": 887,
+      "sha": "23a4dcff5a026285c0e2c696a342709b084272ed"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Probability.tex",
+      "extension": ".tex",
+      "bytes": 50276,
+      "sha": "cf90af4699f868b540e53b3c251f5416598c003b"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-ProductsAndFactors.tex",
+      "extension": ".tex",
+      "bytes": 102032,
+      "sha": "c8db36e757a4f024a816f8955f87677233c7d460"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-RationalNumbers.tex",
+      "extension": ".tex",
+      "bytes": 25193,
+      "sha": "d7d2a85fa909bb947e0f3489ba63aa79333a4ada"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Statistics.tex",
+      "extension": ".tex",
+      "bytes": 62587,
+      "sha": "61df0f20765e6354d42a0d006926f057c0b51938"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Trigonometry.tex",
+      "extension": ".tex",
+      "bytes": 87449,
+      "sha": "9d584d2db02da2e35be1a7c7f54787a389ceadae"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/main.tex",
+      "extension": ".tex",
+      "bytes": 979,
+      "sha": "6f28e999446db9012f272a10e8775b3de19fa9a2"
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/preample.tex",
+      "extension": ".tex",
+      "bytes": 28058,
+      "sha": "63761b77ecc5edbe7c5d21b3b161061804036604"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/EverythingScienceTitlePages.tex",
+      "extension": ".tex",
+      "bytes": 7882,
+      "sha": "fc960f1eaa0f4f8086ec1ad6f8f2ec0b2e959385"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-AppendixUnits.tex",
+      "extension": ".tex",
+      "bytes": 4029,
+      "sha": "127527737e442c68137089377d86a573f690452a"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-ExerciseSolutions.tex",
+      "extension": ".tex",
+      "bytes": 48383,
+      "sha": "3541bf0af3fe2e96dc52964c8b9b4434833a2b44"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-ScienceSkills.tex",
+      "extension": ".tex",
+      "bytes": 48566,
+      "sha": "ff375a242c05f582c811f325b6407eef5ee056d7"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-StatesOfMatter.tex",
+      "extension": ".tex",
+      "bytes": 21713,
+      "sha": "8880150b4c30dc4143e117ae120bc2c37198bdb4"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-Units.tex",
+      "extension": ".tex",
+      "bytes": 41935,
+      "sha": "a43f55adb6990d9d0eedc2d542d943f3b01defb3"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-atom.tex",
+      "extension": ".tex",
+      "bytes": 84598,
+      "sha": "324e1bd887cf9acb5fec378cf767670e42aba9be"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-bonding.tex",
+      "extension": ".tex",
+      "bytes": 59053,
+      "sha": "2ef2d0bdc4d230f4a0bca9c8596447adbc3de18a"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-chemchange.tex",
+      "extension": ".tex",
+      "bytes": 36678,
+      "sha": "f44fca93e2759569c85bc02ce3f20342f43ad9d7"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-classification.tex",
+      "extension": ".tex",
+      "bytes": 81178,
+      "sha": "8b4bca59736e3158ce0996e98b7cd2a2cf74ee04"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-composition.tex",
+      "extension": ".tex",
+      "bytes": 28571,
+      "sha": "334266b251799e859edb2dc7e7f66ff6e4dc2e37"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-electriccircuits.tex",
+      "extension": ".tex",
+      "bytes": 79430,
+      "sha": "b52741e13ea32d233fc178dd36f4eb6df17a110f"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-electrostatics.tex",
+      "extension": ".tex",
+      "bytes": 76769,
+      "sha": "5ad51fed30410fb584f9e2e84e66f9d99ed7796d"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-emradiation.tex",
+      "extension": ".tex",
+      "bytes": 32185,
+      "sha": "319b0e5c0a8749f7e970a79aae5b9c91b1184ba4"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-energy.tex",
+      "extension": ".tex",
+      "bytes": 41907,
+      "sha": "3e39fc27861f1b4e096e240a3d41b4d9dface8de"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-hydrosphere.tex",
+      "extension": ".tex",
+      "bytes": 26789,
+      "sha": "c444556a530692fc8c7a650410127c1646305d96"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-longitudinalwaves.tex",
+      "extension": ".tex",
+      "bytes": 19765,
+      "sha": "cfb005915735ec1b86f0e4746fd156ad5fcdebc5"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-magnetism.tex",
+      "extension": ".tex",
+      "bytes": 77869,
+      "sha": "b272cb79554b33ef113b83e6d4e628edbd85482c"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-motion.tex",
+      "extension": ".tex",
+      "bytes": 150290,
+      "sha": "4497a268049ec5d683caf7f272cfa2da78637345"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-periodictable.tex",
+      "extension": ".tex",
+      "bytes": 28692,
+      "sha": "10c1db14dc7f8ef79ce51e043569f38c6de32d71"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-physchemchange.tex",
+      "extension": ".tex",
+      "bytes": 50079,
+      "sha": "169d2f5fc1ba3baed833e2c8939aaf752a8f7d44"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-quanchemchange.tex",
+      "extension": ".tex",
+      "bytes": 69862,
+      "sha": "60f73680dbfced739d433302b0f4f80d1ce40a01"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-reactionsaq.tex",
+      "extension": ".tex",
+      "bytes": 51308,
+      "sha": "8ee1b2ca271ed7e0d06a7e23cb4afdac44b6b916"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-safety.tex",
+      "extension": ".tex",
+      "bytes": 3812,
+      "sha": "7261b3231f940117f472310dc038a74a38cf0fba"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-sound.tex",
+      "extension": ".tex",
+      "bytes": 62820,
+      "sha": "1ab09bf86224953c8a316c2c0fe5e0da6d4d4f60"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-transversepulses.tex",
+      "extension": ".tex",
+      "bytes": 32762,
+      "sha": "648ec7caf8f2eb87f7d1867d1ebd7a2fb86d6cdc"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-transversewaves.tex",
+      "extension": ".tex",
+      "bytes": 39818,
+      "sha": "5f311343ca31a39b0e6e5ce04c57f172e095e0c1"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/Gr10-vectors.tex",
+      "extension": ".tex",
+      "bytes": 90183,
+      "sha": "139b8f479a56ca3a16ee14742aaa9057b01e4fbd"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/chemfig.tex",
+      "extension": ".tex",
+      "bytes": 89651,
+      "sha": "c04f6155137502fb52bd04bf3857e278e77168c8"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/chemfig_doc_en.tex",
+      "extension": ".tex",
+      "bytes": 191326,
+      "sha": "977da61b11c791996e9e2e54bb4f32f2a441e1a1"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/chemfig_doc_fr.tex",
+      "extension": ".tex",
+      "bytes": 207336,
+      "sha": "a8f7537aeffac10842d63d3c6b0e11528753fa8b"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/latex/chemfig.tex",
+      "extension": ".tex",
+      "bytes": 89651,
+      "sha": "c04f6155137502fb52bd04bf3857e278e77168c8"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/latex/chemfig_doc_en.tex",
+      "extension": ".tex",
+      "bytes": 191326,
+      "sha": "977da61b11c791996e9e2e54bb4f32f2a441e1a1"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/latex/chemfig_doc_fr.tex",
+      "extension": ".tex",
+      "bytes": 207336,
+      "sha": "a8f7537aeffac10842d63d3c6b0e11528753fa8b"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/latex/t-chemfig.tex",
+      "extension": ".tex",
+      "bytes": 2003,
+      "sha": "623d72a1df0899bac698d1529c83880ac8fd833b"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/main.tex",
+      "extension": ".tex",
+      "bytes": 1838,
+      "sha": "cbf30296ad46f159811dda4efe4fb596c8c39916"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/preamble.tex",
+      "extension": ".tex",
+      "bytes": 32948,
+      "sha": "7726d5653971f71bf43b9fe8b58a9db7bab8920c"
+    },
+    {
+      "path": "CAPS/physical-science/graad-10-afrikaans/t-chemfig.tex",
+      "extension": ".tex",
+      "bytes": 2003,
+      "sha": "623d72a1df0899bac698d1529c83880ac8fd833b"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/EverythingScienceTitlePages.tex",
+      "extension": ".tex",
+      "bytes": 6927,
+      "sha": "c851fbb97a2b4371f2fff47dd76621bd14ac04ca"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-AppendixUnits.tex",
+      "extension": ".tex",
+      "bytes": 3977,
+      "sha": "245ef5ce70eede40f378525b40ec27ee078df0fb"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-ExerciseSolutions.tex",
+      "extension": ".tex",
+      "bytes": 48162,
+      "sha": "73b5536beb349c21706089e0d89f5a43314e1b5d"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-ScienceSkills.tex",
+      "extension": ".tex",
+      "bytes": 46606,
+      "sha": "a0b8860de2af409fd830efbe5006abe0a5a423b2"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-StatesOfMatter.tex",
+      "extension": ".tex",
+      "bytes": 22929,
+      "sha": "b33110f4f2439027d74985d616f1922030f31290"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-Units.tex",
+      "extension": ".tex",
+      "bytes": 41318,
+      "sha": "172a69b44bd2471a7e69fd52ac145dd9606a762b"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-atom.tex",
+      "extension": ".tex",
+      "bytes": 88051,
+      "sha": "e58ec00e31471a2a9efb21994b0b2a505354faea"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-bonding.tex",
+      "extension": ".tex",
+      "bytes": 60307,
+      "sha": "74f0476cdfc353d3b09adff4fe749b444c2babb2"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-chemchange.tex",
+      "extension": ".tex",
+      "bytes": 36426,
+      "sha": "01453a20486bb4898dbebaf0022e3d7d6958b76a"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-classification.tex",
+      "extension": ".tex",
+      "bytes": 78045,
+      "sha": "a173de5912a7e69d0383d575867bf80baf845fa6"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-composition.tex",
+      "extension": ".tex",
+      "bytes": 30800,
+      "sha": "fe09c9535ddfb68eb295555f0f7bb5e563465869"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-electriccircuits.tex",
+      "extension": ".tex",
+      "bytes": 77628,
+      "sha": "6dfe2b92e0d8e14ab09aa10ebaae771b5206c454"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-electrostatics.tex",
+      "extension": ".tex",
+      "bytes": 86090,
+      "sha": "1288e34a6b8bf605f0078215f64f54290461ef88"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-emradiation.tex",
+      "extension": ".tex",
+      "bytes": 35679,
+      "sha": "1c7e83ad4b63954da06387de0f4003f8728d4f7d"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-energy.tex",
+      "extension": ".tex",
+      "bytes": 54286,
+      "sha": "34093b9dd6334e4c7aaaf743396ee1e2811373f5"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-hydrosphere.tex",
+      "extension": ".tex",
+      "bytes": 27194,
+      "sha": "a108b290b8b9096236ab5a66893e84ea672aacd3"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-longitudinalwaves.tex",
+      "extension": ".tex",
+      "bytes": 19802,
+      "sha": "9c5d4663f12cf8ba2b5231ef83b372481d8f213a"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-magnetism.tex",
+      "extension": ".tex",
+      "bytes": 83128,
+      "sha": "cbf226fde5cd7b51944df02916ca36df3938de22"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-motion.tex",
+      "extension": ".tex",
+      "bytes": 171049,
+      "sha": "3d7447c6d9ee8c8d8fd3ee01f33e46a4e7e2fb6a"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-periodictable.tex",
+      "extension": ".tex",
+      "bytes": 28957,
+      "sha": "185a014f96cf002ffa0e02b66da7bc4f8415680a"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-physchemchange.tex",
+      "extension": ".tex",
+      "bytes": 46807,
+      "sha": "f3af37a22b0d6115a10f1033e4f6c4ca772d1c5b"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-quanchemchange.tex",
+      "extension": ".tex",
+      "bytes": 70568,
+      "sha": "458cf4d0e568d2f47fee68551401eafc6e26e46f"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-reactionsaq.tex",
+      "extension": ".tex",
+      "bytes": 53273,
+      "sha": "e856a8a307379442e06ce7b5679b6696e01a583e"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-safety.tex",
+      "extension": ".tex",
+      "bytes": 6567,
+      "sha": "893f484f60ae27da3024e0bd05afef048bc1279a"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-sound.tex",
+      "extension": ".tex",
+      "bytes": 67731,
+      "sha": "f678f3b393d3e8b17c90b4d5c37895e37c741f88"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-transversepulses.tex",
+      "extension": ".tex",
+      "bytes": 43483,
+      "sha": "d8d33134122888d23065bc6e09c2353819c901f5"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-transversewaves.tex",
+      "extension": ".tex",
+      "bytes": 39696,
+      "sha": "e93d9f3bfc17c982e5f12c2bbab4f696b4317531"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/Gr10-vectors.tex",
+      "extension": ".tex",
+      "bytes": 103337,
+      "sha": "a191b59ed8bd29b98e97bef8c7114ca3549bfcde"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/chemfig.tex",
+      "extension": ".tex",
+      "bytes": 90308,
+      "sha": "c95a25c3f6ce138538d639c6031992dbc045f34c"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/chemfig_doc_en.tex",
+      "extension": ".tex",
+      "bytes": 191326,
+      "sha": "977da61b11c791996e9e2e54bb4f32f2a441e1a1"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/chemfig_doc_fr.tex",
+      "extension": ".tex",
+      "bytes": 207336,
+      "sha": "a8f7537aeffac10842d63d3c6b0e11528753fa8b"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/latex/chemfig.tex",
+      "extension": ".tex",
+      "bytes": 89651,
+      "sha": "c04f6155137502fb52bd04bf3857e278e77168c8"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/latex/chemfig_doc_en.tex",
+      "extension": ".tex",
+      "bytes": 191326,
+      "sha": "977da61b11c791996e9e2e54bb4f32f2a441e1a1"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/latex/chemfig_doc_fr.tex",
+      "extension": ".tex",
+      "bytes": 207336,
+      "sha": "a8f7537aeffac10842d63d3c6b0e11528753fa8b"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/latex/t-chemfig.tex",
+      "extension": ".tex",
+      "bytes": 2003,
+      "sha": "623d72a1df0899bac698d1529c83880ac8fd833b"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/main.tex",
+      "extension": ".tex",
+      "bytes": 1007,
+      "sha": "c0150f226ada5610455b16057cd325e2ee692488"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/preamble.tex",
+      "extension": ".tex",
+      "bytes": 32813,
+      "sha": "4e0e3f447f0b459e79b7f5e037ff1133eb86137c"
+    },
+    {
+      "path": "CAPS/physical-science/grade-10/t-chemfig.tex",
+      "extension": ".tex",
+      "bytes": 2003,
+      "sha": "623d72a1df0899bac698d1529c83880ac8fd833b"
+    },
+    {
+      "path": "NCS/DefinitionsV0-5-1.tex",
+      "extension": ".tex",
+      "bytes": 38572,
+      "sha": "390143bac99a3652022d388ab7a6a349cd677c4d"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/EverythingMathsTitlePages.tex",
+      "extension": ".tex",
+      "bytes": 6686,
+      "sha": "faef46511d9793d51af950ac49af3d85f29af0f0"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_1-chapterIntroductiontoBook.tex",
+      "extension": ".tex",
+      "bytes": 3121,
+      "sha": "71b0569796125efc8f1344bd985496957ba3e9f9"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_10-MathematicalModels.tex",
+      "extension": ".tex",
+      "bytes": 17717,
+      "sha": "086f96ef77f3b4b60188b4c3d887958643326455"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_11-QuadraticFunctionsandGraphs.tex",
+      "extension": ".tex",
+      "bytes": 17841,
+      "sha": "990db7e00378b72f5f66130aca58ed4b9f9b10b6"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_12-HyperbolicFunctionsandGraphs.tex",
+      "extension": ".tex",
+      "bytes": 14963,
+      "sha": "718538f55d57b7ad3a746278f773342dcdf68372"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_13-ExponentialFunctionsandGraphs.tex",
+      "extension": ".tex",
+      "bytes": 12740,
+      "sha": "79ee59984f9555159a2f62a86afd0832c416414f"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_14-GradientataPoint.tex",
+      "extension": ".tex",
+      "bytes": 8234,
+      "sha": "52fa664f03b08cc7cd32a22bc5777d6fab3093e5"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_15-LinearProgramming.tex",
+      "extension": ".tex",
+      "bytes": 26783,
+      "sha": "5b5e2d50af564e3ab85e869f3c2fce4d384a8815"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_16-Geometry.tex",
+      "extension": ".tex",
+      "bytes": 97164,
+      "sha": "b868514b9f664d0ef924d6c14ed986d3fc3d993b"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_17-Trigonometry.tex",
+      "extension": ".tex",
+      "bytes": 112789,
+      "sha": "ee77ec41715b0b367b8339add8ecff77180e6369"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_18-Statistics.tex",
+      "extension": ".tex",
+      "bytes": 59841,
+      "sha": "5f4e2914e13e091a75c468da94063bfd89992e96"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_19-IndependentandDependentEvents.tex",
+      "extension": ".tex",
+      "bytes": 16396,
+      "sha": "23c4dbebfc7ae83ab0eb7f3214330d6f8bf76173"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_2-Exponents.tex",
+      "extension": ".tex",
+      "bytes": 7382,
+      "sha": "39fff9d105cac1ee96d7fbbc347ad21261543daf"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_20-chapterGNUFreeDocumentationLicenselabelfdl.tex",
+      "extension": ".tex",
+      "bytes": 21440,
+      "sha": "6e5c7743eafa000fde512085b774ff7bc560a62f"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_3-Surds.tex",
+      "extension": ".tex",
+      "bytes": 11560,
+      "sha": "2296c0f6d467757a9cebad8ff550a531c23a7444"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_4-ErrorMargins.tex",
+      "extension": ".tex",
+      "bytes": 5986,
+      "sha": "e4763e726d4aab02cc3a34c1e8cd75e7a56bbfc7"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_5-QuadraticSequences.tex",
+      "extension": ".tex",
+      "bytes": 20271,
+      "sha": "752addcdef1c6442c3beb077f924a5c7b53e4452"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_6-Finance.tex",
+      "extension": ".tex",
+      "bytes": 38213,
+      "sha": "a6e73fde8ac75b3541247793e24d45e1a87c3de5"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_7-SolvingQuadraticEquations.tex",
+      "extension": ".tex",
+      "bytes": 29704,
+      "sha": "3d92b1d34a71a326002bb6794f66372127232628"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_8-SolvingQuadraticInequalities.tex",
+      "extension": ".tex",
+      "bytes": 10216,
+      "sha": "f4ec40efa2c5bcfee91da05903fdec3f996711fb"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_9-SolvingSimultaneousEquations.tex",
+      "extension": ".tex",
+      "bytes": 8660,
+      "sha": "7fb0294f1a5d78d0bceb4209d5e6e640ef2279bc"
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Merged.tex",
+      "extension": ".tex",
+      "bytes": 3419,
+      "sha": "8f394f88a68eeca7623fd17fba3f9473ad8d9f73"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/EverythingMathsTitlePages.tex",
+      "extension": ".tex",
+      "bytes": 6634,
+      "sha": "c3dc90bd52da736a58132e8998e9513e546dc611"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_1-chapterIntroductiontoBook.tex",
+      "extension": ".tex",
+      "bytes": 1233,
+      "sha": "c5275f4a7fb33be820b5eb0e46e82d39bc1e1b7b"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_10-Trigonometry.tex",
+      "extension": ".tex",
+      "bytes": 40593,
+      "sha": "7c24f8609786a601bee6fad749b4f45c7afd36f8"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_11-Statistics.tex",
+      "extension": ".tex",
+      "bytes": 52843,
+      "sha": "3de59e3f6b55d9c10ca910a7b9f88ef3ac7f8788"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_12-CombinationsandPermutations.tex",
+      "extension": ".tex",
+      "bytes": 23656,
+      "sha": "415dcbe233c29c11afbb4d71294d2134de9559fd"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_2-Logarithms.tex",
+      "extension": ".tex",
+      "bytes": 22233,
+      "sha": "017ea4156b4643a7cc2319238ba9c063ccc92ac8"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_3-SequencesandSeries.tex",
+      "extension": ".tex",
+      "bytes": 46349,
+      "sha": "a9dda149afcd1d2ff73d2680d1bc93393c351bc8"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_4-Finance.tex",
+      "extension": ".tex",
+      "bytes": 45688,
+      "sha": "a0e95ae3fb59043d55d5cd310b7e1606432170d7"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_5-FactorisingCubicPolynomials.tex",
+      "extension": ".tex",
+      "bytes": 12166,
+      "sha": "9ea869640d983466c675ff3b4e6be131a269c539"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_6-FunctionsandGraphs.tex",
+      "extension": ".tex",
+      "bytes": 21133,
+      "sha": "6931c9104312a0c5dc62251965ebad841580adfd"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_7-DifferentialCalculus.tex",
+      "extension": ".tex",
+      "bytes": 54146,
+      "sha": "5a0b9d5874b6de0af63269679a1c82c1dd5bd2fe"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_8-LinearProgramming.tex",
+      "extension": ".tex",
+      "bytes": 25409,
+      "sha": "71446e273d5c20c75239849e2287b3641dbc9d05"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_9-Geometry.tex",
+      "extension": ".tex",
+      "bytes": 96703,
+      "sha": "40d3d4e785efcc2677669d59ac5034eadbaadbc5"
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Merged.tex",
+      "extension": ".tex",
+      "bytes": 3379,
+      "sha": "a7df1ab5ebd29e329a3ac37aa47f7425ec3bb2f2"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/EverythingScienceTitlePages.tex",
+      "extension": ".tex",
+      "bytes": 6780,
+      "sha": "6b1b31304d1b790fe303115e22440cc3d8aab70e"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_1-chapterAtomicCombinations.tex",
+      "extension": ".tex",
+      "bytes": 83760,
+      "sha": "e4f54fa633f6d379decbd1caf9d2691ed61d2220"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_10-chapterTheAtmosphere.tex",
+      "extension": ".tex",
+      "bytes": 39114,
+      "sha": "e66bbf1d259533c6a03a51b1360fbe03bf938880"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_11-chapterVectors.tex",
+      "extension": ".tex",
+      "bytes": 89074,
+      "sha": "46ba9694df25334bab13ca97d7454b1abb8ebf78"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_12-chapterForceMomentumandImpulse.tex",
+      "extension": ".tex",
+      "bytes": 362440,
+      "sha": "79d1765cb1c95633b31ff35d98a89afafd395ca2"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_13-chapterGeometricalOptics.tex",
+      "extension": ".tex",
+      "bytes": 88783,
+      "sha": "ecfe86e897fdbad687fe036241724b0356525042"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_14-chapterLongitudinalWaves.tex",
+      "extension": ".tex",
+      "bytes": 39824,
+      "sha": "8c4de9acfdc1e0cbb00482f6e8170b5a5b8997cc"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_15-chapterSound.tex",
+      "extension": ".tex",
+      "bytes": 40060,
+      "sha": "02a38487a0d1f0746cfae2cbdb3c21078e7f7bbd"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_16-chapterThePhysicsofMusic.tex",
+      "extension": ".tex",
+      "bytes": 91602,
+      "sha": "c72fce5f252c1d84bf2ce0b121732fdb036a4abb"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_17-chapterElectrostatics.tex",
+      "extension": ".tex",
+      "bytes": 76144,
+      "sha": "5b81b18dafc1daf3d77c9fefda682ff7ca8d8613"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_18-chapterElectromagnetism.tex",
+      "extension": ".tex",
+      "bytes": 47086,
+      "sha": "2dd092d9fafea8409f39df4e2d3608283a95e6e0"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_19-chapterElectricCircuits.tex",
+      "extension": ".tex",
+      "bytes": 50586,
+      "sha": "c296d592d728c0e185cfecdb999f72ccfbaa272a"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_2-chapterIntermolecularForces.tex",
+      "extension": ".tex",
+      "bytes": 27072,
+      "sha": "dcab55dcfd26715527bacfc09d04ab1bfc7d50de"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_20-chapterElectronicPropertiesofMatter.tex",
+      "extension": ".tex",
+      "bytes": 25856,
+      "sha": "92738e028102c2091086d5567172917fa8ff2297"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_3-chapterSolutionsandsolubility.tex",
+      "extension": ".tex",
+      "bytes": 16486,
+      "sha": "6525058d97e538d30ec8b19cf4871e4d3beff0ae"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_4-chapterAtomicNuclei.tex",
+      "extension": ".tex",
+      "bytes": 54676,
+      "sha": "282a4b589c8fca60358728c65a31f202838dac16"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_5-chapterThermalPropertiesandIdealGases.tex",
+      "extension": ".tex",
+      "bytes": 62068,
+      "sha": "d491ae09d4e8dc01cfd5011990f12e7ee1d8f6c3"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_6-chapterQuantitativeAspectsofChemicalChange.tex",
+      "extension": ".tex",
+      "bytes": 49835,
+      "sha": "e325a80910e16870857b2adde0433b4ff7cc3392"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_7-chapterEnergyChangesInChemicalReactions.tex",
+      "extension": ".tex",
+      "bytes": 36090,
+      "sha": "bef9426f62d5f905f209ad844876985542d4412a"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_8-chapterTypesofReactions.tex",
+      "extension": ".tex",
+      "bytes": 60096,
+      "sha": "c272ea695e7770a61ab30c512663e90099426ff1"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhSc_Gr11_Ch_9-chapterTheLithosphere.tex",
+      "extension": ".tex",
+      "bytes": 131517,
+      "sha": "19133cec5097abf718a991b6945e65703d3cf299"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/PhysicalScience_Gr11.tex",
+      "extension": ".tex",
+      "bytes": 3212,
+      "sha": "c345734d3e4b1d4b57d5ee43664b0c6e89779cf3"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/pst-3d.tex",
+      "extension": ".tex",
+      "bytes": 10083,
+      "sha": "9c84eebdf73ba7c25b0b76817c4515c1ab621ead"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/pst-3dplot.tex",
+      "extension": ".tex",
+      "bytes": 65862,
+      "sha": "e8812bd5102e3e063c520635010783a0e51a910a"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/pst-lens.tex",
+      "extension": ".tex",
+      "bytes": 3917,
+      "sha": "41c731799ae71c37dd5e5064fe06aa76f2b206b7"
+    },
+    {
+      "path": "NCS/physical-science/grade-11/pst-lens/pst-lens.tex",
+      "extension": ".tex",
+      "bytes": 3917,
+      "sha": "41c731799ae71c37dd5e5064fe06aa76f2b206b7"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/EverythingScienceTitlePages.tex",
+      "extension": ".tex",
+      "bytes": 6681,
+      "sha": "7b05b5f6c077d1276516dd4f90420e12b70adeeb"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_1-OrganicMolecules.tex",
+      "extension": ".tex",
+      "bytes": 115234,
+      "sha": "e56d46e2c24ffdf60ed67b6187cee2862b13a759"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_10-Colour.tex",
+      "extension": ".tex",
+      "bytes": 29479,
+      "sha": "3634957023f015956b027a48bebeda68ae89f2c5"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_11-2Dand3DWavefronts.tex",
+      "extension": ".tex",
+      "bytes": 49192,
+      "sha": "94ffdb27a3d6440ec0ba1c84992515c54aa80dc2"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_12-WaveNatureofMatter.tex",
+      "extension": ".tex",
+      "bytes": 20900,
+      "sha": "827a20164b626a1829ec3baa1798a784d74573b1"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_13-Electrodynamics.tex",
+      "extension": ".tex",
+      "bytes": 41221,
+      "sha": "09f112c5d6da7d0876557fe5ce82a0d88cf5ee2a"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_14-Electronics.tex",
+      "extension": ".tex",
+      "bytes": 97314,
+      "sha": "d9f7ebf96d555af32f8e65d1846f5d26644dad1e"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_15-EMradiation.tex",
+      "extension": ".tex",
+      "bytes": 24322,
+      "sha": "f35c197cec3fac0089e2365eef28377beeefdbbb"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_16-OpticalPhenomenaandPropertiesofMatter.tex",
+      "extension": ".tex",
+      "bytes": 95330,
+      "sha": "dca84e02a524f54931a3cb9e8e9557848978f23e"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_17-chapterExercises.tex",
+      "extension": ".tex",
+      "bytes": 12884,
+      "sha": "86962fec23c922505624eb72fbec4494857f0165"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_18-chapterEssayHowacellphoneworks.tex",
+      "extension": ".tex",
+      "bytes": 89,
+      "sha": "c084dd5450c50fd58e5239af8ba3d8d2667febde"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_19-chapterEssayHowaPhysiotherapistusestheConceptofLevers.tex",
+      "extension": ".tex",
+      "bytes": 117,
+      "sha": "9b1cf50d036ee35806b4a934b96aac564f0dcebc"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_2-OrganicMacromolecules.tex",
+      "extension": ".tex",
+      "bytes": 87521,
+      "sha": "5f993342f7b35ec987cbb4a0fab0d8d05d6b1532"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_20-chapterEssayHowaPilotUsesVectors.tex",
+      "extension": ".tex",
+      "bytes": 3537,
+      "sha": "6bb7dd8032e304b503666bc82052413aca7aa40a"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_3-ReactionRates.tex",
+      "extension": ".tex",
+      "bytes": 92480,
+      "sha": "58356196df66fd354de119b29110d6d2eee4be80"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_4-ElectrochemicalReactions.tex",
+      "extension": ".tex",
+      "bytes": 104721,
+      "sha": "c2927112d0e320020e3ab48b1e6dfbc9b93f9c15"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_5-TheChemicalIndustry.tex",
+      "extension": ".tex",
+      "bytes": 100088,
+      "sha": "2204eb77b9fbb288a310dfcf6f7c44db8a2845f6"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_6-MotioninTwoDimensions.tex",
+      "extension": ".tex",
+      "bytes": 134104,
+      "sha": "7e264e4c1adb582b535517fbf0f334255df6b3e9"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_7-MechanicalPropertiesofMatter.tex",
+      "extension": ".tex",
+      "bytes": 27285,
+      "sha": "2afdc6fab259845c08210e44569b32fd0f50c458"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_8-WorkEnergyandPower.tex",
+      "extension": ".tex",
+      "bytes": 56702,
+      "sha": "ecfdd73debaa481285d2515e0456a9b4844d1e63"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhSc_Gr12_Ch_9-DopplerEffect.tex",
+      "extension": ".tex",
+      "bytes": 22203,
+      "sha": "fa77a935b16ad3f24563fca9b29178b2d68a6c91"
+    },
+    {
+      "path": "NCS/physical-science/grade-12/PhysicalScience_Gr12.tex",
+      "extension": ".tex",
+      "bytes": 2680,
+      "sha": "f813e8322614918cfe35f20a1ff684ecfb609954"
+    },
+    {
+      "path": "README.md",
+      "extension": ".md",
+      "bytes": 970,
+      "sha": "c7b8508ece9f442b333d44e5da4d4022a36a06d2"
+    },
+    {
+      "path": "license.txt",
+      "extension": ".txt",
+      "bytes": 19466,
+      "sha": "1d658d6d37633decaec4382fcc8a2c05ac21bdf9"
+    }
+  ],
+  "training_ready": false
+}

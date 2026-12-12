@@ -1,0 +1,35 @@
+﻿[
+    {
+        "name":  "NumPy",
+        "repository":  "https://github.com/numpy/numpy.git",
+        "tag":  "v2.2.0",
+        "refs":  [
+                     "7377d1a5f70eb73664ed5a5d64dec989996ece83\trefs/tags/v2.2.0",
+                     "e7a123b2d3eca9897843791dd698c1803d9a39c2\trefs/tags/v2.2.0^{}"
+                 ],
+        "approval_status":  "pending",
+        "training_ready":  false
+    },
+    {
+        "name":  "SciPy",
+        "repository":  "https://github.com/scipy/scipy.git",
+        "tag":  "v1.15.0",
+        "refs":  [
+                     "206e93a858fb8e2f5dc93f43ca678bfbc23ef12c\trefs/tags/v1.15.0",
+                     "6e246d0b54dd55dc69232a0caae6772228a7ac25\trefs/tags/v1.15.0^{}"
+                 ],
+        "approval_status":  "pending",
+        "training_ready":  false
+    },
+    {
+        "name":  "Matplotlib",
+        "repository":  "https://github.com/matplotlib/matplotlib.git",
+        "tag":  "v3.10.0",
+        "refs":  [
+                     "99e7c3183e8b0dd5f12bc7c5651e248da4142084\trefs/tags/v3.10.0",
+                     "8d64f03a1f501ba0019279bf2f8db3930d1fe33f\trefs/tags/v3.10.0^{}"
+                 ],
+        "approval_status":  "pending",
+        "training_ready":  false
+    }
+]

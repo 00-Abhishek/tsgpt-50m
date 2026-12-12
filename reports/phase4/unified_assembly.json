@@ -1,0 +1,113 @@
+{
+  "phase": "4.7",
+  "statistics": {
+    "input_documents": 1325,
+    "input_reference_tokens": 4112971,
+    "candidate_documents": 1093,
+    "candidate_reference_tokens": 2416615,
+    "excluded_documents": 232
+  },
+  "sources": {
+    "book_2": {
+      "candidate": 14,
+      "excluded": 1
+    },
+    "book_3": {
+      "excluded": 2,
+      "candidate": 16
+    },
+    "book_4": {
+      "candidate": 15,
+      "excluded": 1
+    },
+    "book_22": {
+      "candidate": 318,
+      "excluded": 141
+    },
+    "python_education": {
+      "candidate": 1
+    },
+    "numpy/numpy": {
+      "candidate": 15,
+      "excluded": 1
+    },
+    "scipy/scipy": {
+      "excluded": 8,
+      "candidate": 54
+    },
+    "tudelft_linear_algebra": {
+      "candidate": 13
+    },
+    "open_logic": {
+      "candidate": 585,
+      "excluded": 18
+    },
+    "rust-lang/book": {
+      "candidate": 19,
+      "excluded": 3
+    },
+    "Siyavula/siyavula-books": {
+      "excluded": 36,
+      "candidate": 9
+    },
+    "huggingface/course": {
+      "excluded": 14,
+      "candidate": 24
+    },
+    "pytorch/tutorials": {
+      "candidate": 9
+    },
+    "scikit-learn/scikit-learn": {
+      "excluded": 7,
+      "candidate": 1
+    }
+  },
+  "inputs": {
+    "<project-root>\\YouTubeGPT\\data\\natural\\corpus\\candidates\\mathematics_books.jsonl": "e701a16c82b6123a0694eaec68e693938ba5b07f6e24b0e1fa1a606dc35dd8a0",
+    "<project-root>\\YouTubeGPT\\data\\natural\\processed\\educational\\technical_candidates.jsonl": "1b2fd137ea7e4fe9bbd3216d449f0a00c797eece573232ba7a1a8a5ca9802455",
+    "<project-root>\\YouTubeGPT\\data\\natural\\processed\\bulk\\textbook_candidates.jsonl": "80fde188b9542d84e225eaf2242f9f4ce3bedf5b3633a1e727433712046d23b1",
+    "<project-root>\\YouTubeGPT\\reports\\phase4\\rust_acquisition.json": "33c43edae20318f641a95fe9ebbe9c20fd96e67de40fc8ef391d91089198afa9",
+    "<project-root>\\YouTubeGPT\\reports\\phase4\\siyavula_acquisition.json": "4ee3016581dd450e40ea93eb0b556c3349e34df96b496628ce4e18a76e199549",
+    "<project-root>\\YouTubeGPT\\reports\\phase4\\technical_batch_acquisition.json": "fa77f41c0685ba0aa94122e1fc4c3875a37b77c57a41166f9a4072860ada7682"
+  },
+  "reference_tokenizer_sha256": "cd4256dc3bea4b85e8bf4eddbbdc5db1b03ba744af3c4931c5f6115aa1d3f6c5",
+  "candidate_sha256": "f16ea5c9152f00247f424985e219ede6a72f613544522371b3854ce11e6ad585",
+  "document_conservation_verified": true,
+  "training_ready": false,
+  "approved_training_tokens": 0,
+  "deduplication": {
+    "method": "existing MinHash LSH plus exact Jaccard",
+    "approximate_search": true,
+    "jaccard_threshold": 0.85
+  },
+  "blockers": [
+    "Individual licensing and exceptions review",
+    "Format extraction review (markup/code remains)",
+    "English validation",
+    "Content screening and threshold calibration",
+    "Privacy and qualified review",
+    "Group-disjoint splitting after approval",
+    "Eligible capacity and model size decision"
+  ],
+  "note": "Reference tokens are capacity estimates, not approved training tokens. Prior consolidated corpus not appended.",
+  "validation": {
+    "unique_candidate_ids": true,
+    "decision_ledger_correspondence": true,
+    "reference_token_total": true,
+    "existing_training_loader_rejects_candidates": true,
+    "deterministic_rerun": true
+  },
+  "limitations": [
+    "Raw markup and code need extraction review before final natural-language capacity measurement.",
+    "Privacy regex flags include possible mathematics false positives; exclusions are reversible.",
+    "Existing screening thresholds are uncalibrated; classifier completion cannot grant eligibility."
+  ],
+  "assembly_directory": "<project-root>\\YouTubeGPT\\data\\phase4\\assembled\\v2",
+  "screening": {
+    "models_completed": 2,
+    "documents": 1093,
+    "complete_coverage": true,
+    "thresholds_calibrated": false,
+    "training_ready": false
+  }
+}

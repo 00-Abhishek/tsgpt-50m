@@ -1,0 +1,15 @@
+{
+  "project": "YouTubeGPT",
+  "benchmark": "hellaswag_validation_zero_shot",
+  "scoring": "lm-evaluation-harness style (acc = summed logprob, acc_norm = per-byte)",
+  "checkpoint": "<project-root>\\YouTubeGPT\\checkpoints\\natural\\fineweb_edu_v1\\best.pt",
+  "checkpoint_step": 15265,
+  "parameters": 50202880,
+  "items": 10042,
+  "full_validation_set": true,
+  "acc": 0.2728,
+  "acc_norm": 0.2817,
+  "random_baseline": 0.25,
+  "elapsed_seconds": 49.4,
+  "created_utc": "2026-12-12T11:44:22.948398+00:00"
+}

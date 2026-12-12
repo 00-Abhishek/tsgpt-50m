@@ -1,0 +1,82 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.15",
+  "experiment": "controlled_educational",
+  "created_utc": "2026-11-29T06:15:28.521892+00:00",
+  "device": "NVIDIA GeForce RTX 4060 Ti",
+  "parameters": 3451904,
+  "model_config": {
+    "block_size": 128,
+    "vocab_size": 1014,
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 256,
+    "dropout": 0.1,
+    "bias": true
+  },
+  "completed_steps": 150,
+  "maximum_steps": 500,
+  "tokens_per_step": 1024,
+  "total_token_exposures": 153600,
+  "training_corpus_tokens": 206381,
+  "approximate_corpus_passes": 0.7442545583168994,
+  "best_validation_loss": 6.446636199951172,
+  "best_validation_perplexity": 630.5775843594458,
+  "early_stopping": true,
+  "training_completed": true,
+  "elapsed_seconds": 2.695,
+  "session_peak_allocated_mib": 116.81,
+  "session_peak_reserved_mib": 130.0,
+  "best_checkpoint": "<project-root>\\YouTubeGPT\\checkpoints\\natural\\experiment\\best.pt",
+  "latest_checkpoint": "<project-root>\\YouTubeGPT\\checkpoints\\natural\\experiment\\latest.pt",
+  "best_checkpoint_sha256": "020427dd46a06332e41e6ae14757fafd2f1ff31c049dc1ca44db2c2730193f60",
+  "latest_checkpoint_sha256": "f50b8a9390fcd8747314408a8629a518160fa509543c6292446f7b7d89391e02",
+  "tokenizer_sha256": "bf996026883545638ba02eed7e1e05fc4df2248b9b5e9c6a11c3abe54a317b53",
+  "dataset_manifest_sha256": "c9fd9ece1a8fb61e2b9d21545355172f11c8ed04c920c15c101122049403a900",
+  "evaluation_history": [
+    {
+      "step": 0,
+      "train_loss": 7.002239990234375,
+      "validation_loss": 7.005557250976563
+    },
+    {
+      "step": 25,
+      "train_loss": 4.386912536621094,
+      "validation_loss": 6.446636199951172,
+      "validation_perplexity": 630.5775843594458
+    },
+    {
+      "step": 50,
+      "train_loss": 2.6627074241638184,
+      "validation_loss": 6.7552083969116214,
+      "validation_perplexity": 858.5186438812972
+    },
+    {
+      "step": 75,
+      "train_loss": 1.8196144819259643,
+      "validation_loss": 7.588319158554077,
+      "validation_perplexity": 1974.991075427402
+    },
+    {
+      "step": 100,
+      "train_loss": 1.4285716652870177,
+      "validation_loss": 8.05431308746338,
+      "validation_perplexity": 3147.3404936043034
+    },
+    {
+      "step": 125,
+      "train_loss": 1.216915339231491,
+      "validation_loss": 8.560408449172973,
+      "validation_perplexity": 5220.813173838335
+    },
+    {
+      "step": 150,
+      "train_loss": 1.091178572177887,
+      "validation_loss": 8.526093530654908,
+      "validation_perplexity": 5044.700325140768
+    }
+  ],
+  "test_set_used": false,
+  "synthetic": true,
+  "production_ready": false
+}

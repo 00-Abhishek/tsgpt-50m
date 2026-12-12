@@ -1,0 +1,206 @@
+{
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.9",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "torch_version": "2.11.0+cu128",
+  "cuda_runtime": "12.8",
+  "synthetic_test_only": true,
+  "training_ready": false,
+  "configuration": {
+    "project": "YouTubeGPT",
+    "version": "v0.2",
+    "phase": "2.9",
+    "seed": 42,
+    "model": {
+      "vocab_size": 16384,
+      "block_size": 512,
+      "n_layer": 8,
+      "n_head": 10,
+      "n_embd": 640,
+      "dropout": 0.0,
+      "bias": true
+    },
+    "benchmark": {
+      "micro_batch_sizes": [
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "effective_batch_size": 64,
+      "warmup_updates": 3,
+      "measured_updates": 5,
+      "minimum_free_vram_mib": 1024,
+      "stop_after_oom": true,
+      "stop_after_memory_limit": true
+    },
+    "optimization": {
+      "precision": "bfloat16",
+      "optimizer": "AdamW",
+      "learning_rate": 0.0003,
+      "weight_decay": 0.1,
+      "betas": [
+        0.9,
+        0.95
+      ],
+      "gradient_clip": 1.0,
+      "fused_optimizer": true,
+      "torch_compile": false,
+      "allow_tf32": true
+    },
+    "policy": {
+      "synthetic_test_only": true,
+      "allow_unapproved_corpus": false,
+      "allow_training_promotion": false
+    }
+  },
+  "initial_memory": {
+    "free_mib": 7075.0,
+    "total_mib": 8187.5,
+    "allocated_mib": 0.0,
+    "reserved_mib": 0.0
+  },
+  "results": [
+    {
+      "status": "success",
+      "parameters": 50202880,
+      "micro_batch_size": 2,
+      "gradient_accumulation": 32,
+      "effective_batch_size": 64,
+      "context_length": 512,
+      "tokens_per_update": 32768,
+      "warmup_updates": 3,
+      "measured_updates": 5,
+      "measured_tokens": 163840,
+      "measured_seconds": 12.2421,
+      "mean_update_seconds": 2.4484,
+      "median_update_seconds": 2.2535,
+      "tokens_per_second": 13383.33,
+      "peak_allocated_mib": 1278.9,
+      "peak_reserved_mib": 1300.0,
+      "minimum_observed_free_mib": 5733.0,
+      "initial_memory": {
+        "free_mib": 7075.0,
+        "total_mib": 8187.5,
+        "allocated_mib": 0.0,
+        "reserved_mib": 0.0
+      },
+      "final_memory": {
+        "free_mib": 5733.0,
+        "total_mib": 8187.5,
+        "allocated_mib": 797.74,
+        "reserved_mib": 1300.0
+      },
+      "mean_loss": 9.778728485107422,
+      "maximum_gradient_norm": 0.22643712162971497,
+      "finite_updates": true,
+      "update_times": [
+        2.184666600001947,
+        3.716260900000634,
+        2.523955599997862,
+        2.253503699997964,
+        1.5637102000000596
+      ]
+    },
+    {
+      "status": "success",
+      "parameters": 50202880,
+      "micro_batch_size": 4,
+      "gradient_accumulation": 16,
+      "effective_batch_size": 64,
+      "context_length": 512,
+      "tokens_per_update": 32768,
+      "warmup_updates": 3,
+      "measured_updates": 5,
+      "measured_tokens": 163840,
+      "measured_seconds": 7.0119,
+      "mean_update_seconds": 1.4024,
+      "median_update_seconds": 1.386,
+      "tokens_per_second": 23366.02,
+      "peak_allocated_mib": 1644.34,
+      "peak_reserved_mib": 1748.0,
+      "minimum_observed_free_mib": 5285.0,
+      "initial_memory": {
+        "free_mib": 6979.0,
+        "total_mib": 8187.5,
+        "allocated_mib": 17.25,
+        "reserved_mib": 54.0
+      },
+      "final_memory": {
+        "free_mib": 5285.0,
+        "total_mib": 8187.5,
+        "allocated_mib": 792.96,
+        "reserved_mib": 1748.0
+      },
+      "mean_loss": 9.777994155883789,
+      "maximum_gradient_norm": 0.23020151257514954,
+      "finite_updates": true,
+      "update_times": [
+        1.3860037999984343,
+        1.3999494000017876,
+        1.139126000001852,
+        1.3611450999997032,
+        1.7256658999976935
+      ]
+    },
+    {
+      "status": "memory_limit",
+      "micro_batch_size": 8,
+      "gradient_accumulation": 8,
+      "minimum_observed_free_mib": 625.36,
+      "completed_updates": 3
+    }
+  ],
+  "recommended_configuration": {
+    "status": "success",
+    "parameters": 50202880,
+    "micro_batch_size": 4,
+    "gradient_accumulation": 16,
+    "effective_batch_size": 64,
+    "context_length": 512,
+    "tokens_per_update": 32768,
+    "warmup_updates": 3,
+    "measured_updates": 5,
+    "measured_tokens": 163840,
+    "measured_seconds": 7.0119,
+    "mean_update_seconds": 1.4024,
+    "median_update_seconds": 1.386,
+    "tokens_per_second": 23366.02,
+    "peak_allocated_mib": 1644.34,
+    "peak_reserved_mib": 1748.0,
+    "minimum_observed_free_mib": 5285.0,
+    "initial_memory": {
+      "free_mib": 6979.0,
+      "total_mib": 8187.5,
+      "allocated_mib": 17.25,
+      "reserved_mib": 54.0
+    },
+    "final_memory": {
+      "free_mib": 5285.0,
+      "total_mib": 8187.5,
+      "allocated_mib": 792.96,
+      "reserved_mib": 1748.0
+    },
+    "mean_loss": 9.777994155883789,
+    "maximum_gradient_norm": 0.23020151257514954,
+    "finite_updates": true,
+    "update_times": [
+      1.3860037999984343,
+      1.3999494000017876,
+      1.139126000001852,
+      1.3611450999997032,
+      1.7256658999976935
+    ]
+  },
+  "config_sha256": "a5289ea0c7bd99df1be98ab261dc55a0cda9bdf9bacf2edf3b48de71ea9e12f1",
+  "script_sha256": "ac573ff5fbaf4a33319304d71a67275f946fc81486f7fdc95e0d43c8cf621270",
+  "model_source_hashes": {
+    "__init__.py": "3fa49735eb094a8bae0c69b530e667e3bf28627035c4b8aa22a9664691e2a9ea",
+    "attention.py": "e6a4a9e0362a6a4f0493c833d0f74826c4644cee756a7a8e30c32c111cbdad25",
+    "config.py": "7cdf933d6e17daa7ab55ad8fe7c32162e51e972b909f042a912ec7923c428a85",
+    "gpt.py": "98e5746ec85c2e26df9e1100d8d4bbc49e146de239909148e3d91a5d9e533d34",
+    "transformer.py": "067927b9238578330312cf848b6d2cb0736a8402500d00d92b7eb7c62726b901"
+  }
+}

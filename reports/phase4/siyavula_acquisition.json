@@ -1,0 +1,504 @@
+{
+  "project": "YouTubeGPT",
+  "repository": "Siyavula/siyavula-books",
+  "revision": "a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c",
+  "downloaded_files": 53,
+  "educational_documents": 45,
+  "total_bytes": 2113871,
+  "categories": {
+    "provenance": 8,
+    "mathematics_grade_10": 18,
+    "mathematics_grade_11": 17,
+    "mathematics_grade_12": 10
+  },
+  "category_bytes": {
+    "provenance": 66398,
+    "mathematics_grade_10": 1142286,
+    "mathematics_grade_11": 489677,
+    "mathematics_grade_12": 415510
+  },
+  "elapsed_seconds": 4.031,
+  "integrity_verified": true,
+  "license_review": "pending",
+  "content_approval": "pending",
+  "training_ready": false,
+  "files": [
+    {
+      "path": "CAPS/mathematics/grade-10/EverythingMathsTitlePages.tex",
+      "category": "provenance",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/EverythingMathsTitlePages.tex",
+      "bytes": 6848,
+      "sha256": "aaf82a87cf3785e5c4b6208f18670217a43e3e67f64f648e8219c5554bb21802",
+      "git_blob_sha1": "571283fc12617f1f136de7a39e307aed8242f9dc",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-AlgebraicExpressions.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-AlgebraicExpressions.tex",
+      "bytes": 66483,
+      "sha256": "01898ae48a314cf480b86106e5c0bc4de628787b45f722470805656b2bcae1f6",
+      "git_blob_sha1": "bdc8f180112eeec06fa4b8d55b8cd2f1a0be988c",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-AnalyticalGeometry.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-AnalyticalGeometry.tex",
+      "bytes": 51863,
+      "sha256": "9c1e651ab9877ea1f3eddad44d11a3e2c9f07101b5c1ec24e3a06ae196bffd45",
+      "git_blob_sha1": "2aadbe38006704ab7b158554816b91295049460e",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-AverageGradient.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-AverageGradient.tex",
+      "bytes": 26704,
+      "sha256": "b66b8597e0140f1ed733e4897f73f0c04ba4bd829e54f5ea161ecfcaed275af1",
+      "git_blob_sha1": "debde2aebcbc01d26bc61bc7f7183bdaf9c735e9",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EquationsandInequalities.tex",
+      "bytes": 45543,
+      "sha256": "454a4f3080082a9ac9aed0e53e1d739cb23f7869cddce831cb5b34d30b45a982",
+      "git_blob_sha1": "5cc8e5b24f628f365ddee5dc0da6661837d06b78",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-EstimatingSurds.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-EstimatingSurds.tex",
+      "bytes": 13943,
+      "sha256": "75ad58280cb608952d86ccf8c236957f892a26f3d8b04f75a6c1a8b02355b436",
+      "git_blob_sha1": "2fec98876e7fa372ccaddce05baa0a841072cfbc",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Exponentials.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Exponentials.tex",
+      "bytes": 20763,
+      "sha256": "88039cf92aa08546d8ec1923ab67b5dd0d6e7bec1b53a605f0bef253f11b5da3",
+      "git_blob_sha1": "941703e4c364c4938861f89d60931889a6a276b1",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Finance.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Finance.tex",
+      "bytes": 34252,
+      "sha256": "39461688e3cb392c910ac292f2f7c9a8bda2d49797da93e6e3236e78962bcc25",
+      "git_blob_sha1": "d04312db6535ea7ad7ae765da10367d782ab5aea",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-FunctionsAndGraphs.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-FunctionsAndGraphs.tex",
+      "bytes": 153658,
+      "sha256": "ead111beec981c3544be9286728cb8710f85a7cd3fe1ea58016054db8673ca8c",
+      "git_blob_sha1": "68a25c63bdf939ee2a2ab61fb58936256c3a0260",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Geometry.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Geometry.tex",
+      "bytes": 188228,
+      "sha256": "2eb44ae81f5fff3052a4041b1165e67ee1209aa7acec152c5ad7f4561dfa76e2",
+      "git_blob_sha1": "4a6b06a8018bf9360cdbed9d7597279bee04fe33",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-GeometryBasics.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-GeometryBasics.tex",
+      "bytes": 42554,
+      "sha256": "3d06827eb96c8097e9fc3fdd254f92c84cbcd05c57b03f6989c27a7ef593c325",
+      "git_blob_sha1": "2a35ef780494a5042623b848b1d343b8546eb089",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-IrrationalNumbersAndRounding.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-IrrationalNumbersAndRounding.tex",
+      "bytes": 14166,
+      "sha256": "1a3d7995b2e37e8d0ccd990fc37ef3912ec6906cf52c8e35e9e85b9edf41f50d",
+      "git_blob_sha1": "7755f1b676548ed3afce73c4697d432bb70dac81",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Measurement.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Measurement.tex",
+      "bytes": 135000,
+      "sha256": "01ffcbf5d55c7587dce3b88d9de4e95b5ef1324248693428f1e5c946d0a7e7e1",
+      "git_blob_sha1": "c1939ab316deec5641d61f8552d39cba9f349e07",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-NumberPatterns.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-NumberPatterns.tex",
+      "bytes": 21592,
+      "sha256": "40a0ce62eeda845d5b31c5428e13483b77ff3feecfb687f7f148a2e196afc812",
+      "git_blob_sha1": "e32b09fdfa921f1a733ec9edfcc17b6330fb1911",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Probability.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Probability.tex",
+      "bytes": 50276,
+      "sha256": "86405cf03c1cde16550f6640a79a0e5586410c1531aceac3e0dbb14891d4f8d8",
+      "git_blob_sha1": "cf90af4699f868b540e53b3c251f5416598c003b",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-ProductsAndFactors.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-ProductsAndFactors.tex",
+      "bytes": 102032,
+      "sha256": "4ab97341e668ef6cadc116aa5793f398b6ae4d15485c7dcb561817c26f6a94b6",
+      "git_blob_sha1": "c8db36e757a4f024a816f8955f87677233c7d460",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-RationalNumbers.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-RationalNumbers.tex",
+      "bytes": 25193,
+      "sha256": "789156cf3020ddbe9efac8a4f2c55dcdf422028e935827af3df76f7dcd66becd",
+      "git_blob_sha1": "d7d2a85fa909bb947e0f3489ba63aa79333a4ada",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Statistics.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Statistics.tex",
+      "bytes": 62587,
+      "sha256": "49e3a5db8ccd868f053884d1ab6ba486a4ce7c631f4849a09624f09bf17f83ee",
+      "git_blob_sha1": "61df0f20765e6354d42a0d006926f057c0b51938",
+      "training_ready": false
+    },
+    {
+      "path": "CAPS/mathematics/grade-10/Gr10-Trigonometry.tex",
+      "category": "mathematics_grade_10",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/CAPS/mathematics/grade-10/Gr10-Trigonometry.tex",
+      "bytes": 87449,
+      "sha256": "5471101b1717680b5c84cb06f41f4a05084b9101c6a826f9a024f5bb47fea6d1",
+      "git_blob_sha1": "9d584d2db02da2e35be1a7c7f54787a389ceadae",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/EverythingMathsTitlePages.tex",
+      "category": "provenance",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/EverythingMathsTitlePages.tex",
+      "bytes": 6686,
+      "sha256": "626c490066e15776f35e273eef5d726c87991d436c0e44dbfb972a6c84440f78",
+      "git_blob_sha1": "faef46511d9793d51af950ac49af3d85f29af0f0",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_1-chapterIntroductiontoBook.tex",
+      "category": "provenance",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_1-chapterIntroductiontoBook.tex",
+      "bytes": 3121,
+      "sha256": "904ded6a62e4e197bacde198c87efd3b61c238e621e72b14fc7edc04d695be72",
+      "git_blob_sha1": "71b0569796125efc8f1344bd985496957ba3e9f9",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_10-MathematicalModels.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_10-MathematicalModels.tex",
+      "bytes": 17717,
+      "sha256": "e3125ad2e9a7851259656e918eefee279dfe333e9eac30f65aab5c121cad4335",
+      "git_blob_sha1": "086f96ef77f3b4b60188b4c3d887958643326455",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_11-QuadraticFunctionsandGraphs.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_11-QuadraticFunctionsandGraphs.tex",
+      "bytes": 17841,
+      "sha256": "cea03bdcc09f6090cc96bae3413226d0dbefb4f291409f01b150d7cd60a616a6",
+      "git_blob_sha1": "990db7e00378b72f5f66130aca58ed4b9f9b10b6",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_12-HyperbolicFunctionsandGraphs.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_12-HyperbolicFunctionsandGraphs.tex",
+      "bytes": 14963,
+      "sha256": "984c851e57394a3bf50fe7a6eb492eeaf89e3856eacb3b82749273ba2c09df2a",
+      "git_blob_sha1": "718538f55d57b7ad3a746278f773342dcdf68372",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_13-ExponentialFunctionsandGraphs.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_13-ExponentialFunctionsandGraphs.tex",
+      "bytes": 12740,
+      "sha256": "bf52467e76fc2880edc44ea7bbaeef4041b9d34dde4098bb3d26ec8f0ca62a2a",
+      "git_blob_sha1": "79ee59984f9555159a2f62a86afd0832c416414f",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_14-GradientataPoint.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_14-GradientataPoint.tex",
+      "bytes": 8234,
+      "sha256": "016fbb76e0674c8564965004a608a60c33aeb55bc53891ab007c6ae14d1e6712",
+      "git_blob_sha1": "52fa664f03b08cc7cd32a22bc5777d6fab3093e5",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_16-Geometry.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_16-Geometry.tex",
+      "bytes": 97164,
+      "sha256": "1a2cb342c02f2d2d05af5025fd95e4b8ba6b1190c17821ac6f3833b77b3be0b0",
+      "git_blob_sha1": "b868514b9f664d0ef924d6c14ed986d3fc3d993b",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_17-Trigonometry.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_17-Trigonometry.tex",
+      "bytes": 112789,
+      "sha256": "66e7bca34c423eafa7ebdc81c1d333ea4cafbf10ba5a8751bec43ef27cce39cb",
+      "git_blob_sha1": "ee77ec41715b0b367b8339add8ecff77180e6369",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_18-Statistics.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_18-Statistics.tex",
+      "bytes": 59841,
+      "sha256": "1c52f2e89af2533416c74d0c79ee2278c7765e3d035d04d936a173e8b4aa1019",
+      "git_blob_sha1": "5f4e2914e13e091a75c468da94063bfd89992e96",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_19-IndependentandDependentEvents.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_19-IndependentandDependentEvents.tex",
+      "bytes": 16396,
+      "sha256": "c1534754d7ff2111e61136294a27cd1ad80a893db6a81acd615b6b01ceded814",
+      "git_blob_sha1": "23c4dbebfc7ae83ab0eb7f3214330d6f8bf76173",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_2-Exponents.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_2-Exponents.tex",
+      "bytes": 7382,
+      "sha256": "1837ad4e8cdc31102104a623d6a13ad235b2eb697c35292c5b44176d80202f4e",
+      "git_blob_sha1": "39fff9d105cac1ee96d7fbbc347ad21261543daf",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_20-chapterGNUFreeDocumentationLicenselabelfdl.tex",
+      "category": "provenance",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_20-chapterGNUFreeDocumentationLicenselabelfdl.tex",
+      "bytes": 21440,
+      "sha256": "79b49ca74786e9b2a95a2b9bb51d38b1b4e2681ba3d30870b5670ef313495c83",
+      "git_blob_sha1": "6e5c7743eafa000fde512085b774ff7bc560a62f",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_3-Surds.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_3-Surds.tex",
+      "bytes": 11560,
+      "sha256": "ed8c54f5c7bf2d0e0b9683bcdcb8a7b7700cb16b35fafc4029bb17412af6050a",
+      "git_blob_sha1": "2296c0f6d467757a9cebad8ff550a531c23a7444",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_4-ErrorMargins.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_4-ErrorMargins.tex",
+      "bytes": 5986,
+      "sha256": "f5f6b5caa2935ec284c982aa45faf489ed29a51bd570f1cd25bc976f31cc0878",
+      "git_blob_sha1": "e4763e726d4aab02cc3a34c1e8cd75e7a56bbfc7",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_5-QuadraticSequences.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_5-QuadraticSequences.tex",
+      "bytes": 20271,
+      "sha256": "096a10e00ee8c091fde9e4c7abc29bb28458e53a5f03c73256cf1a62e34eea7d",
+      "git_blob_sha1": "752addcdef1c6442c3beb077f924a5c7b53e4452",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_6-Finance.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_6-Finance.tex",
+      "bytes": 38213,
+      "sha256": "b7ee4cb2412e0029b7e2a3dd28dc7e525c28179d0f3e7c9b8cfb9612ae97b58c",
+      "git_blob_sha1": "a6e73fde8ac75b3541247793e24d45e1a87c3de5",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_7-SolvingQuadraticEquations.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_7-SolvingQuadraticEquations.tex",
+      "bytes": 29704,
+      "sha256": "8846c34d2d8b3e9020abf70322018e7760e38631111be908df6d020a113ec035",
+      "git_blob_sha1": "3d92b1d34a71a326002bb6794f66372127232628",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_8-SolvingQuadraticInequalities.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_8-SolvingQuadraticInequalities.tex",
+      "bytes": 10216,
+      "sha256": "547cdbe11f4eb439bf57b0249862974ee144341a4ff21ade30337152b210bd24",
+      "git_blob_sha1": "f4ec40efa2c5bcfee91da05903fdec3f996711fb",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-11/Mathematics_Gr11_Ch_9-SolvingSimultaneousEquations.tex",
+      "category": "mathematics_grade_11",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-11/Mathematics_Gr11_Ch_9-SolvingSimultaneousEquations.tex",
+      "bytes": 8660,
+      "sha256": "b639efdc31100b17b009645638be1e9e2a382cc66d7a8642aacb9708c2cca545",
+      "git_blob_sha1": "7fb0294f1a5d78d0bceb4209d5e6e640ef2279bc",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-12/EverythingMathsTitlePages.tex",
+      "category": "provenance",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-12/EverythingMathsTitlePages.tex",
+      "bytes": 6634,
+      "sha256": "913d861d1e77a9e5b0f58e9db15d9fb719b12a4cc59905c162c57582b431d5f4",
+      "git_blob_sha1": "c3dc90bd52da736a58132e8998e9513e546dc611",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_1-chapterIntroductiontoBook.tex",
+      "category": "provenance",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-12/Mathematics_Gr12_Ch_1-chapterIntroductiontoBook.tex",
+      "bytes": 1233,
+      "sha256": "3df546f94bdb605051a523307dd661252aa63d7fe8420b7d5c0f4bb19d56ce4e",
+      "git_blob_sha1": "c5275f4a7fb33be820b5eb0e46e82d39bc1e1b7b",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_10-Trigonometry.tex",
+      "category": "mathematics_grade_12",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-12/Mathematics_Gr12_Ch_10-Trigonometry.tex",
+      "bytes": 40593,
+      "sha256": "8d86dbffb37a3b423728f14e19c57a2ed6cd9f4fa18ace231ec0da92d79f6611",
+      "git_blob_sha1": "7c24f8609786a601bee6fad749b4f45c7afd36f8",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_11-Statistics.tex",
+      "category": "mathematics_grade_12",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-12/Mathematics_Gr12_Ch_11-Statistics.tex",
+      "bytes": 52843,
+      "sha256": "c8888494df812630de99a357ad6f2cd9b5d16ca95c5bd46d0ef02412b29fbb59",
+      "git_blob_sha1": "3de59e3f6b55d9c10ca910a7b9f88ef3ac7f8788",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_12-CombinationsandPermutations.tex",
+      "category": "mathematics_grade_12",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-12/Mathematics_Gr12_Ch_12-CombinationsandPermutations.tex",
+      "bytes": 23656,
+      "sha256": "f6d311cddf880c6ad8310d4a39f9f405df66434f27f7e693879deb0467a69f94",
+      "git_blob_sha1": "415dcbe233c29c11afbb4d71294d2134de9559fd",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_2-Logarithms.tex",
+      "category": "mathematics_grade_12",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-12/Mathematics_Gr12_Ch_2-Logarithms.tex",
+      "bytes": 22233,
+      "sha256": "1f5f26ff955260c354037da8a5470ceb10bb00964880476a46c8b8441cf17cb5",
+      "git_blob_sha1": "017ea4156b4643a7cc2319238ba9c063ccc92ac8",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_3-SequencesandSeries.tex",
+      "category": "mathematics_grade_12",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-12/Mathematics_Gr12_Ch_3-SequencesandSeries.tex",
+      "bytes": 46349,
+      "sha256": "a1e62ad2a5a98ee4c75eb9ed42e358f7818f1327a30915a2d01864bc4edef94a",
+      "git_blob_sha1": "a9dda149afcd1d2ff73d2680d1bc93393c351bc8",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_4-Finance.tex",
+      "category": "mathematics_grade_12",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-12/Mathematics_Gr12_Ch_4-Finance.tex",
+      "bytes": 45688,
+      "sha256": "b385c7309ff1d0c4263ab5e58558883a45a65cc2c9a2cd152c42963c7270dcc3",
+      "git_blob_sha1": "a0e95ae3fb59043d55d5cd310b7e1606432170d7",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_5-FactorisingCubicPolynomials.tex",
+      "category": "mathematics_grade_12",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-12/Mathematics_Gr12_Ch_5-FactorisingCubicPolynomials.tex",
+      "bytes": 12166,
+      "sha256": "53c09474acf9a65c10118004d90c51b1611cb61a36b34b1dbd4087518c50a89f",
+      "git_blob_sha1": "9ea869640d983466c675ff3b4e6be131a269c539",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_6-FunctionsandGraphs.tex",
+      "category": "mathematics_grade_12",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-12/Mathematics_Gr12_Ch_6-FunctionsandGraphs.tex",
+      "bytes": 21133,
+      "sha256": "a6de1ff80c7e609f859a8d34ba2b11922ad9cf20d59cdd2a24830b9209e9c68c",
+      "git_blob_sha1": "6931c9104312a0c5dc62251965ebad841580adfd",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_7-DifferentialCalculus.tex",
+      "category": "mathematics_grade_12",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-12/Mathematics_Gr12_Ch_7-DifferentialCalculus.tex",
+      "bytes": 54146,
+      "sha256": "3b8c00a7ad4fb338fb09f2334b8bde28638d2765d613727fecf28e5df2275086",
+      "git_blob_sha1": "5a0b9d5874b6de0af63269679a1c82c1dd5bd2fe",
+      "training_ready": false
+    },
+    {
+      "path": "NCS/mathematics/grade-12/Mathematics_Gr12_Ch_9-Geometry.tex",
+      "category": "mathematics_grade_12",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/NCS/mathematics/grade-12/Mathematics_Gr12_Ch_9-Geometry.tex",
+      "bytes": 96703,
+      "sha256": "7677d43d7fdadb6c3f90136dab8d42b41ba026368d4eef9f9734b8732e619dad",
+      "git_blob_sha1": "40d3d4e785efcc2677669d59ac5034eadbaadbc5",
+      "training_ready": false
+    },
+    {
+      "path": "README.md",
+      "category": "provenance",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/README.md",
+      "bytes": 970,
+      "sha256": "b3fdf9bbcbec089de026de4c7ba0fbdb7eae75e917e7a628c0a347702b42ea5a",
+      "git_blob_sha1": "c7b8508ece9f442b333d44e5da4d4022a36a06d2",
+      "training_ready": false
+    },
+    {
+      "path": "license.txt",
+      "category": "provenance",
+      "source_url": "https://raw.githubusercontent.com/Siyavula/siyavula-books/a8cc045a3cc2a699b8fa025541e26b0fa60e2a0c/license.txt",
+      "bytes": 19466,
+      "sha256": "5138a74ac20f2965d97b2a9c35219ca74e24f4a93618b33f0e36e4b3c7873197",
+      "git_blob_sha1": "1d658d6d37633decaec4382fcc8a2c05ac21bdf9",
+      "training_ready": false
+    }
+  ]
+}

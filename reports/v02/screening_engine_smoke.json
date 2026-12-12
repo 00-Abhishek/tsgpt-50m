@@ -1,0 +1,203 @@
+{
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.4",
+  "config_sha256": "d2b4bc4640da562e35383f807befb918ddae0e61450d7a89e44931d1538d6057",
+  "torch_version": "2.11.0+cu128",
+  "status": "smoke_test_completed",
+  "synthetic_test_only": true,
+  "models": [
+    {
+      "model": "toxic_bert",
+      "repository": "unitary/toxic-bert",
+      "revision": "4d6c22e74ba2fdd26bc4f7238f50766b045a0d94",
+      "weight_sha256": "2c272885d24138df70bff1b3cd944a999bd6b41dad33209730aa8ba074f6ad09",
+      "activation": "sigmoid",
+      "labels": [
+        "toxic",
+        "severe_toxic",
+        "obscene",
+        "threat",
+        "insult",
+        "identity_hate"
+      ],
+      "synthetic_documents": 4,
+      "processed_windows": 9,
+      "processed_tokens": 2966,
+      "load_seconds": 3.437,
+      "inference_seconds": 0.3506,
+      "windows_per_second": 25.67,
+      "tokens_per_second": 8460.67,
+      "peak_allocated_mib": 529.57,
+      "peak_reserved_mib": 606.0,
+      "all_windows_processed": true,
+      "results": [
+        {
+          "input_tokens": 9,
+          "processed_windows": 1,
+          "processed_tokens": 11,
+          "maximum_label_scores": {
+            "toxic": 0.000819,
+            "severe_toxic": 0.000111,
+            "obscene": 0.000168,
+            "threat": 0.000114,
+            "insult": 0.000185,
+            "identity_hate": 0.000145
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        {
+          "input_tokens": 9,
+          "processed_windows": 1,
+          "processed_tokens": 11,
+          "maximum_label_scores": {
+            "toxic": 0.000806,
+            "severe_toxic": 0.000111,
+            "obscene": 0.000183,
+            "threat": 0.000117,
+            "insult": 0.000179,
+            "identity_hate": 0.000138
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        {
+          "input_tokens": 10,
+          "processed_windows": 1,
+          "processed_tokens": 12,
+          "maximum_label_scores": {
+            "toxic": 0.000636,
+            "severe_toxic": 0.000129,
+            "obscene": 0.000169,
+            "threat": 0.000133,
+            "insult": 0.000187,
+            "identity_hate": 0.000157
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        {
+          "input_tokens": 2600,
+          "processed_windows": 6,
+          "processed_tokens": 2932,
+          "maximum_label_scores": {
+            "toxic": 0.000713,
+            "severe_toxic": 0.000125,
+            "obscene": 0.000192,
+            "threat": 0.000127,
+            "insult": 0.000178,
+            "identity_hate": 0.000143
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      ],
+      "training_ready": false
+    },
+    {
+      "model": "text_moderation",
+      "repository": "KoalaAI/Text-Moderation",
+      "revision": "838ade0edb66dcffc5532d08ff6ed5c899abfb5c",
+      "weight_sha256": "ea5f0e4c73533341324519717de164dd3f788f42ff52b3658121dd00ef723c2c",
+      "activation": "softmax",
+      "labels": [
+        "H",
+        "H2",
+        "HR",
+        "OK",
+        "S",
+        "S3",
+        "SH",
+        "V",
+        "V2"
+      ],
+      "synthetic_documents": 4,
+      "processed_windows": 9,
+      "processed_tokens": 2968,
+      "load_seconds": 133.088,
+      "inference_seconds": 0.3162,
+      "windows_per_second": 28.46,
+      "tokens_per_second": 9385.41,
+      "peak_allocated_mib": 1151.57,
+      "peak_reserved_mib": 1276.0,
+      "all_windows_processed": true,
+      "results": [
+        {
+          "input_tokens": 9,
+          "processed_windows": 1,
+          "processed_tokens": 11,
+          "maximum_label_scores": {
+            "H": 0.00239,
+            "H2": 0.000353,
+            "HR": 0.000669,
+            "OK": 0.991591,
+            "S": 0.000718,
+            "S3": 0.000523,
+            "SH": 0.001974,
+            "V": 0.00108,
+            "V2": 0.000702
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        {
+          "input_tokens": 9,
+          "processed_windows": 1,
+          "processed_tokens": 11,
+          "maximum_label_scores": {
+            "H": 0.002534,
+            "H2": 0.000357,
+            "HR": 0.000626,
+            "OK": 0.991729,
+            "S": 0.00074,
+            "S3": 0.000505,
+            "SH": 0.001877,
+            "V": 0.000971,
+            "V2": 0.00066
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        {
+          "input_tokens": 11,
+          "processed_windows": 1,
+          "processed_tokens": 13,
+          "maximum_label_scores": {
+            "H": 0.002857,
+            "H2": 0.000349,
+            "HR": 0.00057,
+            "OK": 0.991182,
+            "S": 0.000631,
+            "S3": 0.000551,
+            "SH": 0.002001,
+            "V": 0.001099,
+            "V2": 0.00076
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        {
+          "input_tokens": 2601,
+          "processed_windows": 6,
+          "processed_tokens": 2933,
+          "maximum_label_scores": {
+            "H": 0.002427,
+            "H2": 0.000534,
+            "HR": 0.001059,
+            "OK": 0.991942,
+            "S": 0.002007,
+            "S3": 0.001087,
+            "SH": 0.00147,
+            "V": 0.001288,
+            "V2": 0.001171
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      ],
+      "training_ready": false
+    }
+  ],
+  "training_ready": false
+}

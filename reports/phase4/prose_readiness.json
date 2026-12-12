@@ -1,0 +1,59 @@
+{
+  "phase": "4.7",
+  "assembly_directory": "<project-root>\\YouTubeGPT\\data\\phase4\\assembled\\prose_v3",
+  "statistics": {
+    "input_documents": 1325,
+    "input_reference_tokens": 2629803,
+    "candidate_documents": 1034,
+    "candidate_reference_tokens": 1587143,
+    "excluded_documents": 291
+  },
+  "candidate_sha256": "42fbdf29548737f7900ca1b64f8afa900856b55917797e3d11b8fe49bf278491",
+  "screening_models_completed": 2,
+  "screening_coverage_complete": true,
+  "thresholds_calibrated": false,
+  "exclusion_reasons": {
+    "phone_indicator": 212,
+    "low_alpha_ratio": 39,
+    "high_repetition": 13,
+    "too_short_words": 49,
+    "too_short_chars": 2,
+    "english_language_review": 5,
+    "near_duplicate": 1,
+    "email_indicator": 1
+  },
+  "extraction_warnings": {
+    "rst_directive_or_role_review": 82,
+    "tex_custom_macro_and_math_review": 648,
+    "mdx_component_review": 38
+  },
+  "initial_target_tokens": 5000000,
+  "main_target_tokens": 50000000,
+  "approved_training_tokens": 0,
+  "training_ready": false,
+  "review_queue": "<project-root>\\YouTubeGPT\\data\\phase4\\assembled\\prose_v3\\review_queue.jsonl",
+  "policy_source": "D:/YouTubeGPT/configs/natural/corpus_execution_plan.json",
+  "next_steps": [
+    "Resolve extraction and exclusion reviews",
+    "Complete source eligibility and calibrated qualified review",
+    "Measure eligible capacity and choose model size",
+    "Group-disjoint splits and train-only tokenizer",
+    "Natural-language pretraining",
+    "Held-out capability evaluation and local inference",
+    "Instruction tuning if chat is required",
+    "Export, website integration, release and paper"
+  ],
+  "validation": {
+    "document_text_identity": true,
+    "screening_hashes": true,
+    "automatic_promotion": false
+  },
+  "reviewer_available": false,
+  "remaining_initial_candidate_tokens": 3412857,
+  "tests": {
+    "extraction_regressions_passed": 5,
+    "no_extraction_exceptions": true,
+    "training_loader_rejects_unapproved_corpus": true
+  },
+  "completion_status": "Not complete: review, eligible corpus capacity, training and evaluation outstanding"
+}

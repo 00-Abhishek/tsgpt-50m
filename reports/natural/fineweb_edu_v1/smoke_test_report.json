@@ -1,0 +1,55 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.15",
+  "experiment": "fineweb_edu_v1",
+  "created_utc": "2026-12-03T14:03:44.293254+00:00",
+  "device": "NVIDIA GeForce RTX 4060 Ti",
+  "parameters": 50202880,
+  "model_config": {
+    "vocab_size": 16384,
+    "block_size": 512,
+    "n_layer": 8,
+    "n_head": 10,
+    "n_embd": 640,
+    "dropout": 0.0,
+    "bias": true
+  },
+  "completed_steps": 200,
+  "maximum_steps": 15265,
+  "tokens_per_step": 65536,
+  "total_token_exposures": 13107200,
+  "training_corpus_tokens": 1000428344,
+  "approximate_corpus_passes": 0.013101588013383994,
+  "best_validation_loss": 6.161119365692139,
+  "best_validation_perplexity": 473.95831068804716,
+  "early_stopping": false,
+  "training_completed": false,
+  "elapsed_seconds": 221.435,
+  "session_peak_allocated_mib": 1642.95,
+  "session_peak_reserved_mib": 1732.0,
+  "best_checkpoint": "<project-root>\\YouTubeGPT\\checkpoints\\natural\\fineweb_edu_v1\\best.pt",
+  "latest_checkpoint": "<project-root>\\YouTubeGPT\\checkpoints\\natural\\fineweb_edu_v1\\latest.pt",
+  "best_checkpoint_sha256": "cebad07f662ab02683ad21767e3d996c779af4dddba9131df71a7dff2d53b54b",
+  "latest_checkpoint_sha256": "7e89255e633bbc431ab2e9f19f0507ad4f5c2b37f700935e2af74f3ec02d6c91",
+  "tokenizer_sha256": "572049d97d12252885672f54f856d5ea6efa2f8691a6cdd21311150adbe5e393",
+  "dataset_manifest_sha256": "b9eef8cd34f3e8ce5a5e43edc6bb9a7eb928bf63140318626a76ba10b42d0e16",
+  "evaluation_history": [
+    {
+      "step": 0,
+      "train_loss": 9.857969665527344,
+      "validation_loss": 9.860704040527343
+    },
+    {
+      "step": 200,
+      "train_loss": 6.238337826728821,
+      "validation_loss": 6.161119365692139,
+      "validation_perplexity": 473.95831068804716
+    }
+  ],
+  "test_set_used": false,
+  "synthetic": false,
+  "production_ready": false,
+  "measured_tokens_per_second": 59192.087971639536,
+  "projected_total_hours": 4.69472954861111,
+  "projected_remaining_hours": 4.633219826388889
+}

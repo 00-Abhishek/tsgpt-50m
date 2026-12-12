@@ -1,0 +1,94 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.2.2",
+  "source": "python_education",
+  "revision": "60403a5409ff2c3f3b07dd2ca91a7a3e096839c7",
+  "acquired_at": "2026-11-27T11:40:15.184126+00:00",
+  "status": "candidate_acquisition_complete",
+  "total_files": 7,
+  "educational_documents": 5,
+  "educational_words": 19960,
+  "educational_characters": 134649,
+  "total_bytes": 148917,
+  "content_approval": "pending",
+  "training_ready": false,
+  "files": [
+    {
+      "source_path": "LICENSE",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/LICENSE",
+      "sha256": "78b12c3a81360b357002334f0e70ea0e92eebf7a9b358805c03c48484945f3bb",
+      "bytes": 13809,
+      "words": 1998,
+      "characters": 13809,
+      "document_type": "license_notice",
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "source_path": "Doc/copyright.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/copyright.rst",
+      "sha256": "2f455e3bd119869bf01369ab852d87d11c9e67e5351a7ebc64ab2c0af344aff6",
+      "bytes": 451,
+      "words": 53,
+      "characters": 447,
+      "document_type": "license_notice",
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "source_path": "Doc/tutorial/introduction.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/tutorial/introduction.rst",
+      "sha256": "63064d9dbec912a6d0e89089b16544e5488fbdc06293be4fa8df3c64d37739f0",
+      "bytes": 18984,
+      "words": 2991,
+      "characters": 18984,
+      "document_type": "educational",
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "source_path": "Doc/tutorial/controlflow.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/tutorial/controlflow.rst",
+      "sha256": "e5da06f2db7559a6539f9a8f48f3ceaa4395f82800160f48f8c4208f4be57c27",
+      "bytes": 40760,
+      "words": 5865,
+      "characters": 40752,
+      "document_type": "educational",
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "source_path": "Doc/tutorial/datastructures.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/tutorial/datastructures.rst",
+      "sha256": "3c2b7a87519b3e7b1513f5fbb12c9d37ba715c402a6bf032f1b584d555eb979b",
+      "bytes": 24846,
+      "words": 3830,
+      "characters": 24846,
+      "document_type": "educational",
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "source_path": "Doc/tutorial/classes.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/tutorial/classes.rst",
+      "sha256": "fd28b82a81acda33c4997dc931ab63d5a4fea4ef65d820b579dcf2d4bf7304a4",
+      "bytes": 37042,
+      "words": 5364,
+      "characters": 37042,
+      "document_type": "educational",
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "source_path": "Doc/tutorial/floatingpoint.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/tutorial/floatingpoint.rst",
+      "sha256": "8e648340d27e4ad469e40a53f8b47389d8490a7b10ea828f0bc76186c3863a55",
+      "bytes": 13025,
+      "words": 1910,
+      "characters": 13025,
+      "document_type": "educational",
+      "content_approval": "pending",
+      "training_ready": false
+    }
+  ]
+}

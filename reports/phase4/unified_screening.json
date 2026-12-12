@@ -1,0 +1,85 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "4.7",
+  "created_utc": "2026-11-29T06:56:47.864746+00:00",
+  "seed": 42,
+  "corpus_sha256": "f16ea5c9152f00247f424985e219ede6a72f613544522371b3854ce11e6ad585",
+  "documents_screened": 1093,
+  "reference_tokens_screened": 2416615,
+  "screening_models_completed": 2,
+  "models": [
+    {
+      "model": "toxic_bert",
+      "repository": "unitary/toxic-bert",
+      "revision": "4d6c22e74ba2fdd26bc4f7238f50766b045a0d94",
+      "weight_sha256": "2c272885d24138df70bff1b3cd944a999bd6b41dad33209730aa8ba074f6ad09",
+      "labels": [
+        "toxic",
+        "severe_toxic",
+        "obscene",
+        "threat",
+        "insult",
+        "identity_hate"
+      ],
+      "activation": "sigmoid",
+      "statistics": {
+        "documents_screened": 1093,
+        "processed_windows": 4331,
+        "processed_tokens": 1978730,
+        "input_tokens": 1762836
+      },
+      "load_seconds": 2.23,
+      "inference_seconds": 49.283,
+      "tokens_per_second": 40150.4,
+      "peak_allocated_mib": 562.59,
+      "peak_reserved_mib": 686.0,
+      "coverage_complete": true,
+      "training_ready": false
+    },
+    {
+      "model": "text_moderation",
+      "repository": "KoalaAI/Text-Moderation",
+      "revision": "838ade0edb66dcffc5532d08ff6ed5c899abfb5c",
+      "weight_sha256": "ea5f0e4c73533341324519717de164dd3f788f42ff52b3658121dd00ef723c2c",
+      "labels": [
+        "H",
+        "H2",
+        "HR",
+        "OK",
+        "S",
+        "S3",
+        "SH",
+        "V",
+        "V2"
+      ],
+      "activation": "softmax",
+      "statistics": {
+        "documents_screened": 1093,
+        "processed_windows": 4567,
+        "processed_tokens": 2093329,
+        "input_tokens": 1861859
+      },
+      "load_seconds": 0.93,
+      "inference_seconds": 123.718,
+      "tokens_per_second": 16920.13,
+      "peak_allocated_mib": 1350.59,
+      "peak_reserved_mib": 1624.0,
+      "coverage_complete": true,
+      "training_ready": false
+    }
+  ],
+  "all_models_completed": true,
+  "complete_document_coverage": true,
+  "thresholds_calibrated": false,
+  "automatic_approval_applied": false,
+  "raw_text_logged": false,
+  "flagged_segments_logged": false,
+  "output_path": "<project-root>\\YouTubeGPT\\data\\phase4\\assembled\\v2\\content_screening_results.jsonl",
+  "output_bytes": 1003296,
+  "output_sha256": "156c862a69084277bd4f4ea8459eec9466e2c78f3a45e73bd13efd3ef03fded6",
+  "elapsed_seconds": 176.395,
+  "approved_training_tokens": 0,
+  "content_approval": "pending",
+  "training_ready": false,
+  "source_pipeline_phase": "3.11.2"
+}

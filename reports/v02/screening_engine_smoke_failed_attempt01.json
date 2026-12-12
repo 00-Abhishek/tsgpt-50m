@@ -1,0 +1,11 @@
+{
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.4",
+  "config_sha256": "d2b4bc4640da562e35383f807befb918ddae0e61450d7a89e44931d1538d6057",
+  "torch_version": "2.11.0+cu128",
+  "status": "failed",
+  "synthetic_test_only": true,
+  "models": [],
+  "training_ready": false
+}

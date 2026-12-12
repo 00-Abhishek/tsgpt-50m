@@ -1,0 +1,22 @@
+{
+  "policy_id": "personal_noncommercial_academic_v1",
+  "accepted_on": "2026-11-30",
+  "governance_policy": "local_research_source_evidence_v1",
+  "purpose": "Strictly personal, non-commercial academic research",
+  "audience": "Adults (18+)",
+  "commercial_compatible_required": false,
+  "exclude_noncommercial": false,
+  "private_dataset": true,
+  "private_model": true,
+  "public_distribution_allowed": false,
+  "commercial_use_allowed": false,
+  "future_release_requires_separate_assessment": true,
+  "permitted_rights_bases": ["applicable_license", "documented_permission", "documented_applicable_legal_exception"],
+  "research_label_alone_is_permission": false,
+  "legal_exception_evidence_requires": ["jurisdiction", "legal_basis", "intended_acts", "applicability_analysis"],
+  "noncommercial_and_research_only_sources": "prioritize previously acquired sources where exact terms support this use",
+  "unknown_or_conflicting_rights": "exclude",
+  "retain": ["privacy", "educational_suitability", "attribution", "provenance", "quality", "independent_evaluation"],
+  "automatic_corpus_approval": false,
+  "legacy_configurations_unchanged": true
+}

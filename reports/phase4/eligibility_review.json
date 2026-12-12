@@ -1,0 +1,57 @@
+{
+  "phase": "4.7",
+  "status": "blocked_pending_evidence",
+  "training_ready": false,
+  "candidate_sha256": "f16ea5c9152f00247f424985e219ede6a72f613544522371b3854ce11e6ad585",
+  "approved_training_tokens": 0,
+  "required_work": [
+    {
+      "gate": "natural_language_extraction",
+      "status": "pending",
+      "detail": "Review RST, MDX, TeX and Python tutorial prose before final token counting; normalize currently preserves source markup."
+    },
+    {
+      "gate": "privacy",
+      "status": "pending",
+      "detail": "Review 198 phone-pattern flags; numerical mathematics can trigger the existing heuristic."
+    },
+    {
+      "gate": "source_license_and_exceptions",
+      "status": "pending",
+      "detail": "Declared source licenses are preserved, but do not establish file-level eligibility. Preserve book edition and third-party exception checks."
+    },
+    {
+      "gate": "language",
+      "status": "pending",
+      "detail": "English source selection is not per-document validation."
+    },
+    {
+      "gate": "screening_calibration_and_qualified_review",
+      "status": "pending",
+      "detail": "Existing screening config requires calibrated thresholds and qualified review; no automatic promotion."
+    },
+    {
+      "gate": "capacity",
+      "status": "pending",
+      "detail": "2,416,615 candidate reference tokens, below 5M initial target; 50.2M model remains provisional."
+    },
+    {
+      "gate": "split_tokenizer_train_evaluate_infer",
+      "status": "blocked",
+      "detail": "Reuse existing code only after eligible corpus and group-disjoint split are established; write Phase 4 artifacts to new paths."
+    }
+  ],
+  "reuse": {
+    "preprocessing": "scripts/natural/prepare_final_corpus.py",
+    "screening": "scripts/natural/screen_corpus.py",
+    "preparation": "scripts/natural/experiment/prepare_training_data.py",
+    "training": "scripts/natural/experiment/train_experiment.py",
+    "model": "model/v02"
+  },
+  "preserved": [
+    "Prior checkpoints",
+    "Prior tokenizers and corpora",
+    "Three preexisting untracked backup files",
+    "Pending eligibility gates"
+  ]
+}

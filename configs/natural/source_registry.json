@@ -1,0 +1,63 @@
+{
+    "project": "YouTubeGPT",
+    "phase": "3.1.3",
+    "registry_version": 1,
+    "sources": [
+        {
+            "id": "youtube",
+            "name": "Common Pile YouTube",
+            "repository": "common-pile/youtube",
+            "local_path": "data/v02/processed/quality_filtered/full/quality_candidates.jsonl",
+            "target_tokens": 120000000,
+            "approval_status": "pending",
+            "license_verified": false,
+            "content_verified": false,
+            "privacy_verified": false,
+            "enabled": false
+        },
+        {
+            "id": "simple_wikipedia",
+            "name": "Simple English Wikipedia",
+            "homepage": "https://simple.wikipedia.org/",
+            "target_tokens": 60000000,
+            "approval_status": "pending",
+            "license_verified": false,
+            "content_verified": false,
+            "privacy_verified": false,
+            "enabled": false
+        },
+        {
+            "id": "english_wikipedia",
+            "name": "English Wikipedia",
+            "homepage": "https://en.wikipedia.org/",
+            "target_tokens": 30000000,
+            "approval_status": "pending",
+            "license_verified": false,
+            "content_verified": false,
+            "privacy_verified": false,
+            "enabled": false
+        },
+        {
+            "id": "public_domain_literature",
+            "name": "Public-domain literature",
+            "homepage": "https://www.gutenberg.org/",
+            "target_tokens": 60000000,
+            "approval_status": "pending",
+            "license_verified": false,
+            "content_verified": false,
+            "privacy_verified": false,
+            "enabled": false
+        },
+        {
+            "id": "technical_documentation",
+            "name": "Technical documentation",
+            "homepage": "https://docs.python.org/",
+            "target_tokens": 30000000,
+            "approval_status": "pending",
+            "license_verified": false,
+            "content_verified": false,
+            "privacy_verified": false,
+            "enabled": false
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.4.1",
+  "status": "dataset_discovery_complete",
+  "sources_checked": 3,
+  "available_sources": 3,
+  "elapsed_seconds": 1.7401378999984445,
+  "sources": [
+    {
+      "dataset": "common-pile/libretexts_filtered",
+      "available": true,
+      "revision": "70388bca52b4a93515e14b1d56618fd7944988fd",
+      "declared_license": null,
+      "data_files": 0,
+      "known_data_bytes": 0,
+      "unknown_size_files": 0,
+      "dataset_info": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2461
+        },
+        {
+          "path": "README.md",
+          "bytes": 2413
+        },
+        {
+          "path": "libretexts-0000.json.gz",
+          "bytes": 115037937
+        }
+      ],
+      "license_approval": "pending",
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "dataset": "common-pile/pressbooks_filtered",
+      "available": true,
+      "revision": "1a1d3b50d77f834370f8eb4c0d174668dd1676bb",
+      "declared_license": null,
+      "data_files": 0,
+      "known_data_bytes": 0,
+      "unknown_size_files": 0,
+      "dataset_info": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2461
+        },
+        {
+          "path": "README.md",
+          "bytes": 2323
+        },
+        {
+          "path": "pressbooks-0000.json.gz",
+          "bytes": 191725499
+        }
+      ],
+      "license_approval": "pending",
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "dataset": "common-pile/oercommons_filtered",
+      "available": true,
+      "revision": "506b6159dadcbc0dc67611cea024eedb04232fb2",
+      "declared_license": null,
+      "data_files": 0,
+      "known_data_bytes": 0,
+      "unknown_size_files": 0,
+      "dataset_info": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2461
+        },
+        {
+          "path": "README.md",
+          "bytes": 2487
+        },
+        {
+          "path": "oercommons-0000.json.gz",
+          "bytes": 17028282
+        }
+      ],
+      "license_approval": "pending",
+      "content_approval": "pending",
+      "training_ready": false
+    }
+  ],
+  "training_ready": false
+}

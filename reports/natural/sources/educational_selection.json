@@ -1,0 +1,851 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.2.6",
+  "status": "candidate_selection_complete",
+  "sources": [
+    {
+      "source": "numpy/numpy",
+      "revision": "e7a123b2d3eca9897843791dd698c1803d9a39c2",
+      "documents": [
+        {
+          "path": "doc/source/user/absolute_beginners.rst",
+          "size": 52391,
+          "sha": "950b9c36b37328e5557c172c21eabb6c5ab3f001"
+        },
+        {
+          "path": "doc/source/user/basics.broadcasting.rst",
+          "size": 11999,
+          "sha": "2b03817bba91b8742399ff8705e8e9ab28208ac2"
+        },
+        {
+          "path": "doc/source/user/basics.copies.rst",
+          "size": 5141,
+          "sha": "3148fbf2d27f4e106924a9724504bc8db9938ed7"
+        },
+        {
+          "path": "doc/source/user/basics.creation.rst",
+          "size": 14133,
+          "sha": "1a7707ee69c93c812128c61974cb1dd3f10362ce"
+        },
+        {
+          "path": "doc/source/user/basics.dispatch.rst",
+          "size": 12453,
+          "sha": "1505c9285ea887e1875eca5ba01f5050eb224bdf"
+        },
+        {
+          "path": "doc/source/user/basics.indexing.rst",
+          "size": 33436,
+          "sha": "7481468fe6db591a3493004ed0b403eb10ffcca7"
+        },
+        {
+          "path": "doc/source/user/basics.interoperability.rst",
+          "size": 20605,
+          "sha": "ca0c39d7081f6a0ff59505dfd2a9f65145f6622e"
+        },
+        {
+          "path": "doc/source/user/basics.io.genfromtxt.rst",
+          "size": 19355,
+          "sha": "d5b6bba8f28d933aa1dd22d58e73a2d714d2bc6a"
+        },
+        {
+          "path": "doc/source/user/basics.rec.rst",
+          "size": 28906,
+          "sha": "af14bcd10201b4f55f610c3959694d56148f3a03"
+        },
+        {
+          "path": "doc/source/user/basics.strings.rst",
+          "size": 9445,
+          "sha": "460bc1fe589f1b1c7959b283bc0ef03755275156"
+        },
+        {
+          "path": "doc/source/user/basics.subclassing.rst",
+          "size": 29966,
+          "sha": "7b1e8fd34512bca8e101aec25f8bb8821b3a65cf"
+        },
+        {
+          "path": "doc/source/user/basics.types.rst",
+          "size": 15196,
+          "sha": "a605d32fcd5159655e950b23b03d81a30a35c813"
+        },
+        {
+          "path": "doc/source/user/basics.ufuncs.rst",
+          "size": 13103,
+          "sha": "8146ee9096f055d9ff91b2248df433f42e9cfb38"
+        },
+        {
+          "path": "doc/source/user/byteswapping.rst",
+          "size": 5559,
+          "sha": "8f08d2a01a3ddc5b3e3dbf20f1edb15263b36a6e"
+        },
+        {
+          "path": "doc/source/user/c-info.beyond-basics.rst",
+          "size": 23551,
+          "sha": "7bf793ae2e47b77600cccf433209a1d6f7d17b73"
+        },
+        {
+          "path": "doc/source/user/c-info.how-to-extend.rst",
+          "size": 28179,
+          "sha": "d84cb1495d8854101c43a16e47e4158af862976c"
+        },
+        {
+          "path": "doc/source/user/c-info.python-as-glue.rst",
+          "size": 37366,
+          "sha": "d791341ac560be22584015d4733b81d575f55c99"
+        },
+        {
+          "path": "doc/source/user/c-info.ufunc-tutorial.rst",
+          "size": 30712,
+          "sha": "6b1aca65ed009a29c91d77fb3c6722cbf9a5a9d1"
+        },
+        {
+          "path": "doc/source/user/how-to-how-to.rst",
+          "size": 4783,
+          "sha": "91a5c2afe09b7d61b7a3af24d4a6899df722ddb5"
+        },
+        {
+          "path": "doc/source/user/how-to-index.rst",
+          "size": 14326,
+          "sha": "5db69c71a7f6bc79cfe39a3538bb73503060aa0a"
+        },
+        {
+          "path": "doc/source/user/how-to-io.rst",
+          "size": 10757,
+          "sha": "a90fbecfdec4b946c783db3601c30e18f36a791d"
+        },
+        {
+          "path": "doc/source/user/how-to-partition.rst",
+          "size": 7919,
+          "sha": "74c37c1caa5f737192d2cbbfdd9c77d10c859ab8"
+        },
+        {
+          "path": "doc/source/user/how-to-verify-bug.rst",
+          "size": 5863,
+          "sha": "1c559d4a7ae51ff84e007c740dec634dfc2a6341"
+        },
+        {
+          "path": "doc/source/user/misc.rst",
+          "size": 5633,
+          "sha": "6d652e3ca67fbd54e6646233c2e580d91b4c5745"
+        },
+        {
+          "path": "doc/source/user/numpy-for-matlab-users.rst",
+          "size": 27640,
+          "sha": "d9b5c460944c0f5740c6afd0ff76c8128d00588c"
+        },
+        {
+          "path": "doc/source/user/quickstart.rst",
+          "size": 41542,
+          "sha": "3f97f005898b2c2544e133808df855ccd29f6fd7"
+        },
+        {
+          "path": "doc/source/user/troubleshooting-importerror.rst",
+          "size": 10697,
+          "sha": "d1b83d388aac134eb00d391f93475f0a39fd4061"
+        },
+        {
+          "path": "doc/source/user/whatisnumpy.rst",
+          "size": 5755,
+          "sha": "8e7efc717cf9fc4f2c17da208bb85777d66f112a"
+        }
+      ],
+      "license_files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1543,
+          "sha": "6ccec6824b651e67dc921c8a1bdb7e8ea3f0ae74"
+        }
+      ],
+      "document_count": 28,
+      "total_bytes": 526411,
+      "content_approval": "pending",
+      "license_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "source": "scipy/scipy",
+      "revision": "6e246d0b54dd55dc69232a0caae6772228a7ac25",
+      "documents": [
+        {
+          "path": "doc/source/tutorial/arpack.rst",
+          "size": 13042,
+          "sha": "90e43fb5c98c6826187451352a17e3eaae96afa0"
+        },
+        {
+          "path": "doc/source/tutorial/csgraph.rst",
+          "size": 8755,
+          "sha": "1ac9f4da8d4b53877bce5ca074ad52aef8025ed4"
+        },
+        {
+          "path": "doc/source/tutorial/fft.rst",
+          "size": 22614,
+          "sha": "079b70cae904d2b2b6c9dd194de22e83e1cb51be"
+        },
+        {
+          "path": "doc/source/tutorial/integrate.rst",
+          "size": 28598,
+          "sha": "79d401eab2dcfeb0b9ca32ebd3b52ef5f490bc95"
+        },
+        {
+          "path": "doc/source/tutorial/interpolate.rst",
+          "size": 7320,
+          "sha": "c1e0417de3b9888b082a073a40e2da3790a1e2de"
+        },
+        {
+          "path": "doc/source/tutorial/interpolate/1D.rst",
+          "size": 16601,
+          "sha": "197b3e8965f56889101d01c9074d225a96f9d7de"
+        },
+        {
+          "path": "doc/source/tutorial/interpolate/ND_regular_grid.rst",
+          "size": 6813,
+          "sha": "027059fa16c8d34e0f3e6ae78993c166e5dfc624"
+        },
+        {
+          "path": "doc/source/tutorial/interpolate/ND_unstructured.rst",
+          "size": 6049,
+          "sha": "8ba905cd4a8d3f700e8a8aeaa5cc9b3c5b4667c3"
+        },
+        {
+          "path": "doc/source/tutorial/interpolate/extrapolation_examples.rst",
+          "size": 17724,
+          "sha": "6bda5e5adcd114f8694e6d6fb8e21e5f191f07c7"
+        },
+        {
+          "path": "doc/source/tutorial/interpolate/interp_transition_guide.md",
+          "size": 9837,
+          "sha": "0bac09fdbe9e69c2ade4a049fff410bce849de44"
+        },
+        {
+          "path": "doc/source/tutorial/interpolate/smoothing_splines.rst",
+          "size": 40683,
+          "sha": "ebeda2101e9b1c987afa190895811f5e181c7079"
+        },
+        {
+          "path": "doc/source/tutorial/interpolate/splines_and_polynomials.rst",
+          "size": 11666,
+          "sha": "9751a30f4c1cab47801472384ca86c848ad74e8b"
+        },
+        {
+          "path": "doc/source/tutorial/io.rst",
+          "size": 8370,
+          "sha": "53e97064ab341b885a94b264e7a38e17a257a33a"
+        },
+        {
+          "path": "doc/source/tutorial/linalg.rst",
+          "size": 36243,
+          "sha": "2c0068bbe23afdb3a78e70008c5c2134fe8d2597"
+        },
+        {
+          "path": "doc/source/tutorial/ndimage.rst",
+          "size": 81688,
+          "sha": "74a2296e318dcc26b5bf86393342b07f174f367c"
+        },
+        {
+          "path": "doc/source/tutorial/optimize.rst",
+          "size": 77545,
+          "sha": "f6ec4481538797bf8b0d62b8a21c32a803b2a429"
+        },
+        {
+          "path": "doc/source/tutorial/parallel_execution.rst",
+          "size": 2155,
+          "sha": "ce5feeb40bea6324d93871100112e67550905c14"
+        },
+        {
+          "path": "doc/source/tutorial/signal.rst",
+          "size": 91974,
+          "sha": "3efb59fe8d3d9e19d2c4b6c010a907568f2a0de2"
+        },
+        {
+          "path": "doc/source/tutorial/sparse.rst",
+          "size": 11941,
+          "sha": "7b4f24c7ab672cb8e65297cf7b834f828c5cfec5"
+        },
+        {
+          "path": "doc/source/tutorial/spatial.rst",
+          "size": 12316,
+          "sha": "a4a16ea7a1f86db4852d964c62e74d1961ecafb4"
+        },
+        {
+          "path": "doc/source/tutorial/special.rst",
+          "size": 9619,
+          "sha": "a99cc852db32148ea908010065be004e29f97319"
+        },
+        {
+          "path": "doc/source/tutorial/stats/analysing_one_sample.rst",
+          "size": 10984,
+          "sha": "40935a7f85454f99eb62d7ca1cf338c05033d5e4"
+        },
+        {
+          "path": "doc/source/tutorial/stats/comparing_two_samples.rst",
+          "size": 1388,
+          "sha": "311371494b0af831620bea32fe68e637797c4de2"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous.rst",
+          "size": 15870,
+          "sha": "1bc3600b73a8103973a27bafa2ebf57c81ba60b1"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_alpha.rst",
+          "size": 1067,
+          "sha": "09831b8e16c941fe6ea5244d4208d46769653f59"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_anglit.rst",
+          "size": 1091,
+          "sha": "f2d1e476bc084641aa7f1ccf051cc78fc5bd7a33"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_arcsine.rst",
+          "size": 1563,
+          "sha": "f8ac10b0c7ebd4e5563e0bd5dbae3de87f577732"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_beta.rst",
+          "size": 1424,
+          "sha": "760755ae9fbdbd6cd487aa98b14812d7544fa5b4"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_betaprime.rst",
+          "size": 1929,
+          "sha": "64309437aa6028ddf7e4cdddd9d7e315b35ec235"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_bradford.rst",
+          "size": 1370,
+          "sha": "6e25bd03662625ba222e3b39de6660bcfda53d5a"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_burr.rst",
+          "size": 1911,
+          "sha": "c8e0526f95f671f62ca7aee837d239e546ae4cb3"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_chi.rst",
+          "size": 1349,
+          "sha": "d7060a88aa722ab45387d354ab81ddf3e0365ea4"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_chi2.rst",
+          "size": 1363,
+          "sha": "c4a3b88b4ef4b6bc1c864cd1cff6b017de1e20c8"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_dgamma.rst",
+          "size": 1377,
+          "sha": "152d5e9a3810643f4aebc39ad6f85dafc51f8bc4"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_dpareto_lognorm.rst",
+          "size": 1305,
+          "sha": "3d98b0b042bd6ad5bde28017882ba761e9dc29ed"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_dweibull.rst",
+          "size": 1331,
+          "sha": "233515b1da64b06f9cad5783707545056d59ab7d"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_f.rst",
+          "size": 1525,
+          "sha": "988d2692520f3e682d21227e10d2d27766f6d9da"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_fatiguelife.rst",
+          "size": 1325,
+          "sha": "d9194b3365ef6d73a951df640634df493101cb6e"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_fisk.rst",
+          "size": 1780,
+          "sha": "231d44a58704f1ee79b391ffe72b05c165f18c01"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_foldnorm.rst",
+          "size": 1541,
+          "sha": "3b298e0fe094f99452f02cbf1ef536f5be50e701"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_gamma.rst",
+          "size": 1127,
+          "sha": "5442753c0e3f1dcd230d203b6794195745692768"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_genextreme.rst",
+          "size": 1989,
+          "sha": "59605c8376884024821ac7fb9d3ab04a49540f12"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_gengamma.rst",
+          "size": 2063,
+          "sha": "811fe1b767964a5f3c15539e033ad57591188763"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_genhyperbolic.rst",
+          "size": 7953,
+          "sha": "073ec0ff9244071d8fd98b7a6f5f812144160e28"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_genlogistic.rst",
+          "size": 1589,
+          "sha": "72f2ca9d65f3c4d332495bdec2fc7a08b8edf222"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_gennorm.rst",
+          "size": 1746,
+          "sha": "2a082d55d564056d9e8e06b87be472d28b3df9b8"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_genpareto.rst",
+          "size": 2287,
+          "sha": "d3e0a2e00ec16dbebf4482afcaf212cdc89a2c6b"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_halfcauchy.rst",
+          "size": 1246,
+          "sha": "49d4df9f740f600c00c09ed1e732cd6c164ae8d2"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_halflogistic.rst",
+          "size": 1463,
+          "sha": "6e4c69c937faf517fcae863ddcfe104bf3dbdfec"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_halfnorm.rst",
+          "size": 1251,
+          "sha": "158e16f3980aa0a87255427a314449c5366b2fb5"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_hypsecant.rst",
+          "size": 1869,
+          "sha": "49711c862fb7cf69a2a5da4ed6563cced1019bec"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_invgamma.rst",
+          "size": 1355,
+          "sha": "f722e145f1fc90ccd431c71495cdbe06a6987fa0"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_invgauss.rst",
+          "size": 1728,
+          "sha": "2cf21fc6387887e54dd9f46d35325ac1e9708f86"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_jf_skew_t.rst",
+          "size": 1333,
+          "sha": "e34ecc2fd2c59baf10f9ee2ab69b9b5508688976"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_ksone.rst",
+          "size": 1392,
+          "sha": "229155d7de74c48db48e37654bc36953d3f24f9a"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_kstwo.rst",
+          "size": 5459,
+          "sha": "0660587ea4505132066a79f485b7a91e296744c1"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_kstwobign.rst",
+          "size": 2409,
+          "sha": "ecad4e5992afb2ef92ca36b6ba646cbb7d85103d"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_laplace.rst",
+          "size": 1506,
+          "sha": "50b7d815de7ee0c694fca4c3ece93150910de5a1"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_laplace_asymmetric.rst",
+          "size": 1420,
+          "sha": "0f505162c64607c2283cf27980b0fcc1130cf62c"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_loggamma.rst",
+          "size": 1054,
+          "sha": "ba834e0dc2f77d777f1190129c7c7aeaa5ac60ce"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_logistic.rst",
+          "size": 1375,
+          "sha": "dfbd5787a176bb9363e59d787ceafe8fc5a8663b"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_loglaplace.rst",
+          "size": 1412,
+          "sha": "f367ffad1b0aa2c2541653c3544868e9d853b900"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_lognorm.rst",
+          "size": 1640,
+          "sha": "d31bc1de42c0e73a118a3b9192f4a7aa4345e277"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_loguniform.rst",
+          "size": 1491,
+          "sha": "bb2f1137477dc8dc06a0c0d73ddff6854ce5c41c"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_maxwell.rst",
+          "size": 1050,
+          "sha": "383657e380fcae57236adfcf96bfc147f3fe42c4"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_nakagami.rst",
+          "size": 5158,
+          "sha": "10eab9e79080c9c8b2f4da3f29a668d8d06259a6"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_ncf.rst",
+          "size": 1566,
+          "sha": "29c8bf633f3ab4f6b80adc96344c9633179e640c"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_nct.rst",
+          "size": 2307,
+          "sha": "f4df2d27a882306df805032777496b4c615a50a4"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_ncx2.rst",
+          "size": 1596,
+          "sha": "c47a28a088a7074687235f8b737de832c120cfd5"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_norminvgauss.rst",
+          "size": 1461,
+          "sha": "4141e73d445360a6a8d3deadc2f1dca16e7e663a"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_powerlognorm.rst",
+          "size": 1164,
+          "sha": "7bfa84b38c4721fb730165a7ddc222f4f3a0b832"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_rdist.rst",
+          "size": 1074,
+          "sha": "3bfd9a137b1cae925452099d754d6f8773868d98"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_recipinvgauss.rst",
+          "size": 1072,
+          "sha": "4ea1c2a843e10d3fb2716aaa64e4bd39406faa22"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_rel_breitwigner.rst",
+          "size": 1257,
+          "sha": "1ac11874afbddfc48b06dc8f649360367710193c"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_skewcauchy.rst",
+          "size": 1075,
+          "sha": "026dc6d4a6e1e188c948c5f999ce698bf4f0b238"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_studentized_range.rst",
+          "size": 1364,
+          "sha": "4132ffd40d8b40fbd4bf0018f4d95e08de567d56"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_t.rst",
+          "size": 1882,
+          "sha": "bc42445e8b6bce5dfdd388483ef3835d53fd1056"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_trapezoid.rst",
+          "size": 1825,
+          "sha": "8501f4192d0aed8a69c42f8e472f1cc3fd46175b"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_triang.rst",
+          "size": 1925,
+          "sha": "f8675f33b517710050f7ef947d2ddc24eb02a709"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_truncnorm.rst",
+          "size": 1319,
+          "sha": "6ce0a2e7dcfe2396dbb3452edfa61f14a0f741c2"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_truncweibull_min.rst",
+          "size": 1044,
+          "sha": "f212cd328a4bc237ba9e0a6261309b880e3d2cc5"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_tukeylambda.rst",
+          "size": 1833,
+          "sha": "8a9256b39e2a665ee218be904417f16b7ca40a61"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_vonmises.rst",
+          "size": 1323,
+          "sha": "d3d2a1b966a5416bc4c03c9e30a18cd13f0b853d"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_weibull_max.rst",
+          "size": 2053,
+          "sha": "60b66a206ef54a5c4ba3c2b225e6015bbd49c984"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_weibull_min.rst",
+          "size": 1949,
+          "sha": "4d26b97bcf6ca07a6a4afdf985a12450eedbabf4"
+        },
+        {
+          "path": "doc/source/tutorial/stats/continuous_wrapcauchy.rst",
+          "size": 1095,
+          "sha": "d9e2d4fc77b7f2ca1d782dde03d0ab9c06206c0c"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete.rst",
+          "size": 8013,
+          "sha": "800cc120050ca2dfc1098b6a7f4a933dcaafa8c3"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_bernoulli.rst",
+          "size": 1178,
+          "sha": "c014024da783ca11d190399504b07c401687e737"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_binom.rst",
+          "size": 1397,
+          "sha": "5e910f0487a7af8ce240ab464816c46082ac2031"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_boltzmann.rst",
+          "size": 1438,
+          "sha": "3e1be2a5dc25421e6537e0c2d311c5b8462ad5bc"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_dlaplace.rst",
+          "size": 1689,
+          "sha": "a5ab73e5a1311acce31bfff1fba25587a3072980"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_hypergeom.rst",
+          "size": 1708,
+          "sha": "878f157f3870e145d4779dd1648ed68c201b6e88"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_logser.rst",
+          "size": 1716,
+          "sha": "b219c3044bd2e54d8817ec0a67c87f578ce661c3"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_nbinom.rst",
+          "size": 1290,
+          "sha": "6b51f2a910f44d52690527cb67b4a5883abb1d02"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_nchypergeom_fisher.rst",
+          "size": 1265,
+          "sha": "029013e6198d235f3bb43a2c1d0f2f58ced2b8ff"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_nchypergeom_wallenius.rst",
+          "size": 1077,
+          "sha": "6880188d701cb3ebaaab65b9bdf8e52454a44bf7"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_nhypergeom.rst",
+          "size": 1333,
+          "sha": "62c1e08cd4b8329277d2616b9ff66266b7a7c57c"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_planck.rst",
+          "size": 1033,
+          "sha": "d1b51f103366ddedefe24141f8cbee0e8c8559b2"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_poisson.rst",
+          "size": 1191,
+          "sha": "a60b02d2a67c17182071453a8d439798df5f8526"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_randint.rst",
+          "size": 1234,
+          "sha": "94463bfa49bd6c17595d90e9b7c8cf0d1ff4975f"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_yulesimon.rst",
+          "size": 1649,
+          "sha": "68f0376853c50bc4c28485a217c698fe328a2879"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_zipf.rst",
+          "size": 1916,
+          "sha": "baa1bd7fdc1f66c56a551a5d0d887841fabeeb3a"
+        },
+        {
+          "path": "doc/source/tutorial/stats/discrete_zipfian.rst",
+          "size": 1501,
+          "sha": "d97a0106d32eb6828155587b089cdbde1641d698"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_bartlett.md",
+          "size": 5966,
+          "sha": "59da4d064e9280855f0a9eccd109bff232e352f3"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_chi2_contingency.md",
+          "size": 2542,
+          "sha": "e965751b74595f1ea5529c297580fcc811fa1a26"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_chisquare.md",
+          "size": 2217,
+          "sha": "b6a7dc52638d9543c62cdd1f52743d9ffac3ee25"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_dunnett.md",
+          "size": 2764,
+          "sha": "da5a122d6bd367a55060ad4bffcaa5dc4dd2ff45"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_fisher_exact.md",
+          "size": 3092,
+          "sha": "29415e74b79647ab5a47a25d67d15b78488950ac"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_fligner.md",
+          "size": 5939,
+          "sha": "4ae107d61004f97226e323bb885d36fe87627977"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_friedmanchisquare.md",
+          "size": 1486,
+          "sha": "9fd440aadf1e4cae226273436dbdd95895d33527"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_jarque_bera.md",
+          "size": 4824,
+          "sha": "d13ef28a3b93564bcb17a6445f8d9dc5dd721c04"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_kendalltau.md",
+          "size": 6963,
+          "sha": "ba47f20f45a0126a077bd07e7ff1a9b7a5604f58"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_kurtosistest.md",
+          "size": 5498,
+          "sha": "1f7f2a28c104bda658ab6a5c4145875f431d593b"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_levene.md",
+          "size": 6180,
+          "sha": "bb6ca2b32c01fa9ebb8de780eadaf49b1cb93edf"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_normaltest.md",
+          "size": 5449,
+          "sha": "f230633b296a37384b2d8730dea35727cd00f027"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_odds_ratio.md",
+          "size": 2388,
+          "sha": "2927ac9df5ec0cb0f74a6c8724979054b3777c69"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_shapiro.md",
+          "size": 4080,
+          "sha": "2517d9f4239d5bb0f1eedc9ddf9bf14d12253618"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_skewtest.md",
+          "size": 5063,
+          "sha": "89e9faab0c40eb95e910e917ebec05d4105cceef"
+        },
+        {
+          "path": "doc/source/tutorial/stats/hypothesis_spearmanr.md",
+          "size": 7525,
+          "sha": "b1636088c0e24e37864dcf847eaaf4a103128b24"
+        },
+        {
+          "path": "doc/source/tutorial/stats/kernel_density_estimation.rst",
+          "size": 6964,
+          "sha": "f7e0c28dd8000e2ae20221099152b1bc6aebbf21"
+        },
+        {
+          "path": "doc/source/tutorial/stats/multiscale_graphcorr.rst",
+          "size": 5031,
+          "sha": "beb845eb42cc269a6d72a746b24651eaeb3661b5"
+        },
+        {
+          "path": "doc/source/tutorial/stats/probability_distributions.rst",
+          "size": 24658,
+          "sha": "1e368d187a6af5bac11e0227398c5cb0e1711321"
+        },
+        {
+          "path": "doc/source/tutorial/stats/quasi_monte_carlo.rst",
+          "size": 10079,
+          "sha": "a8dac1ce9cf56ff264dfa3e2dddd8757c8f893c9"
+        },
+        {
+          "path": "doc/source/tutorial/stats/resampling.rst",
+          "size": 5487,
+          "sha": "30954722c7dba8f9bcc6691c3d250513196a1424"
+        },
+        {
+          "path": "doc/source/tutorial/stats/rv_infrastructure.md",
+          "size": 38548,
+          "sha": "1713e4f36eeee5a6f6887be582cf24efb6408b28"
+        },
+        {
+          "path": "doc/source/tutorial/stats/sampling.md",
+          "size": 14691,
+          "sha": "62f614fb7965a3b94ff47afaa05e31ddee5c359f"
+        },
+        {
+          "path": "doc/source/tutorial/stats/sampling_dau.rst",
+          "size": 4718,
+          "sha": "b233a73440118f56786e68333d28943eeb923d82"
+        },
+        {
+          "path": "doc/source/tutorial/stats/sampling_dgt.rst",
+          "size": 5237,
+          "sha": "55adc576fa514a71fc1719dcce58daa6f6144709"
+        },
+        {
+          "path": "doc/source/tutorial/stats/sampling_hinv.rst",
+          "size": 7522,
+          "sha": "dc07ac70010a094d2820fb1fd948838aa4eda376"
+        },
+        {
+          "path": "doc/source/tutorial/stats/sampling_pinv.rst",
+          "size": 12267,
+          "sha": "cfce82a788c62da4fce5489f6b4937d2a8a4bb08"
+        },
+        {
+          "path": "doc/source/tutorial/stats/sampling_srou.rst",
+          "size": 4650,
+          "sha": "e0965202fe3e7a418aaf9a1bb0a47278adb5ac3d"
+        },
+        {
+          "path": "doc/source/tutorial/stats/sampling_tdr.rst",
+          "size": 8119,
+          "sha": "dc54bd323bd2360da2773b8666dfa58115ab3bc2"
+        },
+        {
+          "path": "doc/source/tutorial/thread_safety.rst",
+          "size": 3199,
+          "sha": "f4de0f3ac619e6d02b5a47eebb0d45064418f998"
+        }
+      ],
+      "license_files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1536,
+          "sha": "117117616e806a9bb960b1f32a552c8c912b0497"
+        }
+      ],
+      "document_count": 133,
+      "total_bytes": 911369,
+      "content_approval": "pending",
+      "license_approval": "pending",
+      "training_ready": false
+    }
+  ],
+  "total_documents": 161,
+  "total_bytes": 1437780,
+  "training_ready": false
+}

@@ -1,0 +1,81 @@
+{
+    "project": "YouTubeGPT",
+    "phase": "3.1",
+    "version": "natural-language",
+    "seed": 42,
+
+    "objective": {
+        "natural_language_pretraining": true,
+        "instruction_fine_tuning": false,
+        "target_language": "en",
+        "target_unique_tokens": 300000000,
+        "target_token_exposures": 983040000
+    },
+
+    "sources": {
+        "youtube": {
+            "target_fraction": 0.40,
+            "approval_status": "pending",
+            "enabled": false
+        },
+        "simple_wikipedia": {
+            "target_fraction": 0.20,
+            "approval_status": "pending",
+            "enabled": false
+        },
+        "english_wikipedia": {
+            "target_fraction": 0.10,
+            "approval_status": "pending",
+            "enabled": false
+        },
+        "public_domain_literature": {
+            "target_fraction": 0.20,
+            "approval_status": "pending",
+            "enabled": false
+        },
+        "technical_documentation": {
+            "target_fraction": 0.10,
+            "approval_status": "pending",
+            "enabled": false
+        }
+    },
+
+    "quality": {
+        "minimum_words": 100,
+        "minimum_characters": 200,
+        "minimum_alphabetic_ratio": 0.50,
+        "maximum_trigram_repetition": 0.30,
+        "exact_deduplication": true,
+        "near_duplicate_removal": true
+    },
+
+    "splitting": {
+        "train": 0.90,
+        "validation": 0.05,
+        "test": 0.05,
+        "source_group_disjoint": true
+    },
+
+    "tokenizer": {
+        "algorithm": "byte_level_bpe",
+        "vocab_size": 16384,
+        "minimum_frequency": 2,
+        "context_length": 512
+    },
+
+    "resources": {
+        "minimum_free_disk_gib": 20,
+        "maximum_dataset_storage_gib": 25,
+        "cpu_workers": 12
+    },
+
+    "policy": {
+        "require_source_approval": true,
+        "require_license_verification": true,
+        "require_content_screening": true,
+        "require_privacy_screening": true,
+        "preserve_source_provenance": true,
+        "allow_unapproved_training": false,
+        "log_raw_sensitive_text": false
+    }
+}

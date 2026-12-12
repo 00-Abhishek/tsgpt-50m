@@ -1,0 +1,107 @@
+{
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.8",
+  "torch_version": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "bf16_supported": true,
+  "random_initialization": true,
+  "synthetic_test_only": true,
+  "training_ready": false,
+  "architectures": {
+    "synthetic": {
+      "configuration": {
+        "vocab_size": 1387,
+        "block_size": 512,
+        "n_layer": 8,
+        "n_head": 10,
+        "n_embd": 640,
+        "dropout": 0.0,
+        "bias": true
+      },
+      "parameters": 40604800,
+      "expected_parameters": 40604800,
+      "parameter_count_valid": true,
+      "weight_tying_valid": true,
+      "fp32_weight_mib": 154.9,
+      "bf16_weight_mib": 77.45
+    },
+    "production_architecture": {
+      "configuration": {
+        "vocab_size": 16384,
+        "block_size": 512,
+        "n_layer": 8,
+        "n_head": 10,
+        "n_embd": 640,
+        "dropout": 0.0,
+        "bias": true
+      },
+      "parameters": 50202880,
+      "expected_parameters": 50202880,
+      "parameter_count_valid": true,
+      "weight_tying_valid": true,
+      "fp32_weight_mib": 191.51,
+      "bf16_weight_mib": 95.75
+    }
+  },
+  "gpu_validation": {
+    "synthetic": {
+      "vocab_size": 1387,
+      "batch_size": 2,
+      "sequence_length": 512,
+      "logits_shape": [
+        2,
+        512,
+        1387
+      ],
+      "logits_dtype": "torch.bfloat16",
+      "loss": 7.36260986328125,
+      "uniform_loss_reference": 7.234898420314831,
+      "gradient_norm": 6.483259677886963,
+      "maximum_weight_change": 0.0003030523657798767,
+      "causal_max_difference": 0.0,
+      "forward_pass": true,
+      "backward_pass": true,
+      "finite_gradients": true,
+      "optimizer_update": true,
+      "weight_tying_preserved": true,
+      "causal_attention_valid": true,
+      "step_seconds": 0.3681,
+      "peak_allocated_mib": 812.72,
+      "peak_reserved_mib": 892.0
+    },
+    "production_architecture": {
+      "vocab_size": 16384,
+      "batch_size": 2,
+      "sequence_length": 512,
+      "logits_shape": [
+        2,
+        512,
+        16384
+      ],
+      "logits_dtype": "torch.bfloat16",
+      "loss": 9.81243896484375,
+      "uniform_loss_reference": 9.704060527839234,
+      "gradient_norm": 6.102003574371338,
+      "maximum_weight_change": 0.00030308961868286133,
+      "causal_max_difference": 0.0,
+      "forward_pass": true,
+      "backward_pass": true,
+      "finite_gradients": true,
+      "optimizer_update": true,
+      "weight_tying_preserved": true,
+      "causal_attention_valid": true,
+      "step_seconds": 0.0632,
+      "peak_allocated_mib": 1057.49,
+      "peak_reserved_mib": 1164.0
+    }
+  },
+  "source_hashes": {
+    "__init__.py": "3fa49735eb094a8bae0c69b530e667e3bf28627035c4b8aa22a9664691e2a9ea",
+    "config.py": "7cdf933d6e17daa7ab55ad8fe7c32162e51e972b909f042a912ec7923c428a85",
+    "attention.py": "e6a4a9e0362a6a4f0493c833d0f74826c4644cee756a7a8e30c32c111cbdad25",
+    "transformer.py": "067927b9238578330312cf848b6d2cb0736a8402500d00d92b7eb7c62726b901",
+    "gpt.py": "98e5746ec85c2e26df9e1100d8d4bbc49e146de239909148e3d91a5d9e533d34"
+  },
+  "all_checks_passed": true
+}

@@ -1,0 +1,42 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.2.9",
+  "status": "candidate_preprocessing_complete",
+  "statistics": {
+    "verified_files": 170,
+    "license_files_excluded": 4,
+    "input_documents": 166,
+    "input_words": 207709,
+    "privacy_quarantined": 62,
+    "candidate_documents": 79,
+    "candidate_words": 74365,
+    "candidate_characters": 560179,
+    "rejected_short": 25
+  },
+  "source_statistics": {
+    "python_education": {
+      "documents": 1,
+      "words": 5364
+    },
+    "numpy/numpy": {
+      "documents": 16,
+      "words": 41457
+    },
+    "scipy/scipy": {
+      "documents": 62,
+      "words": 27544
+    }
+  },
+  "input_manifest_sha256": {
+    "python_acquisition.json": "a772f46941baa5d69b425b7d9bd70ed664d3c81078747dd19a282bcc9b364b97",
+    "batch_acquisition.json": "12980408d5f1993b47117796c2b2c6030755af86d450440d03de2431650b2dc9"
+  },
+  "output_sha256": "1b2fd137ea7e4fe9bbd3216d449f0a00c797eece573232ba7a1a8a5ca9802455",
+  "output_bytes": 639490,
+  "document_conservation": true,
+  "source_integrity_verified": true,
+  "exact_deduplication": true,
+  "near_duplicate_removal": false,
+  "content_approval": "pending",
+  "training_ready": false
+}

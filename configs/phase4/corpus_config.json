@@ -1,0 +1,58 @@
+{
+    "project": "YouTubeGPT",
+    "phase": 4,
+    "experiment": "natural_language_pretraining",
+    "seed": 42,
+    "corpus": {
+        "initial_target_tokens": 5000000,
+        "intermediate_target_tokens": 20000000,
+        "main_target_tokens": 50000000,
+        "language": "en",
+        "synthetic_templates_allowed": false,
+        "commercial_compatible_required": true,
+        "source_attribution_required": true,
+        "content_suitability_required": true,
+        "minimum_document_words": 100,
+        "exact_deduplication": true,
+        "near_deduplication": true
+    },
+    "tushe_dataset": {
+        "repository": "Tushe/tushe-grade-school-stem",
+        "revision": "f56500d6292fa6ad646d3004f6a6eb1575bc0872",
+        "declared_license": "CC-BY-4.0",
+        "status": "pending_source_verification",
+        "training_ready": false
+    },
+    "split": {
+        "train": 0.90,
+        "validation": 0.05,
+        "test": 0.05,
+        "group_disjoint": true
+    },
+    "tokenizer": {
+        "type": "byte_level_bpe",
+        "vocab_size": 16384,
+        "min_frequency": 2
+    },
+    "model": {
+        "vocab_size": 16384,
+        "block_size": 512,
+        "n_layer": 8,
+        "n_head": 10,
+        "n_embd": 640,
+        "dropout": 0.1,
+        "bias": true
+    },
+    "training": {
+        "device": "cuda",
+        "dtype": "bfloat16",
+        "micro_batch_size": 8,
+        "gradient_accumulation_steps": 8,
+        "learning_rate": 0.0003,
+        "min_learning_rate": 0.00003,
+        "max_steps": 5000,
+        "warmup_steps": 200,
+        "eval_interval": 250,
+        "checkpoint_interval": 500
+    }
+}

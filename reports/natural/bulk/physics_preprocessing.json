@@ -1,0 +1,41 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.3.12",
+  "status": "physics_candidates_prepared",
+  "source": "openstax/osbooks-physics",
+  "revision": "56e71824e73e371c0d20eb68a77611aa438b5f89",
+  "statistics": {
+    "verified_files": 104,
+    "input_modules": 100,
+    "extracted_words": 319290,
+    "candidate_documents": 75,
+    "candidate_words": 203464,
+    "candidate_characters": 1194923,
+    "reference_tokens": 356976,
+    "privacy_quarantined": 25
+  },
+  "extraction_metrics": {
+    "excluded_elements": 1106,
+    "math_expressions": 2858,
+    "unsupported_math_elements": 210,
+    "math_fallback_mover": 102,
+    "math_fallback_mprescripts": 50,
+    "math_fallback_mmultiscripts": 50,
+    "math_fallback_none": 3,
+    "math_fallback_menclose": 4,
+    "math_fallback_munder": 1
+  },
+  "manifest_sha256": "638c144bdc1a027be6f4f5f208475b969c54011abc02bd2e95e6eee1010c438a",
+  "license_sha256": "0ff174546cbe3dd1287da231f9796618ac2f6e6595b2d11f567b2c9790f64868",
+  "reference_tokenizer_sha256": "cd4256dc3bea4b85e8bf4eddbbdc5db1b03ba744af3c4931c5f6115aa1d3f6c5",
+  "reference_vocabulary": 8192,
+  "output_sha256": "94ebf004784f24bc23d4f81e04a813ac11e79a31a8ae290ed7b9a7b3fca1e3ea",
+  "output_bytes": 1289185,
+  "integrity_verified": true,
+  "document_conservation": true,
+  "extraction_self_tests_passed": true,
+  "exact_deduplication": true,
+  "near_duplicate_removal": false,
+  "content_approval": "pending",
+  "training_ready": false
+}

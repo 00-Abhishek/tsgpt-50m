@@ -1,0 +1,41 @@
+{
+  "corpus_version": "hybrid_v1",
+  "policy_acceptance": {"date": "2026-11-30", "authority": "project owner, explicit chat acceptance", "scope": "authorship only; no document approval"},
+  "base_pilot_config": "configs/natural/pilot_7m.json",
+  "reference_config": "configs/natural/pilot_7m.json",
+  "output_directory": "data/hybrid/v1",
+  "target_tokens": 20000000,
+  "provisional_mix": {"curated_web": 0.5, "oer": 0.3, "synthetic": 0.2},
+  "quotas_required": false,
+  "max_synthetic_training_fraction": 0.2,
+  "authorship_values": ["human", "synthetic"],
+  "human_authorship_evidence_required": true,
+  "synthetic_templates_allowed": false,
+  "recursive_student_generation_allowed": false,
+  "existing_eligibility_gates_required": true,
+  "evaluation_human_only": true,
+  "experiment": {
+    "max_requests": 100,
+    "max_new_tokens_per_request": 1024,
+    "max_reference_characters": 12000,
+    "max_attempts_per_request": 1,
+    "styles": ["concept explanation", "compare two concepts", "explain a misconception", "worked example with reasoning"],
+    "status": "blocked_until_eligible_references"
+  },
+  "teacher": {
+    "repository": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/LICENSE",
+    "quantization_sha256": null,
+    "execution_status": "not_downloaded_or_evaluated_locally"
+  },
+  "validation": {
+    "reference_span_support_required": true,
+    "independent_factual_verification_required": true,
+    "mathematical_checks_when_applicable": true,
+    "privacy_and_suitability_review_required": true,
+    "global_exact_near_and_semantic_duplicate_checks_required": true,
+    "generated_candidates_training_ready": false
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.10.2",
+  "created_utc": "2026-11-28T12:09:19.358206+00:00",
+  "books_processed": 4,
+  "reference_tokenizer_vocabulary": 8192,
+  "reference_tokenizer_sha256": "cd4256dc3bea4b85e8bf4eddbbdc5db1b03ba744af3c4931c5f6115aa1d3f6c5",
+  "totals": {
+    "units_extracted": 553,
+    "extracted_words": 203362,
+    "candidate_documents": 508,
+    "candidate_words": 185036,
+    "candidate_characters": 953782,
+    "reference_tokens": 447232,
+    "quality_rejected": 45
+  },
+  "books": [
+    {
+      "book_id": 2,
+      "title": "Adult Literacy Fundamental Mathematics Book 1",
+      "source_sha256": "015581d77f6d86464fb4bbcdbd1b793778d6067c9068c21fa197b083baef5f4a",
+      "file_integrity_verified": true,
+      "statistics": {
+        "units_extracted": 17,
+        "extracted_words": 12411,
+        "candidate_documents": 15,
+        "candidate_words": 9892,
+        "candidate_characters": 49249,
+        "reference_tokens": 19746,
+        "quality_rejected": 2
+      },
+      "rejection_reasons": {
+        "high_repetition": 2
+      },
+      "document_conservation_verified": true,
+      "training_ready": false
+    },
+    {
+      "book_id": 3,
+      "title": "Adult Literacy Fundamental Mathematics Book 2",
+      "source_sha256": "ccc4d4dcf5faa29c59cfd4ff553dcc411876faec7ed6e82b172817c0e9f5a346",
+      "file_integrity_verified": true,
+      "statistics": {
+        "units_extracted": 26,
+        "extracted_words": 32614,
+        "candidate_documents": 18,
+        "candidate_words": 22305,
+        "candidate_characters": 110400,
+        "reference_tokens": 44197,
+        "quality_rejected": 8
+      },
+      "rejection_reasons": {
+        "low_alphabetic_ratio": 3,
+        "high_repetition": 7
+      },
+      "document_conservation_verified": true,
+      "training_ready": false
+    },
+    {
+      "book_id": 4,
+      "title": "Adult Literacy Fundamental Mathematics Book 6",
+      "source_sha256": "03928c941a410caea7234e4097a5065ab3a3a85adb7ca94078659f394e37cc81",
+      "file_integrity_verified": true,
+      "statistics": {
+        "units_extracted": 18,
+        "extracted_words": 16647,
+        "candidate_documents": 16,
+        "candidate_words": 16476,
+        "candidate_characters": 90316,
+        "reference_tokens": 30999,
+        "quality_rejected": 2
+      },
+      "rejection_reasons": {
+        "too_few_words": 2
+      },
+      "document_conservation_verified": true,
+      "training_ready": false
+    },
+    {
+      "book_id": 22,
+      "title": "Understanding Linear Algebra",
+      "source_sha256": "f1cfa1739a480303144442bcb7d68f53a5e7e572b5ffdebd6e93d81f1dc2866c",
+      "file_integrity_verified": true,
+      "statistics": {
+        "units_extracted": 492,
+        "extracted_words": 141690,
+        "candidate_documents": 459,
+        "candidate_words": 136363,
+        "candidate_characters": 703817,
+        "reference_tokens": 352290,
+        "quality_rejected": 33
+      },
+      "rejection_reasons": {
+        "too_few_words": 16,
+        "high_repetition": 8,
+        "low_alphabetic_ratio": 14,
+        "too_few_characters": 5
+      },
+      "document_conservation_verified": true,
+      "training_ready": false
+    }
+  ],
+  "output_path": "<project-root>\\YouTubeGPT\\data\\natural\\corpus\\candidates\\mathematics_books.jsonl",
+  "output_bytes": 1497389,
+  "output_sha256": "e701a16c82b6123a0694eaec68e693938ba5b07f6e24b0e1fa1a606dc35dd8a0",
+  "elapsed_seconds": 10.635,
+  "exact_deduplication_completed": true,
+  "near_deduplication_completed": false,
+  "content_screening_completed": false,
+  "privacy_screening_completed": false,
+  "training_ready": false
+}

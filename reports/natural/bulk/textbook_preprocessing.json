@@ -1,0 +1,51 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.3.6",
+  "status": "textbook_candidates_prepared",
+  "statistics": {
+    "input_files": 900,
+    "selected_files": 661,
+    "selected_words": 548249,
+    "privacy_quarantined": 40,
+    "structural_exclusions": 239,
+    "candidate_documents": 616,
+    "candidate_words": 415066,
+    "candidate_characters": 3213085,
+    "rejected_short": 5
+  },
+  "source_statistics": {
+    "tudelft_linear_algebra": {
+      "input_files": 57,
+      "selected_files": 40,
+      "selected_words": 169311,
+      "privacy_quarantined": 27,
+      "structural_exclusions": 17,
+      "candidate_documents": 13,
+      "candidate_words": 45036,
+      "candidate_characters": 355464
+    },
+    "open_logic": {
+      "input_files": 843,
+      "structural_exclusions": 222,
+      "selected_files": 621,
+      "selected_words": 378938,
+      "candidate_documents": 603,
+      "candidate_words": 370030,
+      "candidate_characters": 2857621,
+      "rejected_short": 5,
+      "privacy_quarantined": 13
+    }
+  },
+  "inventory_sha256": "b5a04bbda872c6c1549f536be3a944aa9a3495ac1f2b557b5b40824a68e3d61b",
+  "output_sha256": "80fde188b9542d84e225eaf2242f9f4ce3bedf5b3633a1e727433712046d23b1",
+  "output_bytes": 3951040,
+  "repository_integrity_verified": true,
+  "source_hashes_verified": true,
+  "license_notice_hashes_verified": true,
+  "document_conservation": true,
+  "exact_deduplication": true,
+  "near_duplicate_removal": false,
+  "markup_retained": true,
+  "content_approval": "pending",
+  "training_ready": false
+}

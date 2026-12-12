@@ -1,0 +1,73 @@
+{
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.10",
+  "run_name": "synthetic_pretraining",
+  "seed": 42,
+  "model": {
+    "vocab_size": 1387,
+    "block_size": 512,
+    "n_layer": 8,
+    "n_head": 10,
+    "n_embd": 640,
+    "dropout": 0.0,
+    "bias": true
+  },
+  "data": {
+    "train": "data/v02/processed/synthetic_tokens/train.bin",
+    "validation": "data/v02/processed/synthetic_tokens/validation.bin",
+    "test": "data/v02/processed/synthetic_tokens/test.bin",
+    "tokenizer": "tokenizer/v02/synthetic/tokenizer.json",
+    "manifest": "reports/v02/token_preparation.json",
+    "dtype": "uint16",
+    "byte_order": "little_endian",
+    "verify_sha256": true
+  },
+  "training": {
+    "device": "cuda",
+    "precision": "bfloat16",
+    "micro_batch_size": 8,
+    "gradient_accumulation_steps": 8,
+    "effective_batch_size": 64,
+    "tokens_per_update": 32768,
+    "max_steps": 300,
+    "warmup_steps": 30,
+    "learning_rate": 0.0003,
+    "minimum_learning_rate": 0.00003,
+    "scheduler": "cosine",
+    "gradient_clip": 1.0,
+    "log_interval": 10,
+    "evaluation_interval": 50,
+    "evaluation_batches": 20,
+    "checkpoint_interval": 100
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "betas": [0.9, 0.95],
+    "weight_decay": 0.1,
+    "fused": true
+  },
+  "performance": {
+    "allow_tf32": true,
+    "torch_compile": false,
+    "activation_checkpointing": false,
+    "minimum_free_vram_mib": 1024
+  },
+  "paths": {
+    "checkpoints": "checkpoints/v02/synthetic",
+    "logs": "logs/v02/synthetic",
+    "reports": "reports/v02"
+  },
+  "checkpointing": {
+    "save_optimizer": true,
+    "save_rng_state": true,
+    "save_latest": true,
+    "save_best": true,
+    "resume_supported": true
+  },
+  "policy": {
+    "synthetic_test_only": true,
+    "allow_unapproved_corpus": false,
+    "allow_training_promotion": false
+  }
+}

@@ -1,0 +1,50 @@
+{
+    "project": "YouTubeGPT",
+    "phase": "3.3.2",
+    "seed": 42,
+    "targets": {
+        "initial_unique_tokens": 5000000,
+        "intermediate_unique_tokens": 20000000,
+        "final_unique_tokens": 50000000
+    },
+    "domains": {
+        "mathematics_statistics": 0.25,
+        "computer_science": 0.25,
+        "physics_astronomy": 0.20,
+        "earth_science": 0.15,
+        "general_education": 0.15
+    },
+    "acquisition": {
+        "workers": 8,
+        "timeout_seconds": 60,
+        "maximum_retries": 3,
+        "minimum_free_disk_gib": 20,
+        "maximum_storage_gib": 15,
+        "preserve_provenance": true,
+        "preserve_license_notices": true,
+        "verify_file_hashes": true,
+        "overwrite": false
+    },
+    "licensing": {
+        "preferred": [
+            "CC0-1.0",
+            "Public-Domain",
+            "CC-BY-4.0",
+            "BSD-3-Clause",
+            "MIT",
+            "PSF-2.0"
+        ],
+        "conditional": [
+            "CC-BY-SA-4.0"
+        ],
+        "exclude_noncommercial": true,
+        "exclude_unknown": true,
+        "require_document_specific_verification": true
+    },
+    "policy": {
+        "require_content_screening": true,
+        "require_privacy_screening": true,
+        "allow_unapproved_training": false,
+        "log_raw_sensitive_text": false
+    }
+}

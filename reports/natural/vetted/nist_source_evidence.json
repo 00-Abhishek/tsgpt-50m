@@ -1,0 +1,64 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.8.1",
+  "source": "NIST/SEMATECH e-Handbook",
+  "created_utc": "2026-11-27T13:39:34.531416+00:00",
+  "evidence_files": 3,
+  "total_evidence_bytes": 25299,
+  "results": [
+    {
+      "name": "handbook_index",
+      "source_url": "https://www.itl.nist.gov/div898/handbook/index2.htm",
+      "resolved_url": "https://www.itl.nist.gov/div898/handbook/index2.htm",
+      "local_path": "<project-root>\\YouTubeGPT\\data\\natural\\vetted\\provenance\\nist\\handbook_index.html",
+      "content_type": "text/html; charset=utf-8",
+      "size_bytes": 4771,
+      "sha256": "6a4003698b32f5729cdccb6a5f14689138662c242c8a05677adcc9b9fb523258",
+      "archive_links": []
+    },
+    {
+      "name": "redistribution_notice",
+      "source_url": "https://www.itl.nist.gov/div898/handbook/toolaids/cd.htm",
+      "resolved_url": "https://www.itl.nist.gov/div898/handbook/toolaids/cd.htm",
+      "local_path": "<project-root>\\YouTubeGPT\\data\\natural\\vetted\\provenance\\nist\\redistribution_notice.html",
+      "content_type": "text/html; charset=utf-8",
+      "size_bytes": 11662,
+      "sha256": "c34e6aad19fdb2ca4fed4778d140f6f7306a5ec9e834d6df9fd72cc73cd4c9bd",
+      "archive_links": [
+        "http://www.itl.nist.gov/div898/handbook.zip"
+      ]
+    },
+    {
+      "name": "download_information",
+      "source_url": "https://www.itl.nist.gov/div898/handbook/toolaids/pff/index.htm",
+      "resolved_url": "https://www.itl.nist.gov/div898/handbook/toolaids/pff/index.htm",
+      "local_path": "<project-root>\\YouTubeGPT\\data\\natural\\vetted\\provenance\\nist\\download_information.html",
+      "content_type": "text/html; charset=utf-8",
+      "size_bytes": 8866,
+      "sha256": "cb4d505f15bffd0655eee91abdbbc47615728ad114becbf65dde7c86b3326f5f",
+      "archive_links": [
+        "E-Handbook.pdf",
+        "E-Handbook.pdf.zip",
+        "apr.pdf",
+        "eda.pdf",
+        "eda.pdf.zip",
+        "mpc.pdf",
+        "mpc.pdf.zip",
+        "pmc.pdf",
+        "pmc.pdf.zip",
+        "pmd.pdf",
+        "pmd.pdf.zip",
+        "ppc.pdf",
+        "ppc.pdf.zip",
+        "prc.pdf",
+        "prc.pdf.zip",
+        "pri.pdf",
+        "pri.pdf.zip"
+      ]
+    }
+  ],
+  "full_corpus_downloaded": false,
+  "license_approval": "pending",
+  "content_approval": "pending",
+  "training_ready": false
+}

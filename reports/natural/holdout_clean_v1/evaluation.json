@@ -1,0 +1,100 @@
+{
+  "holdout_manifest": "<project-root>\\YouTubeGPT\\data\\natural\\holdout_clean_v1\\manifest.json",
+  "results": [
+    {
+      "checkpoint": "best.pt",
+      "checkpoint_step": 12500,
+      "checkpoint_sha256": "e0778e2a9d57f70c3a3a15b40c6106ac880c13b6738c1533efc59956c90384fe",
+      "snapshot": "<project-root>\\YouTubeGPT\\reports\\natural\\holdout_clean_v1\\checkpoint_snapshots\\best.pt",
+      "device": "cpu",
+      "precision": "float32",
+      "holdout_sha256": "8eea045ab7213b9bddedb6a0ec3c7bc844a8f10565664598522b8229f74b8253",
+      "holdout_loss": 3.896143268791635,
+      "holdout_perplexity": 49.212284081701725,
+      "fineweb_validation_loss_sampled_bf16": 3.3558982849121093,
+      "fineweb_validation_perplexity_sampled_bf16": 28.671347665505813,
+      "per_source": [
+        {
+          "source": "python314",
+          "targets": 13638,
+          "loss_sum": 52711.4873046875,
+          "loss": 3.865045263578787,
+          "perplexity": 47.70543170238663
+        },
+        {
+          "source": "pandas30",
+          "targets": 12687,
+          "loss_sum": 49141.17126464844,
+          "loss": 3.8733484089736296,
+          "perplexity": 48.10318585805956
+        },
+        {
+          "source": "scipy116",
+          "targets": 2446,
+          "loss_sum": 10306.961547851562,
+          "loss": 4.213802758729175,
+          "perplexity": 67.61316811835832
+        },
+        {
+          "source": "python315",
+          "targets": 13824,
+          "loss_sum": 53796.60241699219,
+          "loss": 3.8915366331736245,
+          "perplexity": 48.98610238931252
+        }
+      ],
+      "elapsed_seconds": 44.48400000000004,
+      "method": "Non-overlapping contexts up to 512, reset per source; one EOT per source; every next-token target scored once."
+    },
+    {
+      "checkpoint": "latest.pt",
+      "checkpoint_step": 12000,
+      "checkpoint_sha256": "5d1ec9fec7595d56dec7b8cff7678dbf4619656c965054abc88a59ea5652c406",
+      "snapshot": "<project-root>\\YouTubeGPT\\reports\\natural\\holdout_clean_v1\\checkpoint_snapshots\\latest.pt",
+      "device": "cpu",
+      "precision": "float32",
+      "holdout_sha256": "8eea045ab7213b9bddedb6a0ec3c7bc844a8f10565664598522b8229f74b8253",
+      "holdout_loss": 3.9193629279496567,
+      "holdout_perplexity": 50.36834628898326,
+      "fineweb_validation_loss_sampled_bf16": 3.3648929476737974,
+      "fineweb_validation_perplexity_sampled_bf16": 28.930400066645046,
+      "per_source": [
+        {
+          "source": "python314",
+          "targets": 13638,
+          "loss_sum": 53135.79736328125,
+          "loss": 3.896157601061831,
+          "perplexity": 49.21298941050862
+        },
+        {
+          "source": "pandas30",
+          "targets": 12687,
+          "loss_sum": 49289.16125488281,
+          "loss": 3.8850131043495555,
+          "perplexity": 48.667580212294865
+        },
+        {
+          "source": "scipy116",
+          "targets": 2446,
+          "loss_sum": 10426.740356445312,
+          "loss": 4.26277201817061,
+          "perplexity": 71.00654232158372
+        },
+        {
+          "source": "python315",
+          "targets": 13824,
+          "loss_sum": 54093.56494140625,
+          "loss": 3.913018297266077,
+          "perplexity": 50.04978936526085
+        }
+      ],
+      "elapsed_seconds": 44.485000000000014,
+      "method": "Non-overlapping contexts up to 512, reset per source; one EOT per source; every next-token target scored once."
+    }
+  ],
+  "checkpoint_inventory": [
+    "<project-root>\\YouTubeGPT\\checkpoints\\natural\\fineweb_edu_v1\\best.pt",
+    "<project-root>\\YouTubeGPT\\checkpoints\\natural\\fineweb_edu_v1\\latest.pt"
+  ],
+  "historical_overwritten_checkpoints_available": false
+}

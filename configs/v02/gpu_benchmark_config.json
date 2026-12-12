@@ -1,0 +1,40 @@
+{
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.9",
+  "seed": 42,
+  "model": {
+    "vocab_size": 16384,
+    "block_size": 512,
+    "n_layer": 8,
+    "n_head": 10,
+    "n_embd": 640,
+    "dropout": 0.0,
+    "bias": true
+  },
+  "benchmark": {
+    "micro_batch_sizes": [2, 4, 8, 16, 32],
+    "effective_batch_size": 64,
+    "warmup_updates": 3,
+    "measured_updates": 5,
+    "minimum_free_vram_mib": 1024,
+    "stop_after_oom": true,
+    "stop_after_memory_limit": true
+  },
+  "optimization": {
+    "precision": "bfloat16",
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.1,
+    "betas": [0.9, 0.95],
+    "gradient_clip": 1.0,
+    "fused_optimizer": true,
+    "torch_compile": false,
+    "allow_tf32": true
+  },
+  "policy": {
+    "synthetic_test_only": true,
+    "allow_unapproved_corpus": false,
+    "allow_training_promotion": false
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.10.3",
+  "sources": [
+    {
+      "source": "mathematics",
+      "file_sha256": "e701a16c82b6123a0694eaec68e693938ba5b07f6e24b0e1fa1a606dc35dd8a0",
+      "integrity_verified": true,
+      "statistics": {
+        "documents": 508,
+        "unique_documents": 508,
+        "words": 185036,
+        "characters": 953782,
+        "reference_tokens": 447232
+      }
+    },
+    {
+      "source": "technical",
+      "file_sha256": "1b2fd137ea7e4fe9bbd3216d449f0a00c797eece573232ba7a1a8a5ca9802455",
+      "integrity_verified": true,
+      "statistics": {
+        "documents": 79,
+        "unique_documents": 79,
+        "words": 74365,
+        "characters": 560179,
+        "reference_tokens": 267356
+      }
+    },
+    {
+      "source": "textbooks",
+      "file_sha256": "80fde188b9542d84e225eaf2242f9f4ce3bedf5b3633a1e727433712046d23b1",
+      "integrity_verified": true,
+      "statistics": {
+        "documents": 616,
+        "unique_documents": 616,
+        "words": 415066,
+        "characters": 3213085,
+        "reference_tokens": 1648433
+      }
+    }
+  ],
+  "totals": {
+    "documents": 1203,
+    "unique_documents": 1203,
+    "words": 674467,
+    "characters": 4727046,
+    "reference_tokens": 2363021
+  },
+  "reference_vocabulary": 8192,
+  "global_exact_duplicate_accounting": true,
+  "near_duplicate_removal_completed": false,
+  "approved_training_tokens": 0,
+  "training_ready": false
+}

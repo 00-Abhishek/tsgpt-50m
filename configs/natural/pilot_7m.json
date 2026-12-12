@@ -1,0 +1,56 @@
+{
+  "project": "YouTubeGPT",
+  "experiment": "natural_language_pilot_7m",
+  "seed": 42,
+  "dataset": {
+    "input": "data/phase4/common_pile_checked/eligible.jsonl",
+    "output_directory": "data/natural/pilot_7m",
+    "require_training_ready": true,
+    "group_disjoint": true,
+    "train_fraction": 0.9,
+    "validation_fraction": 0.05,
+    "test_fraction": 0.05
+  },
+  "tokenizer": {
+    "type": "byte_level_bpe",
+    "vocab_size": 8192,
+    "min_frequency": 2,
+    "output_directory": "tokenizer/natural/pilot_7m",
+    "special_tokens": [
+      "<pad>",
+      "<unk>",
+      "<bos>",
+      "<eos>"
+    ]
+  },
+  "model": {
+    "block_size": 512,
+    "vocab_size": 8192,
+    "n_layer": 6,
+    "n_head": 4,
+    "n_embd": 256,
+    "dropout": 0.1,
+    "bias": true
+  },
+  "training": {
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "micro_batch_size": 8,
+    "gradient_accumulation_steps": 8,
+    "learning_rate": 0.0003,
+    "min_learning_rate": 3e-05,
+    "weight_decay": 0.1,
+    "gradient_clip": 1.0,
+    "max_steps": 0,
+    "warmup_steps": 0,
+    "eval_interval": 100,
+    "checkpoint_interval": 250,
+    "early_stopping_patience": 5
+  },
+  "synthetic": false,
+  "budget": {
+    "max_token_passes": 3,
+    "max_steps_resolved_after_tokenization": true,
+    "status": "blocked_pending_eligibility"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.5",
+  "seed": 42,
+  "algorithm": {
+    "name": "minhash_lsh",
+    "shingle_size": 5,
+    "num_perm": 128,
+    "lsh_threshold": 0.75,
+    "jaccard_threshold": 0.85,
+    "verify_exact_similarity": true
+  },
+  "normalization": {
+    "casefold": true,
+    "normalize_whitespace": true,
+    "preserve_original_text": true
+  },
+  "execution": {
+    "device": "cpu",
+    "deterministic_order": true,
+    "allow_overwrite": false
+  },
+  "retention": {
+    "strategy": "first_unique_document",
+    "preserve_source_provenance": true
+  },
+  "policy": {
+    "synthetic_test_only": true,
+    "allow_unapproved_corpus": false,
+    "allow_training_promotion": false
+  },
+  "reporting": {
+    "save_statistics": true,
+    "save_manifest": true,
+    "include_raw_text": false
+  }
+}

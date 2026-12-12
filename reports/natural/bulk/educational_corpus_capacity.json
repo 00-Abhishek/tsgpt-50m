@@ -1,0 +1,109 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.4.6",
+  "configuration_sha256": "c7df2dc9f9d5383b28e2e746358eecc7e01d84aedc81772888a6fbcdae958e0a",
+  "reference_tokenizer_sha256": "cd4256dc3bea4b85e8bf4eddbbdc5db1b03ba744af3c4931c5f6115aa1d3f6c5",
+  "reference_vocabulary": 8192,
+  "sources": [
+    {
+      "dataset": "common-pile/libretexts_filtered",
+      "revision": "70388bca52b4a93515e14b1d56618fd7944988fd",
+      "statistics": {
+        "scanned_records": 40049,
+        "license_candidates": 26456,
+        "capacity_documents": 26222,
+        "capacity_words": 39824551,
+        "capacity_characters": 246888242,
+        "reference_tokens": 78212355,
+        "low_alpha_ratio": 150,
+        "license_hold": 12833,
+        "short_text": 84,
+        "unknown_license": 760
+      },
+      "license_distribution": {
+        "CC-BY-4.0": 24205,
+        "CC-BY-3.0": 1060,
+        "Public-Domain": 1191
+      },
+      "unique_source_groups": 600,
+      "target_reference_tokens": 135000000,
+      "capacity_reference_tokens": 78212355,
+      "target_reachable_before_screening": false,
+      "elapsed_seconds": 132.87876309999956,
+      "record_conservation": true,
+      "document_text_exported": false,
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "dataset": "common-pile/pressbooks_filtered",
+      "revision": "1a1d3b50d77f834370f8eb4c0d174668dd1676bb",
+      "statistics": {
+        "scanned_records": 54455,
+        "license_candidates": 46623,
+        "capacity_documents": 46093,
+        "capacity_words": 77879880,
+        "capacity_characters": 486044211,
+        "reference_tokens": 140602011,
+        "short_text": 482,
+        "low_alpha_ratio": 48,
+        "license_hold": 7832
+      },
+      "license_distribution": {
+        "CC-BY-4.0": 41868,
+        "CC0-1.0": 1875,
+        "Public-Domain": 2880
+      },
+      "unique_source_groups": 1612,
+      "target_reference_tokens": 135000000,
+      "capacity_reference_tokens": 140602011,
+      "target_reachable_before_screening": true,
+      "elapsed_seconds": 234.90807900000073,
+      "record_conservation": true,
+      "document_text_exported": false,
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "dataset": "common-pile/oercommons_filtered",
+      "revision": "506b6159dadcbc0dc67611cea024eedb04232fb2",
+      "statistics": {
+        "scanned_records": 5249,
+        "license_candidates": 4825,
+        "short_text": 585,
+        "capacity_documents": 4237,
+        "capacity_words": 7603358,
+        "capacity_characters": 48027394,
+        "reference_tokens": 13383484,
+        "low_alpha_ratio": 3,
+        "license_hold": 424
+      },
+      "license_distribution": {
+        "Public-Domain": 208,
+        "CC-BY-4.0": 4617
+      },
+      "unique_source_groups": 4237,
+      "target_reference_tokens": 30000000,
+      "capacity_reference_tokens": 13383484,
+      "target_reachable_before_screening": false,
+      "elapsed_seconds": 23.396439799998916,
+      "record_conservation": true,
+      "document_text_exported": false,
+      "content_approval": "pending",
+      "training_ready": false
+    }
+  ],
+  "total_records_scanned": 99753,
+  "total_capacity_documents": 76552,
+  "total_capacity_reference_tokens": 232197850,
+  "target_reference_tokens": 300000000,
+  "total_target_reachable_before_screening": false,
+  "elapsed_seconds": 415.4952424999992,
+  "within_source_exact_deduplication": true,
+  "cross_source_deduplication": false,
+  "near_duplicate_removal": false,
+  "document_text_exported": false,
+  "content_screening_completed": false,
+  "privacy_screening_completed": false,
+  "training_ready": false
+}

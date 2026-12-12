@@ -1,0 +1,54 @@
+{
+    "project": "YouTubeGPT",
+    "version": "v0.2",
+    "phase": "2.4",
+    "seed": 42,
+    "execution": {
+        "device": "cuda",
+        "dtype": "float32",
+        "batch_size": 8,
+        "trust_remote_code": false,
+        "use_safetensors": true,
+        "load_models_sequentially": true
+    },
+    "segmentation": {
+        "maximum_sequence_length": 512,
+        "overlap_tokens": 64,
+        "allow_silent_truncation": false
+    },
+    "models": [
+        {
+            "name": "toxic_bert",
+            "repository": "unitary/toxic-bert",
+            "revision": "4d6c22e74ba2fdd26bc4f7238f50766b045a0d94",
+            "license": "apache-2.0",
+            "activation": "sigmoid",
+            "expected_labels": 6
+        },
+        {
+            "name": "text_moderation",
+            "repository": "KoalaAI/Text-Moderation",
+            "revision": "838ade0edb66dcffc5532d08ff6ed5c899abfb5c",
+            "license": "openrail",
+            "activation": "softmax",
+            "expected_labels": 9
+        }
+    ],
+    "policy": {
+        "experimental": true,
+        "thresholds_calibrated": false,
+        "quarantine_uncertain": true,
+        "fail_closed": true,
+        "require_complete_document_coverage": true,
+        "require_all_models": true,
+        "allow_training_promotion": false
+    },
+    "reporting": {
+        "aggregate_statistics_only": true,
+        "log_raw_text": false,
+        "log_flagged_segments": false,
+        "save_model_revisions": true,
+        "save_weight_hashes": true,
+        "save_performance_metrics": true
+    }
+}

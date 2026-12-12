@@ -1,0 +1,36 @@
+{
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.7",
+  "seed": 42,
+  "tokenizer": {
+    "algorithm": "byte_level_bpe",
+    "vocab_size": 16384,
+    "min_frequency": 2,
+    "add_prefix_space": false,
+    "special_tokens": [
+      "<pad>",
+      "<unk>",
+      "<bos>",
+      "<eos>"
+    ],
+    "special_token_ids": {
+      "pad": 0,
+      "unk": 1,
+      "bos": 2,
+      "eos": 3
+    }
+  },
+  "model": {
+    "context_length": 512
+  },
+  "storage": {
+    "dtype": "uint16",
+    "allow_overwrite": false
+  },
+  "policy": {
+    "synthetic_test_only": true,
+    "allow_unapproved_corpus": false,
+    "allow_training_promotion": false
+  }
+}

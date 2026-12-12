@@ -1,0 +1,67 @@
+[
+  {
+    "checkpoint": "<project-root>\\YouTubeGPT\\checkpoints\\natural\\fineweb_edu_v1\\latest.pt",
+    "checkpoint_step": 15265,
+    "prompt": "The water in the shallow dish slowly disappeared because",
+    "completion": " of its internal recharge.\nBangladesh is currently among the countries that have been showing signs of declining water quality. In the past two decades, the water quality of Bangladesh has become significantly higher than the previous record. The world’s water levels are likely to decline to around 1.5 billion litres in the next decade.\nThe world’s water level has risen to over 1.2 billion litres in 2005 and is expected to drop by 2050. The World Bank’s World Water Index, estimated to be 1.2 billion, indicates that Bangladesh is facing water crisis. The water crisis is on the rise in recent years.\nHowever, the problem remains the same in Bangladesh. As a result, the country has faced the most dire water crisis in the world.\nAccording to the UN’s World Water Report 2015, Bangladesh was ranked 10th among the world’s most vulnerable nations in 2010. The UN’s report estimates that Bangladesh",
+    "device": "cpu",
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "top_k": null,
+    "max_new_tokens": 200,
+    "repetition_penalty": 1.0,
+    "seed": 42
+  },
+  {
+    "checkpoint": "<project-root>\\YouTubeGPT\\checkpoints\\natural\\fineweb_edu_v1\\latest.pt",
+    "checkpoint_step": 15265,
+    "prompt": "A student compared two plants that received different amounts of sunlight.",
+    "completion": "\nA 5-year-old plant that received the highest amount of sunlight, used this experiment for 10 years. The plant received about half of the total amount of sunlight for 10 years.\nWhat do plants do to keep the climate stable?\nThis experiment is well suited to your needs.\nWhat plant does the best light for?\nThe best light is the best that can be used for the rest of your plants.\nWhat plants do the best light for?\nThis experiment is well suited to your needs.\nWhat plants do the best light for?\nThere are many different types of plants that you can use.\nHow can you use the sun for your plants?\nWhat plants do the best light for?\nThe most common variety is the milder variety.\nWhat plants do the best light for?\nThis experiment uses a light-dark type of plant to make your plants.\nWhat plants do the best light for?\nThere are many different types of",
+    "device": "cpu",
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "top_k": null,
+    "max_new_tokens": 200,
+    "repetition_penalty": 1.0,
+    "seed": 43
+  },
+  {
+    "checkpoint": "<project-root>\\YouTubeGPT\\checkpoints\\natural\\fineweb_edu_v1\\latest.pt",
+    "checkpoint_step": 15265,
+    "prompt": "When a computer stores a file,",
+    "completion": " its output is turned on or off.\n- If you use an Internet Protocol, you will need to do some processing.\n- You should also need to add the same information to the new file.\n- In the past, you can use the same information to the new file.\n- In the next step, you can use the same information to the new file.\n- If you use a file with an existing file, you will need to add the same information to the new file.\n- You will need to add a new file to the new file.\n- In the next step, you will need to add the same information to the new file.\n- In the next step, you will need to add the same information to the new file.\n- If you add the same information to the new file, you will need to add the same information to the new file.\n- In the next step, you will need to add the same information to the new",
+    "device": "cpu",
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "top_k": null,
+    "max_new_tokens": 200,
+    "repetition_penalty": 1.0,
+    "seed": 44
+  },
+  {
+    "checkpoint": "<project-root>\\YouTubeGPT\\checkpoints\\natural\\fineweb_edu_v1\\latest.pt",
+    "checkpoint_step": 15265,
+    "prompt": "The main reason people measure the same quantity several times is",
+    "completion": " that they have different tools for the measurement of the same quantity. These tools are called the metric measurement tools.\nAn example of the metric measurement tool is the measurement of the weight of a rod. An example of the metric measurement tool is the metric measurement tool. This measurement tool has an arbitrary weight of around 300 pounds. You can easily determine the weight of the rod with the following equation:\nAh,h,h,h,h\nIf the weight is above 0.4, then the weight is below 0.5. Thus, the weight is below 0.5. The weight is above 0.5.\nThis measure is commonly used for measurements that measure the weight of an object, such as a cup of coffee. The measurement tools are also used for measurement of the weight of an object.\nOne of the great benefits of the metric measurement tool is that it helps in understanding the measurement process. It helps in understanding the measurement process and also helps in understanding the measurement",
+    "device": "cpu",
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "top_k": null,
+    "max_new_tokens": 200,
+    "repetition_penalty": 1.0,
+    "seed": 45
+  },
+  {
+    "checkpoint": "<project-root>\\YouTubeGPT\\checkpoints\\natural\\fineweb_edu_v1\\latest.pt",
+    "checkpoint_step": 15265,
+    "prompt": "A village built a bridge across the river. Before construction began,",
+    "completion": " the bridge was visible from a distance of several feet from the river. The bridge was erected on a temporary basis, and then on the banks of the river.\nThe bridge is one of the earliest examples of a bridge in the United States, but it was not completed until the Civil War, when the federal government bought a small portion of the bridge over the land. The next time the bridge was completed, it was not completed until the Civil War, when the US Army Corps of Engineers purchased a portion of the bridge. The bridge was originally intended to be used as an anchor to the city of San Francisco, but the construction of the bridge has since been altered to be more complex and difficult. The bridge is the first major bridge in the United States, and is still being constructed today.\nRichard C. Huntington and Daniel B. McCartney, Jr. at the University of Nebraska in Lincoln, South Carolina, in the United States, and University of Illinois",
+    "device": "cpu",
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "top_k": null,
+    "max_new_tokens": 200,
+    "repetition_penalty": 1.0,
+    "seed": 46
+  }
+]

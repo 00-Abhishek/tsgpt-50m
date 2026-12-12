@@ -1,0 +1,66 @@
+{
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.4",
+  "seed": 42,
+  "paths": {
+    "input": "data/v02/raw/youtube_transcripts.jsonl",
+    "input_hash": "data/v02/raw/dataset_sha256.txt",
+    "analysis": "data/v02/analysis/full/document_metrics.csv",
+    "output": "data/v02/processed/quality_filtered"
+  },
+  "execution": {
+    "workers": 12,
+    "batch_size": 64,
+    "log_interval": 500,
+    "minimum_free_disk_gib": 20,
+    "allow_overwrite": false
+  },
+  "normalization": {
+    "unicode_form": "NFC",
+    "normalize_whitespace": true,
+    "remove_control_characters": true,
+    "preserve_case": true,
+    "preserve_punctuation": true
+  },
+  "language": {
+    "required_language": "en",
+    "minimum_english_ratio": 1.0,
+    "segment_length": 1000,
+    "maximum_segments": 3
+  },
+  "quality": {
+    "minimum_words": 100,
+    "minimum_characters": 200,
+    "minimum_alphabetic_ratio": 0.5,
+    "maximum_trigram_repetition": 0.3
+  },
+  "privacy": {
+    "enabled": true,
+    "screen_email": true,
+    "screen_phone": true,
+    "screen_url": true,
+    "uncertain_match_policy": "quarantine",
+    "log_matched_values": false
+  },
+  "content_safety": {
+    "enabled": true,
+    "require_screening_before_promotion": true
+  },
+  "licensing": {
+    "required_license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "deduplication": {
+    "exact_deduplication": true,
+    "hash_algorithm": "sha256",
+    "near_duplicate_removal": false
+  },
+  "reporting": {
+    "save_statistics": true,
+    "save_manifest": true,
+    "save_rejection_summary": true,
+    "save_waterfall": true,
+    "save_channel_statistics": true,
+    "include_raw_text_in_reports": false
+  }
+}

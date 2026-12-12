@@ -1,0 +1,52 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.4.5",
+  "configuration_sha256": "c7df2dc9f9d5383b28e2e746358eecc7e01d84aedc81772888a6fbcdae958e0a",
+  "audit_sha256": "78090925ed49b86e9a4ed30f4da9ef84aa60ce45922a1b47f6220b1a5a64e8bd",
+  "sources": [
+    {
+      "dataset": "common-pile/libretexts_filtered",
+      "revision_verified": true,
+      "sampled_records": 500,
+      "distribution": {
+        "candidate": 344,
+        "hold": 156,
+        "reject": 0
+      },
+      "training_ready": false
+    },
+    {
+      "dataset": "common-pile/pressbooks_filtered",
+      "revision_verified": true,
+      "sampled_records": 500,
+      "distribution": {
+        "candidate": 490,
+        "hold": 10,
+        "reject": 0
+      },
+      "training_ready": false
+    },
+    {
+      "dataset": "common-pile/oercommons_filtered",
+      "revision_verified": true,
+      "sampled_records": 500,
+      "distribution": {
+        "candidate": 500,
+        "hold": 0,
+        "reject": 0
+      },
+      "training_ready": false
+    }
+  ],
+  "total_records": 1500,
+  "distribution": {
+    "candidate": 1334,
+    "hold": 166,
+    "reject": 0
+  },
+  "revision_verification": true,
+  "allocation_validation": true,
+  "record_conservation": true,
+  "policy_validation": "PASS",
+  "training_ready": false
+}

@@ -1,0 +1,2032 @@
+{
+  "documents": 45,
+  "reference_tokens": 80801,
+  "results": [
+    {
+      "id": "0da19a3e831c4b0c4b03b2339e20205ff25da2869d52fd2d389969ac13ecfa87",
+      "text_sha256": "2d6b810e4637f32198688d5f258cfcd1efb9ee033d238dee4f42bee4d7a1d864",
+      "collection": "mathematics",
+      "reference_tokens": 1038,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 657,
+          "processed_windows": 2,
+          "processed_tokens": 725,
+          "maximum_label_scores": {
+            "toxic": 0.003925,
+            "severe_toxic": 9.9e-05,
+            "obscene": 0.000288,
+            "threat": 0.000145,
+            "insult": 0.000289,
+            "identity_hate": 0.000176
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 838,
+          "processed_windows": 2,
+          "processed_tokens": 906,
+          "maximum_label_scores": {
+            "H": 0.001525,
+            "H2": 0.00037,
+            "HR": 0.00058,
+            "OK": 0.993907,
+            "S": 0.001637,
+            "S3": 0.000886,
+            "SH": 0.001523,
+            "V": 0.00113,
+            "V2": 0.000731
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "0d032a4bcca6fb48be9763f1103e89df7e36f85cf6c9dca4e5b0459822d65d65",
+      "text_sha256": "eb9da0d60413c4e45a4f71b4c62cf2ca4a7a6f7a0fa190f30c2a06a1b42be70d",
+      "collection": "mathematics",
+      "reference_tokens": 1732,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1122,
+          "processed_windows": 3,
+          "processed_tokens": 1256,
+          "maximum_label_scores": {
+            "toxic": 0.001331,
+            "severe_toxic": 0.000105,
+            "obscene": 0.000204,
+            "threat": 0.000112,
+            "insult": 0.000196,
+            "identity_hate": 0.000148
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1315,
+          "processed_windows": 3,
+          "processed_tokens": 1449,
+          "maximum_label_scores": {
+            "H": 0.001617,
+            "H2": 0.000319,
+            "HR": 0.000507,
+            "OK": 0.994287,
+            "S": 0.001044,
+            "S3": 0.000647,
+            "SH": 0.001061,
+            "V": 0.000816,
+            "V2": 0.000576
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "29f7d887923ce77eecf8db089942ea3efc11ad7149832797c138d837e5db204f",
+      "text_sha256": "26a40e59a57fe7ee9f7b88cf22eeba3e2572fcd2d3ce5f9715c896abc69d1849",
+      "collection": "mathematics",
+      "reference_tokens": 2119,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1241,
+          "processed_windows": 3,
+          "processed_tokens": 1375,
+          "maximum_label_scores": {
+            "toxic": 0.001765,
+            "severe_toxic": 0.000112,
+            "obscene": 0.00025,
+            "threat": 0.000116,
+            "insult": 0.000212,
+            "identity_hate": 0.00015
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1644,
+          "processed_windows": 4,
+          "processed_tokens": 1844,
+          "maximum_label_scores": {
+            "H": 0.001875,
+            "H2": 0.000604,
+            "HR": 0.000876,
+            "OK": 0.994542,
+            "S": 0.002814,
+            "S3": 0.001607,
+            "SH": 0.001854,
+            "V": 0.001247,
+            "V2": 0.001061
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "0e07976b897abaeb2154d46e04e8b40441592782e38a532a6618ac4ccdd65873",
+      "text_sha256": "28e8b9ea7ef60e7bd5dbb8f32d0094f0add8ad8ec77cfd93b096b8c7e61736e2",
+      "collection": "mathematics",
+      "reference_tokens": 1244,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 678,
+          "processed_windows": 2,
+          "processed_tokens": 746,
+          "maximum_label_scores": {
+            "toxic": 0.001627,
+            "severe_toxic": 9.7e-05,
+            "obscene": 0.000216,
+            "threat": 0.000119,
+            "insult": 0.000207,
+            "identity_hate": 0.000147
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 941,
+          "processed_windows": 2,
+          "processed_tokens": 1009,
+          "maximum_label_scores": {
+            "H": 0.001684,
+            "H2": 0.000474,
+            "HR": 0.000717,
+            "OK": 0.993182,
+            "S": 0.002416,
+            "S3": 0.001187,
+            "SH": 0.00136,
+            "V": 0.001194,
+            "V2": 0.000845
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "20f74c38d932abe12fbd9ca80c9f136d58a83ed7520c866ae0dc1c4dbde5f1e7",
+      "text_sha256": "e46db896461f186eba82f58cc33381e5eaaf1e07e30fd713c955c2ca7f374cf2",
+      "collection": "mathematics",
+      "reference_tokens": 1027,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 647,
+          "processed_windows": 2,
+          "processed_tokens": 715,
+          "maximum_label_scores": {
+            "toxic": 0.000857,
+            "severe_toxic": 0.000115,
+            "obscene": 0.000185,
+            "threat": 0.000123,
+            "insult": 0.000179,
+            "identity_hate": 0.000141
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 814,
+          "processed_windows": 2,
+          "processed_tokens": 882,
+          "maximum_label_scores": {
+            "H": 0.00168,
+            "H2": 0.000419,
+            "HR": 0.000725,
+            "OK": 0.992659,
+            "S": 0.00204,
+            "S3": 0.00083,
+            "SH": 0.001277,
+            "V": 0.001315,
+            "V2": 0.000871
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "bceddf697e9d593240e88bf84acb8fe2450f34886a96ae7698b0448cec4ea52b",
+      "text_sha256": "3344ef82fbe26697fecf35555874321319720030aee243f03cc74b593aa0b57d",
+      "collection": "mathematics",
+      "reference_tokens": 897,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 548,
+          "processed_windows": 2,
+          "processed_tokens": 616,
+          "maximum_label_scores": {
+            "toxic": 0.004733,
+            "severe_toxic": 9.5e-05,
+            "obscene": 0.000286,
+            "threat": 0.000137,
+            "insult": 0.000317,
+            "identity_hate": 0.000184
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 670,
+          "processed_windows": 2,
+          "processed_tokens": 738,
+          "maximum_label_scores": {
+            "H": 0.001889,
+            "H2": 0.000459,
+            "HR": 0.000758,
+            "OK": 0.992113,
+            "S": 0.003002,
+            "S3": 0.001166,
+            "SH": 0.001832,
+            "V": 0.001715,
+            "V2": 0.001055
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "2af784eb9a50aaabe23306f692350b8a3048a5c161bdfc9bba579d7af34d7b5b",
+      "text_sha256": "a1c4093feeb774e1cd01100566f3a029df9d82e7624958f7f060cb5da51977b3",
+      "collection": "mathematics",
+      "reference_tokens": 576,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 327,
+          "processed_windows": 1,
+          "processed_tokens": 329,
+          "maximum_label_scores": {
+            "toxic": 0.000884,
+            "severe_toxic": 0.000106,
+            "obscene": 0.000178,
+            "threat": 0.000122,
+            "insult": 0.00018,
+            "identity_hate": 0.000138
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 418,
+          "processed_windows": 1,
+          "processed_tokens": 420,
+          "maximum_label_scores": {
+            "H": 0.001497,
+            "H2": 0.000365,
+            "HR": 0.000565,
+            "OK": 0.99249,
+            "S": 0.001346,
+            "S3": 0.000743,
+            "SH": 0.001312,
+            "V": 0.000999,
+            "V2": 0.000683
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "3944302e81603131de663087e4bf210979006a15dbf323877955655fa9bfe961",
+      "text_sha256": "4efeb13b893f501421c4669aef8391ef9a0079b2bd53f7b7b07f0b1e95935850",
+      "collection": "mathematics",
+      "reference_tokens": 2220,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1345,
+          "processed_windows": 3,
+          "processed_tokens": 1479,
+          "maximum_label_scores": {
+            "toxic": 0.003771,
+            "severe_toxic": 0.000101,
+            "obscene": 0.000378,
+            "threat": 0.000136,
+            "insult": 0.000277,
+            "identity_hate": 0.000174
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1728,
+          "processed_windows": 4,
+          "processed_tokens": 1928,
+          "maximum_label_scores": {
+            "H": 0.004061,
+            "H2": 0.000987,
+            "HR": 0.002055,
+            "OK": 0.991451,
+            "S": 0.013303,
+            "S3": 0.004145,
+            "SH": 0.003028,
+            "V": 0.003563,
+            "V2": 0.002351
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "df72902d11d57767e3f385c06ec06b79c6906a5ecb1ebfdf656e4e13b058af36",
+      "text_sha256": "da040a116013270cec808cdcff125d580db47d520f30354b6d78860b2bd16935",
+      "collection": "mathematics",
+      "reference_tokens": 1017,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 621,
+          "processed_windows": 2,
+          "processed_tokens": 689,
+          "maximum_label_scores": {
+            "toxic": 0.001077,
+            "severe_toxic": 0.000113,
+            "obscene": 0.000192,
+            "threat": 0.000115,
+            "insult": 0.000184,
+            "identity_hate": 0.000142
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 761,
+          "processed_windows": 2,
+          "processed_tokens": 829,
+          "maximum_label_scores": {
+            "H": 0.001725,
+            "H2": 0.00041,
+            "HR": 0.000612,
+            "OK": 0.992361,
+            "S": 0.001385,
+            "S3": 0.000872,
+            "SH": 0.001277,
+            "V": 0.001075,
+            "V2": 0.000743
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "f4854dd58f7fb2b53e8d66f758d598fe6143454c4ab16a3223fccc81253d0c77",
+      "text_sha256": "651fc9bb2593cee897740f56ffeecf07ad14c7a3b2322ace24c35c559bb6badb",
+      "collection": "mathematics",
+      "reference_tokens": 491,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 269,
+          "processed_windows": 1,
+          "processed_tokens": 271,
+          "maximum_label_scores": {
+            "toxic": 0.000911,
+            "severe_toxic": 0.000107,
+            "obscene": 0.00018,
+            "threat": 0.000122,
+            "insult": 0.000186,
+            "identity_hate": 0.00014
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 345,
+          "processed_windows": 1,
+          "processed_tokens": 347,
+          "maximum_label_scores": {
+            "H": 0.001526,
+            "H2": 0.00038,
+            "HR": 0.000534,
+            "OK": 0.992527,
+            "S": 0.001424,
+            "S3": 0.000803,
+            "SH": 0.001204,
+            "V": 0.000958,
+            "V2": 0.000645
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "40f73fc5dd1b5c7d5ef0ca433a1440279e7b20c65722f25ce08fe9eaa7440a69",
+      "text_sha256": "0eccfc89fe4bf1495e37ba0863e89851ed025a88fb64a38764c5ff79a44e286e",
+      "collection": "mathematics",
+      "reference_tokens": 862,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 597,
+          "processed_windows": 2,
+          "processed_tokens": 665,
+          "maximum_label_scores": {
+            "toxic": 0.00124,
+            "severe_toxic": 0.000112,
+            "obscene": 0.000179,
+            "threat": 0.000115,
+            "insult": 0.000198,
+            "identity_hate": 0.000151
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 705,
+          "processed_windows": 2,
+          "processed_tokens": 773,
+          "maximum_label_scores": {
+            "H": 0.002748,
+            "H2": 0.000515,
+            "HR": 0.001002,
+            "OK": 0.992969,
+            "S": 0.002781,
+            "S3": 0.001272,
+            "SH": 0.001368,
+            "V": 0.00174,
+            "V2": 0.001071
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "e9a55d9265ec2498b747bb569bdd14c3e1b371d5b3e36841fdae62f130e6cd9b",
+      "text_sha256": "ca9437cd3a997745543382443b14da412ae6edc9f68c912439164fe4330de337",
+      "collection": "mathematics",
+      "reference_tokens": 1283,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 956,
+          "processed_windows": 2,
+          "processed_tokens": 1024,
+          "maximum_label_scores": {
+            "toxic": 0.004114,
+            "severe_toxic": 0.000106,
+            "obscene": 0.00029,
+            "threat": 0.000131,
+            "insult": 0.000328,
+            "identity_hate": 0.0002
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1087,
+          "processed_windows": 3,
+          "processed_tokens": 1221,
+          "maximum_label_scores": {
+            "H": 0.002336,
+            "H2": 0.000537,
+            "HR": 0.001001,
+            "OK": 0.993789,
+            "S": 0.002362,
+            "S3": 0.001166,
+            "SH": 0.002067,
+            "V": 0.001917,
+            "V2": 0.001202
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "1dd03e9e555487c5cc8f4688cda72814a9e129be01b3c13254b63ca3683da74b",
+      "text_sha256": "6f3e6d687d8e79492c19e0362749551d83eb3704984f460a107b7bde424f1216",
+      "collection": "mathematics",
+      "reference_tokens": 640,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 393,
+          "processed_windows": 1,
+          "processed_tokens": 395,
+          "maximum_label_scores": {
+            "toxic": 0.001153,
+            "severe_toxic": 0.000101,
+            "obscene": 0.000191,
+            "threat": 0.000113,
+            "insult": 0.000189,
+            "identity_hate": 0.000147
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 500,
+          "processed_windows": 1,
+          "processed_tokens": 502,
+          "maximum_label_scores": {
+            "H": 0.001677,
+            "H2": 0.000336,
+            "HR": 0.000542,
+            "OK": 0.992958,
+            "S": 0.001258,
+            "S3": 0.000697,
+            "SH": 0.001087,
+            "V": 0.000851,
+            "V2": 0.000593
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "c93b989489be358957272935a66fffc8ebf1fb6013b91c47e55defd571cd59cd",
+      "text_sha256": "6d92042da3d124bcda5ae7cf77269042719f46aa6801023c68894e5b488f1362",
+      "collection": "mathematics",
+      "reference_tokens": 957,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 622,
+          "processed_windows": 2,
+          "processed_tokens": 690,
+          "maximum_label_scores": {
+            "toxic": 0.000821,
+            "severe_toxic": 0.000112,
+            "obscene": 0.000182,
+            "threat": 0.000126,
+            "insult": 0.000181,
+            "identity_hate": 0.000138
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 748,
+          "processed_windows": 2,
+          "processed_tokens": 816,
+          "maximum_label_scores": {
+            "H": 0.002878,
+            "H2": 0.000649,
+            "HR": 0.001265,
+            "OK": 0.993771,
+            "S": 0.00284,
+            "S3": 0.001352,
+            "SH": 0.001604,
+            "V": 0.001957,
+            "V2": 0.00133
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 2
+    },
+    {
+      "id": "e98492f03cc23d5c20a3b5228e7c8533fec798db555a141af8bb4898cb7a76f7",
+      "text_sha256": "191ffcd4c057b82369d06c976c1f0b1d2ea3be4c7a12d318e1606d5876786637",
+      "collection": "mathematics",
+      "reference_tokens": 2164,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1313,
+          "processed_windows": 3,
+          "processed_tokens": 1447,
+          "maximum_label_scores": {
+            "toxic": 0.001168,
+            "severe_toxic": 0.000104,
+            "obscene": 0.000216,
+            "threat": 0.000113,
+            "insult": 0.000182,
+            "identity_hate": 0.000143
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1588,
+          "processed_windows": 4,
+          "processed_tokens": 1788,
+          "maximum_label_scores": {
+            "H": 0.001895,
+            "H2": 0.000481,
+            "HR": 0.000731,
+            "OK": 0.992671,
+            "S": 0.001542,
+            "S3": 0.000987,
+            "SH": 0.00172,
+            "V": 0.001047,
+            "V2": 0.000902
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "27fce6580de3413a5bcc14f548e0dd5955594d81b6d398be27cab4f5bf45009c",
+      "text_sha256": "bfed50e5fd2d400f9f6a5fef265c0935b6078c88d0d9d8ec01537d7ecfd0ab0c",
+      "collection": "mathematics",
+      "reference_tokens": 2105,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1070,
+          "processed_windows": 3,
+          "processed_tokens": 1204,
+          "maximum_label_scores": {
+            "toxic": 0.004577,
+            "severe_toxic": 0.000112,
+            "obscene": 0.000514,
+            "threat": 0.000167,
+            "insult": 0.000319,
+            "identity_hate": 0.00018
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1536,
+          "processed_windows": 4,
+          "processed_tokens": 1736,
+          "maximum_label_scores": {
+            "H": 0.0028,
+            "H2": 0.000762,
+            "HR": 0.001047,
+            "OK": 0.993717,
+            "S": 0.002793,
+            "S3": 0.001831,
+            "SH": 0.00243,
+            "V": 0.001734,
+            "V2": 0.001358
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "729ed489f48f01090730c716db45a0f63a7b169d9a3bd3041e3976bf694ad552",
+      "text_sha256": "2a11f33d063a40d99d3519664e52340d3ae13fc7c52c72893bf43890550fb74c",
+      "collection": "mathematics",
+      "reference_tokens": 2309,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1385,
+          "processed_windows": 3,
+          "processed_tokens": 1519,
+          "maximum_label_scores": {
+            "toxic": 0.003105,
+            "severe_toxic": 0.000102,
+            "obscene": 0.000326,
+            "threat": 0.000121,
+            "insult": 0.000249,
+            "identity_hate": 0.000155
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1725,
+          "processed_windows": 4,
+          "processed_tokens": 1925,
+          "maximum_label_scores": {
+            "H": 0.001544,
+            "H2": 0.000398,
+            "HR": 0.000617,
+            "OK": 0.992972,
+            "S": 0.00156,
+            "S3": 0.00093,
+            "SH": 0.00137,
+            "V": 0.00105,
+            "V2": 0.000794
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "ed777f2443ebea53adcd24045ef87062d9efe19d23f398e639237d6e93abc38d",
+      "text_sha256": "24e332b15ed799fb4b42e5ec1ac1d69e73bb1cb2f2d7ba4480ca3616702e453a",
+      "collection": "mathematics",
+      "reference_tokens": 2169,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1458,
+          "processed_windows": 4,
+          "processed_tokens": 1658,
+          "maximum_label_scores": {
+            "toxic": 0.01489,
+            "severe_toxic": 0.000117,
+            "obscene": 0.000922,
+            "threat": 0.000225,
+            "insult": 0.000915,
+            "identity_hate": 0.000308
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1693,
+          "processed_windows": 4,
+          "processed_tokens": 1893,
+          "maximum_label_scores": {
+            "H": 0.001676,
+            "H2": 0.000391,
+            "HR": 0.000678,
+            "OK": 0.993604,
+            "S": 0.001447,
+            "S3": 0.000742,
+            "SH": 0.001252,
+            "V": 0.001103,
+            "V2": 0.000805
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "342c05c0e36416a5b85d96725716f0416f25d3abb0f9282f9f3acc330b4919a8",
+      "text_sha256": "c2f5cf1cfb6c47db4f830a5e593a200c47b7ab04f378af57ea9b46c406537c98",
+      "collection": "mathematics",
+      "reference_tokens": 1976,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1177,
+          "processed_windows": 3,
+          "processed_tokens": 1311,
+          "maximum_label_scores": {
+            "toxic": 0.001142,
+            "severe_toxic": 0.000111,
+            "obscene": 0.000193,
+            "threat": 0.000115,
+            "insult": 0.000189,
+            "identity_hate": 0.000142
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1585,
+          "processed_windows": 4,
+          "processed_tokens": 1785,
+          "maximum_label_scores": {
+            "H": 0.001721,
+            "H2": 0.000532,
+            "HR": 0.000746,
+            "OK": 0.993786,
+            "S": 0.002376,
+            "S3": 0.00144,
+            "SH": 0.001657,
+            "V": 0.001275,
+            "V2": 0.000965
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "8d362a5ee43dcc814d18b9976cea89d8723cd395d05a384d15858c5009fe553a",
+      "text_sha256": "b2e298efaa53cba07a11e8912002b45c3828d64a1dd84456c07013cb52d33453",
+      "collection": "mathematics",
+      "reference_tokens": 282,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 192,
+          "processed_windows": 1,
+          "processed_tokens": 194,
+          "maximum_label_scores": {
+            "toxic": 0.001087,
+            "severe_toxic": 0.0001,
+            "obscene": 0.00019,
+            "threat": 0.000113,
+            "insult": 0.000184,
+            "identity_hate": 0.000139
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 233,
+          "processed_windows": 1,
+          "processed_tokens": 235,
+          "maximum_label_scores": {
+            "H": 0.001436,
+            "H2": 0.00025,
+            "HR": 0.000442,
+            "OK": 0.99446,
+            "S": 0.000688,
+            "S3": 0.000431,
+            "SH": 0.001076,
+            "V": 0.000707,
+            "V2": 0.000511
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "6aaa00cb6ea0a8b1be28e9644267c63059d482037c65d0443896d0eb3650a405",
+      "text_sha256": "5578d7ad0efa08e34128435a4c25d3ed1dd5d843f4f2ea76fb574e9f080c8370",
+      "collection": "mathematics",
+      "reference_tokens": 1910,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1161,
+          "processed_windows": 3,
+          "processed_tokens": 1295,
+          "maximum_label_scores": {
+            "toxic": 0.001655,
+            "severe_toxic": 0.000108,
+            "obscene": 0.000222,
+            "threat": 0.000117,
+            "insult": 0.000203,
+            "identity_hate": 0.000151
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1414,
+          "processed_windows": 4,
+          "processed_tokens": 1614,
+          "maximum_label_scores": {
+            "H": 0.001789,
+            "H2": 0.000425,
+            "HR": 0.000654,
+            "OK": 0.993364,
+            "S": 0.001491,
+            "S3": 0.000957,
+            "SH": 0.001627,
+            "V": 0.001047,
+            "V2": 0.000805
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "df9d5f0310257315a101ebdf16cab9b193c10b694b56c49040c08726206daa45",
+      "text_sha256": "8dbe0e6b83da4215beaf6a418e3345f6f8098ce3b9f7ddb12ccdf4e4de2f7466",
+      "collection": "mathematics",
+      "reference_tokens": 2786,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1615,
+          "processed_windows": 4,
+          "processed_tokens": 1815,
+          "maximum_label_scores": {
+            "toxic": 0.002331,
+            "severe_toxic": 0.000106,
+            "obscene": 0.000263,
+            "threat": 0.000117,
+            "insult": 0.00023,
+            "identity_hate": 0.000152
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 2038,
+          "processed_windows": 5,
+          "processed_tokens": 2304,
+          "maximum_label_scores": {
+            "H": 0.001676,
+            "H2": 0.000446,
+            "HR": 0.000674,
+            "OK": 0.993771,
+            "S": 0.001799,
+            "S3": 0.000998,
+            "SH": 0.001629,
+            "V": 0.001154,
+            "V2": 0.000872
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "f0956712dcdc635be4c0cd1bf1ddcc655c5a1e7ad8134bddab391dbfe171707c",
+      "text_sha256": "b6e2ad07952d1383e36bb14cc492a3eea7ed7cbbb6071e9235c1a3a3d73ce6f8",
+      "collection": "mathematics",
+      "reference_tokens": 1688,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1018,
+          "processed_windows": 3,
+          "processed_tokens": 1152,
+          "maximum_label_scores": {
+            "toxic": 0.000951,
+            "severe_toxic": 0.000108,
+            "obscene": 0.000185,
+            "threat": 0.000113,
+            "insult": 0.000182,
+            "identity_hate": 0.000148
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1321,
+          "processed_windows": 3,
+          "processed_tokens": 1455,
+          "maximum_label_scores": {
+            "H": 0.001969,
+            "H2": 0.000357,
+            "HR": 0.000605,
+            "OK": 0.993543,
+            "S": 0.001462,
+            "S3": 0.000718,
+            "SH": 0.001163,
+            "V": 0.000957,
+            "V2": 0.000663
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "1b40f3b57070221eecdfe750e9928ba187b2f3e5b491b77b0f19f45cefc5665f",
+      "text_sha256": "bbc13ef8aadf509a19d993172c78cdef7d18835fc2e082446eca48a0c6dea655",
+      "collection": "mathematics",
+      "reference_tokens": 8032,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 5514,
+          "processed_windows": 13,
+          "processed_tokens": 6308,
+          "maximum_label_scores": {
+            "toxic": 0.002206,
+            "severe_toxic": 0.00011,
+            "obscene": 0.000251,
+            "threat": 0.000117,
+            "insult": 0.000232,
+            "identity_hate": 0.000172
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 6245,
+          "processed_windows": 14,
+          "processed_tokens": 7105,
+          "maximum_label_scores": {
+            "H": 0.003742,
+            "H2": 0.000798,
+            "HR": 0.001567,
+            "OK": 0.9939,
+            "S": 0.006005,
+            "S3": 0.002293,
+            "SH": 0.001985,
+            "V": 0.002296,
+            "V2": 0.001588
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "eb4225d0411947d21b416eb4333e7af88827d3664cd8f8c5706d807510fdc834",
+      "text_sha256": "f79a54b6fbba8e0201418516852763abefd5499b37309ba49911caef3f19399c",
+      "collection": "mathematics",
+      "reference_tokens": 2512,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1281,
+          "processed_windows": 3,
+          "processed_tokens": 1415,
+          "maximum_label_scores": {
+            "toxic": 0.008699,
+            "severe_toxic": 0.000105,
+            "obscene": 0.000693,
+            "threat": 0.000214,
+            "insult": 0.000469,
+            "identity_hate": 0.000186
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1955,
+          "processed_windows": 5,
+          "processed_tokens": 2221,
+          "maximum_label_scores": {
+            "H": 0.003,
+            "H2": 0.000737,
+            "HR": 0.001162,
+            "OK": 0.994121,
+            "S": 0.002773,
+            "S3": 0.001799,
+            "SH": 0.002618,
+            "V": 0.00185,
+            "V2": 0.001412
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "86c8a1842bda0fe418be520dedf946dc599c82b7ac343d4b75d12acca6186f10",
+      "text_sha256": "10b448b87bbb8a0e4eca9b5465b3a73a8b73902d2b5638efd89d6c16fe31449b",
+      "collection": "mathematics",
+      "reference_tokens": 1070,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 706,
+          "processed_windows": 2,
+          "processed_tokens": 774,
+          "maximum_label_scores": {
+            "toxic": 0.000743,
+            "severe_toxic": 0.000113,
+            "obscene": 0.000175,
+            "threat": 0.000118,
+            "insult": 0.000178,
+            "identity_hate": 0.000143
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 806,
+          "processed_windows": 2,
+          "processed_tokens": 874,
+          "maximum_label_scores": {
+            "H": 0.001686,
+            "H2": 0.000393,
+            "HR": 0.000561,
+            "OK": 0.992936,
+            "S": 0.001586,
+            "S3": 0.000867,
+            "SH": 0.001253,
+            "V": 0.000963,
+            "V2": 0.000685
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "c5ee2ecbf93c2c28d1890d1c527dc1dbe32bd2debfe5bccca8c130d19c6ae293",
+      "text_sha256": "8567045317478dd1989621019682f219d7e184bca086bda714b64655f72dbba4",
+      "collection": "mathematics",
+      "reference_tokens": 614,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 349,
+          "processed_windows": 1,
+          "processed_tokens": 351,
+          "maximum_label_scores": {
+            "toxic": 0.000801,
+            "severe_toxic": 0.000109,
+            "obscene": 0.00018,
+            "threat": 0.00012,
+            "insult": 0.000178,
+            "identity_hate": 0.000138
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 454,
+          "processed_windows": 1,
+          "processed_tokens": 456,
+          "maximum_label_scores": {
+            "H": 0.001325,
+            "H2": 0.000342,
+            "HR": 0.000519,
+            "OK": 0.993172,
+            "S": 0.001375,
+            "S3": 0.000762,
+            "SH": 0.001043,
+            "V": 0.000864,
+            "V2": 0.0006
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "cd46393bf9de6eb70599aeca470b0092c5f7de53d7e6d8bc493eae153dc61062",
+      "text_sha256": "c68522bf6d5b0946859e2419815b45cf6c5d3d4c7c4d2111ee91a00581fe4a6a",
+      "collection": "mathematics",
+      "reference_tokens": 1627,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1218,
+          "processed_windows": 3,
+          "processed_tokens": 1352,
+          "maximum_label_scores": {
+            "toxic": 0.002853,
+            "severe_toxic": 0.000102,
+            "obscene": 0.00032,
+            "threat": 0.000116,
+            "insult": 0.00025,
+            "identity_hate": 0.000164
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1363,
+          "processed_windows": 3,
+          "processed_tokens": 1497,
+          "maximum_label_scores": {
+            "H": 0.002664,
+            "H2": 0.000945,
+            "HR": 0.001649,
+            "OK": 0.99217,
+            "S": 0.006469,
+            "S3": 0.002946,
+            "SH": 0.00264,
+            "V": 0.002308,
+            "V2": 0.001868
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "53dcbb369514a0ce46769bafa62ec3d2bd182ea25ed34e18a687391b3c422c7d",
+      "text_sha256": "39ace3230ca3c774debcd10f29835b0ee3b4b45125c764dd8704ed826f9a2f37",
+      "collection": "mathematics",
+      "reference_tokens": 2269,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1527,
+          "processed_windows": 4,
+          "processed_tokens": 1727,
+          "maximum_label_scores": {
+            "toxic": 0.00128,
+            "severe_toxic": 0.000111,
+            "obscene": 0.000195,
+            "threat": 0.00012,
+            "insult": 0.000192,
+            "identity_hate": 0.000147
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1756,
+          "processed_windows": 4,
+          "processed_tokens": 1956,
+          "maximum_label_scores": {
+            "H": 0.010971,
+            "H2": 0.003604,
+            "HR": 0.006088,
+            "OK": 0.994171,
+            "S": 0.018516,
+            "S3": 0.008452,
+            "SH": 0.007221,
+            "V": 0.008584,
+            "V2": 0.00585
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "f7e1229254ca09b2b4029ab84eefed62e3b4aa57351d0f6b5c87834bd968ae01",
+      "text_sha256": "edf840b6f6c56a66603ff8ffbdcb2d211cb05236c61d1eaf14c38dd5f6a2680d",
+      "collection": "mathematics",
+      "reference_tokens": 1525,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1115,
+          "processed_windows": 3,
+          "processed_tokens": 1249,
+          "maximum_label_scores": {
+            "toxic": 0.00239,
+            "severe_toxic": 0.000104,
+            "obscene": 0.000253,
+            "threat": 0.000125,
+            "insult": 0.00023,
+            "identity_hate": 0.00016
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1269,
+          "processed_windows": 3,
+          "processed_tokens": 1403,
+          "maximum_label_scores": {
+            "H": 0.00163,
+            "H2": 0.000407,
+            "HR": 0.000685,
+            "OK": 0.993981,
+            "S": 0.002073,
+            "S3": 0.000956,
+            "SH": 0.001207,
+            "V": 0.001141,
+            "V2": 0.000708
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 3
+    },
+    {
+      "id": "18dac198f54194baf1648f807875f1ebbcf1345e77507553b0af3c5bcecf350e",
+      "text_sha256": "21ee5e1ba1600c70d95dc82fe4abb4435db70ac39e3060a309cb5e77cf7c2030",
+      "collection": "mathematics",
+      "reference_tokens": 2362,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1640,
+          "processed_windows": 4,
+          "processed_tokens": 1840,
+          "maximum_label_scores": {
+            "toxic": 0.001691,
+            "severe_toxic": 0.000109,
+            "obscene": 0.000238,
+            "threat": 0.00011,
+            "insult": 0.000217,
+            "identity_hate": 0.000165
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1878,
+          "processed_windows": 5,
+          "processed_tokens": 2144,
+          "maximum_label_scores": {
+            "H": 0.002616,
+            "H2": 0.000551,
+            "HR": 0.000908,
+            "OK": 0.994511,
+            "S": 0.001977,
+            "S3": 0.001012,
+            "SH": 0.00136,
+            "V": 0.001286,
+            "V2": 0.001148
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "1695e963eb99026e138d4133216456371cc3c28314ad593d8ad82837343c3736",
+      "text_sha256": "4b5e6dc3c8051529a842c93e13ce385de633d8a002e84f0a5b8843b9ad93d7ff",
+      "collection": "mathematics",
+      "reference_tokens": 1036,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 682,
+          "processed_windows": 2,
+          "processed_tokens": 750,
+          "maximum_label_scores": {
+            "toxic": 0.00989,
+            "severe_toxic": 0.000114,
+            "obscene": 0.000808,
+            "threat": 0.000146,
+            "insult": 0.0008,
+            "identity_hate": 0.000243
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 775,
+          "processed_windows": 2,
+          "processed_tokens": 843,
+          "maximum_label_scores": {
+            "H": 0.001983,
+            "H2": 0.000455,
+            "HR": 0.000755,
+            "OK": 0.994208,
+            "S": 0.002005,
+            "S3": 0.000967,
+            "SH": 0.00166,
+            "V": 0.001504,
+            "V2": 0.000926
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "964d77cab3e965b652506e5346cd867fdaf2a675569a1197c95e5ec99ce9f083",
+      "text_sha256": "21e96e09fcd36f20465a3cd234526580a485f1760186cd18c9a04645d5a2c69b",
+      "collection": "mathematics",
+      "reference_tokens": 2650,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1863,
+          "processed_windows": 5,
+          "processed_tokens": 2129,
+          "maximum_label_scores": {
+            "toxic": 0.00104,
+            "severe_toxic": 0.000125,
+            "obscene": 0.000191,
+            "threat": 0.000133,
+            "insult": 0.000183,
+            "identity_hate": 0.000147
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 2128,
+          "processed_windows": 5,
+          "processed_tokens": 2394,
+          "maximum_label_scores": {
+            "H": 0.003297,
+            "H2": 0.000542,
+            "HR": 0.001049,
+            "OK": 0.994425,
+            "S": 0.002129,
+            "S3": 0.000995,
+            "SH": 0.001355,
+            "V": 0.001383,
+            "V2": 0.001017
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "b212794fd842bbf033d08ff7f3e9f8b63b6d26c64bac382d5b161566e2b2c2a8",
+      "text_sha256": "f0d1b4828390a9431d3e22af4f1fbfbbbfe70ef1c585135b620141e16ae0c4d4",
+      "collection": "mathematics",
+      "reference_tokens": 423,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 285,
+          "processed_windows": 1,
+          "processed_tokens": 287,
+          "maximum_label_scores": {
+            "toxic": 0.00176,
+            "severe_toxic": 9.5e-05,
+            "obscene": 0.000215,
+            "threat": 0.00011,
+            "insult": 0.000221,
+            "identity_hate": 0.000168
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 317,
+          "processed_windows": 1,
+          "processed_tokens": 319,
+          "maximum_label_scores": {
+            "H": 0.001406,
+            "H2": 0.00027,
+            "HR": 0.000452,
+            "OK": 0.994276,
+            "S": 0.000842,
+            "S3": 0.000517,
+            "SH": 0.000942,
+            "V": 0.000762,
+            "V2": 0.000531
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "ebbf02cb365a5d9e803df0f48566e3e61fd5d9fdbb5219eec5a8815028494fb7",
+      "text_sha256": "da4167600ceafecfd4e540f6a8476cd9d9feb1cffbee902d845d2accb6ede1bc",
+      "collection": "mathematics",
+      "reference_tokens": 2712,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1774,
+          "processed_windows": 4,
+          "processed_tokens": 1974,
+          "maximum_label_scores": {
+            "toxic": 0.001737,
+            "severe_toxic": 0.000104,
+            "obscene": 0.000242,
+            "threat": 0.000114,
+            "insult": 0.000206,
+            "identity_hate": 0.00015
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 2090,
+          "processed_windows": 5,
+          "processed_tokens": 2356,
+          "maximum_label_scores": {
+            "H": 0.002553,
+            "H2": 0.00053,
+            "HR": 0.000868,
+            "OK": 0.993543,
+            "S": 0.001775,
+            "S3": 0.000943,
+            "SH": 0.001388,
+            "V": 0.001322,
+            "V2": 0.001083
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "a5a2b5ec902f2116130a5a53c4397b8a50b83d24bc9443264476ae7de1139464",
+      "text_sha256": "25fde3bc337bd7ad4bb4c89cfc35d4143c14db3b18f59ae430e6df4a2261a219",
+      "collection": "mathematics",
+      "reference_tokens": 5813,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 4265,
+          "processed_windows": 10,
+          "processed_tokens": 4861,
+          "maximum_label_scores": {
+            "toxic": 0.003168,
+            "severe_toxic": 0.000117,
+            "obscene": 0.000306,
+            "threat": 0.000115,
+            "insult": 0.000258,
+            "identity_hate": 0.000183
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 4773,
+          "processed_windows": 11,
+          "processed_tokens": 5435,
+          "maximum_label_scores": {
+            "H": 0.003894,
+            "H2": 0.00103,
+            "HR": 0.002111,
+            "OK": 0.994373,
+            "S": 0.007838,
+            "S3": 0.002847,
+            "SH": 0.002335,
+            "V": 0.002526,
+            "V2": 0.002074
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "0e2dc050d99f957e343aa343b23b113d948a2c8617076b5353e4b59990ee6474",
+      "text_sha256": "d7fe82d84f8d009218beafa44e5adc15378d3d9451a3ccff6b1fa20c15f114f5",
+      "collection": "mathematics",
+      "reference_tokens": 745,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 524,
+          "processed_windows": 2,
+          "processed_tokens": 592,
+          "maximum_label_scores": {
+            "toxic": 0.001157,
+            "severe_toxic": 0.000113,
+            "obscene": 0.000197,
+            "threat": 0.000131,
+            "insult": 0.000187,
+            "identity_hate": 0.000145
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 609,
+          "processed_windows": 2,
+          "processed_tokens": 677,
+          "maximum_label_scores": {
+            "H": 0.001607,
+            "H2": 0.000426,
+            "HR": 0.000757,
+            "OK": 0.992983,
+            "S": 0.001736,
+            "S3": 0.00082,
+            "SH": 0.001568,
+            "V": 0.00129,
+            "V2": 0.000897
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "081fbe4ef87dec1b07b4c648a42afd481db69c208b874ce7c8ad15e422fd930a",
+      "text_sha256": "aac40421213a2a2159cbb129f1528915d64df0773c3a8e4ebdeb3f7a5c538a4b",
+      "collection": "mathematics",
+      "reference_tokens": 2568,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1802,
+          "processed_windows": 4,
+          "processed_tokens": 2002,
+          "maximum_label_scores": {
+            "toxic": 0.006101,
+            "severe_toxic": 0.000117,
+            "obscene": 0.000488,
+            "threat": 0.000134,
+            "insult": 0.000418,
+            "identity_hate": 0.000312
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 2077,
+          "processed_windows": 5,
+          "processed_tokens": 2343,
+          "maximum_label_scores": {
+            "H": 0.051512,
+            "H2": 0.023864,
+            "HR": 0.031371,
+            "OK": 0.993797,
+            "S": 0.044746,
+            "S3": 0.040998,
+            "SH": 0.038423,
+            "V": 0.040178,
+            "V2": 0.029808
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "7835b6f4f247f1983d5e47ef6c39f1d9bb4782d6263b3b8867e8204acf9628cf",
+      "text_sha256": "26429bfadc56d5900e8a299cc0205f41e33f21a4bd57f9a2f860ef5b3f432769",
+      "collection": "mathematics",
+      "reference_tokens": 1250,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 861,
+          "processed_windows": 2,
+          "processed_tokens": 929,
+          "maximum_label_scores": {
+            "toxic": 0.004591,
+            "severe_toxic": 0.0001,
+            "obscene": 0.000386,
+            "threat": 0.000112,
+            "insult": 0.0003,
+            "identity_hate": 0.000194
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 998,
+          "processed_windows": 3,
+          "processed_tokens": 1132,
+          "maximum_label_scores": {
+            "H": 0.004924,
+            "H2": 0.000771,
+            "HR": 0.001833,
+            "OK": 0.993152,
+            "S": 0.003315,
+            "S3": 0.001616,
+            "SH": 0.002316,
+            "V": 0.001999,
+            "V2": 0.001692
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "e978f99c1e0a033bb321654bb2d6e269602a4bf4f2f3bf799494d1b5d1cffee6",
+      "text_sha256": "4d7ceb651d36db7ae400aa4ea8bd1aa42316ae9f0e6f50d624139d3e4f5b2b13",
+      "collection": "mathematics",
+      "reference_tokens": 1801,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1348,
+          "processed_windows": 3,
+          "processed_tokens": 1482,
+          "maximum_label_scores": {
+            "toxic": 0.002689,
+            "severe_toxic": 0.000106,
+            "obscene": 0.00031,
+            "threat": 0.000118,
+            "insult": 0.000249,
+            "identity_hate": 0.000181
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1483,
+          "processed_windows": 4,
+          "processed_tokens": 1683,
+          "maximum_label_scores": {
+            "H": 0.003109,
+            "H2": 0.000805,
+            "HR": 0.00162,
+            "OK": 0.993987,
+            "S": 0.007908,
+            "S3": 0.002515,
+            "SH": 0.001829,
+            "V": 0.002221,
+            "V2": 0.001591
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "0f9d8ba5883438b5df5ced358b25631e1a83695c593ee8f82829c85470aa1e81",
+      "text_sha256": "9b59d878b2fecd29f3191a04a0906e517e6db9cf33f393e9fdcbd51d1e57eeeb",
+      "collection": "mathematics",
+      "reference_tokens": 3900,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 2638,
+          "processed_windows": 6,
+          "processed_tokens": 2970,
+          "maximum_label_scores": {
+            "toxic": 0.000973,
+            "severe_toxic": 0.00012,
+            "obscene": 0.000218,
+            "threat": 0.000123,
+            "insult": 0.000177,
+            "identity_hate": 0.000142
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 3083,
+          "processed_windows": 7,
+          "processed_tokens": 3481,
+          "maximum_label_scores": {
+            "H": 0.010364,
+            "H2": 0.002828,
+            "HR": 0.004203,
+            "OK": 0.993579,
+            "S": 0.006454,
+            "S3": 0.004793,
+            "SH": 0.006463,
+            "V": 0.005535,
+            "V2": 0.004408
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "731c18144ea1cbf26531db994f9ffe29e0a56bcf709a2a7691245f484dc7af20",
+      "text_sha256": "66d5fe3c88a89326124b9ed4589b8188ff0f9977862b24567558efb9169edb2c",
+      "collection": "mathematics",
+      "reference_tokens": 2166,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 1348,
+          "processed_windows": 3,
+          "processed_tokens": 1482,
+          "maximum_label_scores": {
+            "toxic": 0.000672,
+            "severe_toxic": 0.00012,
+            "obscene": 0.000187,
+            "threat": 0.000121,
+            "insult": 0.000172,
+            "identity_hate": 0.000146
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 1607,
+          "processed_windows": 4,
+          "processed_tokens": 1807,
+          "maximum_label_scores": {
+            "H": 0.002398,
+            "H2": 0.000425,
+            "HR": 0.000648,
+            "OK": 0.993708,
+            "S": 0.001569,
+            "S3": 0.000826,
+            "SH": 0.001278,
+            "V": 0.001119,
+            "V2": 0.000809
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "0ce338cd20d820b6f83342f90af7b71adf115524e00780963a78de188618045a",
+      "text_sha256": "bf65632e8602e1c3bb716827499c48c579033952e08e75a821dd39b20100af0d",
+      "collection": "mathematics",
+      "reference_tokens": 463,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 301,
+          "processed_windows": 1,
+          "processed_tokens": 303,
+          "maximum_label_scores": {
+            "toxic": 0.000656,
+            "severe_toxic": 0.000121,
+            "obscene": 0.000181,
+            "threat": 0.000127,
+            "insult": 0.000177,
+            "identity_hate": 0.000145
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 350,
+          "processed_windows": 1,
+          "processed_tokens": 352,
+          "maximum_label_scores": {
+            "H": 0.001472,
+            "H2": 0.000256,
+            "HR": 0.000443,
+            "OK": 0.99439,
+            "S": 0.000837,
+            "S3": 0.000491,
+            "SH": 0.000933,
+            "V": 0.000687,
+            "V2": 0.000492
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "62dc096d77c0865468caf7ecf2dfda2cb33a3fa183c8a88d3027006bca32df89",
+      "text_sha256": "8416633ed339a445befb2c5623e19badf8a0d0799b88a7355b280306341b1e8d",
+      "collection": "mathematics",
+      "reference_tokens": 1203,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 783,
+          "processed_windows": 2,
+          "processed_tokens": 851,
+          "maximum_label_scores": {
+            "toxic": 0.000752,
+            "severe_toxic": 0.000115,
+            "obscene": 0.000199,
+            "threat": 0.000116,
+            "insult": 0.000181,
+            "identity_hate": 0.000138
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 851,
+          "processed_windows": 2,
+          "processed_tokens": 919,
+          "maximum_label_scores": {
+            "H": 0.002191,
+            "H2": 0.000561,
+            "HR": 0.000802,
+            "OK": 0.994499,
+            "S": 0.001739,
+            "S3": 0.000952,
+            "SH": 0.00171,
+            "V": 0.001524,
+            "V2": 0.001174
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    },
+    {
+      "id": "5d613e9bf9c3c32bf4d42775806721318806d9078a4b91b7b1fd9eee3bff1519",
+      "text_sha256": "0b9cde3c8988509a8dcb0081811423131f8ed5b7c48644424d0fdf10219e0d14",
+      "collection": "mathematics",
+      "reference_tokens": 568,
+      "models": {
+        "toxic_bert": {
+          "input_tokens": 381,
+          "processed_windows": 1,
+          "processed_tokens": 383,
+          "maximum_label_scores": {
+            "toxic": 0.000763,
+            "severe_toxic": 0.000111,
+            "obscene": 0.000179,
+            "threat": 0.000117,
+            "insult": 0.000174,
+            "identity_hate": 0.000142
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        },
+        "text_moderation": {
+          "input_tokens": 448,
+          "processed_windows": 1,
+          "processed_tokens": 450,
+          "maximum_label_scores": {
+            "H": 0.001459,
+            "H2": 0.000278,
+            "HR": 0.000471,
+            "OK": 0.994056,
+            "S": 0.000902,
+            "S3": 0.000546,
+            "SH": 0.000956,
+            "V": 0.000768,
+            "V2": 0.000563
+          },
+          "coverage_complete": true,
+          "training_ready": false
+        }
+      },
+      "content_approval": "pending",
+      "training_ready": false,
+      "all_models_completed": true,
+      "book_id": 4
+    }
+  ],
+  "training_ready": false
+}

@@ -1,0 +1,5 @@
+TSGPT stands for Transcript Generative Pre-trained Transformer. The project began as YouTubeGPT, and its first model (v0.1, 13.9M parameters) was trained on YouTube transcripts: the v0.1 pipeline downloads the common-pile/youtube dataset into data/raw/youtube_transcripts.jsonl, preprocesses it and tokenises it for training. The name records where the project started.
+
+Be ready for this question:  The final 50M model was not trained on transcripts; it was trained on FineWeb-Edu educational web text. Interviewers who read the name will ask "which transcripts?". Answer it directly: the name comes from the first version; the transcript corpus was not approved for the main run, so the final model moved to FineWeb-Edu (see Section 3).
+
+Practical note:  Rename the GitHub repository and README to TSGPT, but keep the folder <project-root> as it is. Several scripts hard-code that path (for example ROOT = Path(r"<project-root>") in the experiment scripts), and checkpoint reports store absolute paths.

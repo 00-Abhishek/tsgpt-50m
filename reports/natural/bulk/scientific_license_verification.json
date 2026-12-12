@@ -1,0 +1,19 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.3.15",
+  "license_title": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "license_bytes": 21442,
+  "git_blob_sha1": "8395ca56cf8994cdd95c507d0efc74e655b404e2",
+  "sha256": "ab1a44bbba58252630134574d7b2534813339240eb645825ffcc2487dbe8114a",
+  "source_url": "https://raw.githubusercontent.com/openstax/osbooks-astronomy/dff6acf8df597ceda73985308f838ed38417a606/LICENSE",
+  "matching_repositories": [
+    "openstax/osbooks-astronomy",
+    "openstax/osbooks-biology-bundle",
+    "openstax/osbooks-chemistry-bundle"
+  ],
+  "git_blob_verified": true,
+  "permissive_candidate": false,
+  "file_license_approval": "pending",
+  "content_approval": "pending",
+  "training_ready": false
+}

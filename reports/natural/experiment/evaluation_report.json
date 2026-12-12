@@ -1,0 +1,135 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.16",
+  "experiment": "controlled_educational",
+  "created_utc": "2026-11-29T06:20:41.070153+00:00",
+  "tokenizer_sha256": "bf996026883545638ba02eed7e1e05fc4df2248b9b5e9c6a11c3abe54a317b53",
+  "dataset_manifest_sha256": "c9fd9ece1a8fb61e2b9d21545355172f11c8ed04c920c15c101122049403a900",
+  "generation_config": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 64
+  },
+  "evaluation_method": "nonoverlapping_context_blocks",
+  "results": {
+    "best": {
+      "checkpoint_step": 25,
+      "checkpoint_sha256": "020427dd46a06332e41e6ae14757fafd2f1ff31c049dc1ca44db2c2730193f60",
+      "evaluation": {
+        "train": {
+          "split": "train",
+          "targets": 206380,
+          "loss": 4.396630584631032,
+          "perplexity": 81.17688869164593,
+          "elapsed_seconds": 4.1613
+        },
+        "validation": {
+          "split": "validation",
+          "targets": 17751,
+          "loss": 6.4414679006310385,
+          "perplexity": 627.3269779480245,
+          "elapsed_seconds": 0.3596
+        },
+        "test": {
+          "split": "test",
+          "targets": 4391,
+          "loss": 7.049618642168907,
+          "perplexity": 1152.419174895339,
+          "elapsed_seconds": 0.0895
+        }
+      },
+      "generations": [
+        {
+          "prompt": "Consider two quantities, 12 and 8.",
+          "completion": " The the original."
+        },
+        {
+          "prompt": "A rectangle measures 5 meters by 4 meters.",
+          "completion": " the Python. The sum its, whereas contains area is equals whereas perimeter is."
+        },
+        {
+          "prompt": "The arithmetic mean",
+          "completion": " is area the total is,, whereas contains. The range the total by."
+        },
+        {
+          "prompt": "Solve 3x + 4 = 19.",
+          "completion": " The the original. The expression, whereas contains area is equals whereas perimeter is."
+        },
+        {
+          "prompt": "Python is",
+          "completion": " the Python. The sum Combining with them by 22 sum the enclosed. by."
+        },
+        {
+          "prompt": "What is machine learning?",
+          "completion": " the Python. The sum Combining with with with 22 sum the enclosed each by."
+        },
+        {
+          "prompt": "Hello, how are you?",
+          "completion": " the Python. The sum Combining with with with 22 sum the enclosed each gives."
+        }
+      ]
+    },
+    "latest": {
+      "checkpoint_step": 150,
+      "checkpoint_sha256": "f50b8a9390fcd8747314408a8629a518160fa509543c6292446f7b7d89391e02",
+      "evaluation": {
+        "train": {
+          "split": "train",
+          "targets": 206380,
+          "loss": 1.0828470994779473,
+          "perplexity": 2.9530752927626804,
+          "elapsed_seconds": 3.8905
+        },
+        "validation": {
+          "split": "validation",
+          "targets": 17751,
+          "loss": 8.5206996962209,
+          "perplexity": 5017.563298923441,
+          "elapsed_seconds": 0.294
+        },
+        "test": {
+          "split": "test",
+          "targets": 4391,
+          "loss": 10.830627684657271,
+          "perplexity": 50545.42342073184,
+          "elapsed_seconds": 0.0812
+        }
+      },
+      "generations": [
+        {
+          "prompt": "Consider two quantities, 12 and 8.",
+          "completion": " Combining them gives 18. Subtracting 8 from the total returns the original quantity 2."
+        },
+        {
+          "prompt": "A rectangle measures 5 meters by 4 meters.",
+          "completion": " Area measures the enclosed region, whereas perimeter measures the boundary."
+        },
+        {
+          "prompt": "The arithmetic mean",
+          "completion": " is 48..6. Sorting the observations are 23, 21, 32. The arithmetic mean is 37."
+        },
+        {
+          "prompt": "Solve 3x + 4 = 19.",
+          "completion": " Combining them gives 18. Subtracting 8 from the total returns the original quantity 2."
+        },
+        {
+          "prompt": "Python is",
+          "completion": " 11. These operations summarize the Python list [26, 22, which simplifies to 6."
+        },
+        {
+          "prompt": "What is machine learning?",
+          "completion": " as the original quantity 11."
+        },
+        {
+          "prompt": "Hello, how are you?",
+          "completion": " as the original quantity 29."
+        }
+      ]
+    }
+  },
+  "selected_checkpoint": "best",
+  "test_set_used_for_training": false,
+  "synthetic": true,
+  "production_ready": false
+}

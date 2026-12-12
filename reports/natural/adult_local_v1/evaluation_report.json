@@ -1,0 +1,150 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.16",
+  "experiment": "adult_local_v1",
+  "created_utc": "2026-11-30T14:24:01.468665+00:00",
+  "tokenizer_sha256": "ef49881405d8240d8740d961db27266ed584c98594f5fb45d4429ed7129398fe",
+  "dataset_manifest_sha256": "37bde8b2eed374dae4ae0c0e7fb46a6c4604f087a33536372da53ec724e46da9",
+  "generation_config": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 64
+  },
+  "evaluation_method": "nonoverlapping_context_blocks",
+  "results": {
+    "best": {
+      "checkpoint_step": 102,
+      "checkpoint_sha256": "b84c7b835850fa7ac8f433c8bf878b8cb889ddac3a5033d1dcfb35e988beeac6",
+      "evaluation": {
+        "train": {
+          "split": "train",
+          "targets": 17537,
+          "loss": 6.2340085271106735,
+          "perplexity": 509.79491995429305,
+          "elapsed_seconds": 0.2518
+        },
+        "validation": {
+          "split": "validation",
+          "targets": 18051,
+          "loss": 6.240957586846255,
+          "perplexity": 513.3498527205638,
+          "elapsed_seconds": 0.1799
+        },
+        "test": {
+          "split": "test",
+          "targets": 13460,
+          "loss": 6.288304756017178,
+          "perplexity": 538.2401069335774,
+          "elapsed_seconds": 0.1362
+        }
+      },
+      "generations": [
+        {
+          "prompt": "Consider two quantities, 12 and 8.",
+          "completion": "}{ \\). is , of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfrac \n\n for of \n\n,s\\ of}s\\ the fors of,s to}{}. \n\n for the. to \\dfracs \n\ndfrac"
+        },
+        {
+          "prompt": "A rectangle measures 5 meters by 4 meters.",
+          "completion": "}{ \\}. is , of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfracdfrac for of \n\n,s{ of}s\\ the fors of3s to\\}., for the. to \\dfracsedfrac"
+        },
+        {
+          "prompt": "The arithmetic mean",
+          "completion": "}{e). is,, of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfrac \n\n for of \n\n,s\\ of}s\\ the fors of3s to}{}. \n\n for the. to \\dfracs \n\ndfrac"
+        },
+        {
+          "prompt": "Solve 3x + 4 = 19.",
+          "completion": "}{ \\). is , of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfrac \n\n for of \n\n,s\\ of}s\\ the fors of3s to}{}. \n\n for the. to \\dfracsedfrac"
+        },
+        {
+          "prompt": "Python is",
+          "completion": "}{ \\}. is The, of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfracdfrac for of \n\n,s\\ of}s\\ the for3 of3s to}{}. \n\n for the. to \\dfracsedfrac"
+        },
+        {
+          "prompt": "What is machine learning?",
+          "completion": "}{e). is The, of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfrac \n\n for of \n\n,s\\ of}s\\ the fors of3s to\\}. \n\n for the. to \\dfracs \n\ndfrac"
+        },
+        {
+          "prompt": "Hello, how are you?",
+          "completion": " \n\n \\). is The, of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfrac \n\n for of \n\n,s\\ of}s\\ the for3 of3s to}{}. \n\n for the. to \\dfracs \n\ndfrac"
+        }
+      ]
+    },
+    "latest": {
+      "checkpoint_step": 102,
+      "checkpoint_sha256": "a9d2a47ed30c2c236d3e7d616c872863c2438b19b83d6604bae29d787aefb0f1",
+      "evaluation": {
+        "train": {
+          "split": "train",
+          "targets": 17537,
+          "loss": 6.2340085271106735,
+          "perplexity": 509.79491995429305,
+          "elapsed_seconds": 0.2164
+        },
+        "validation": {
+          "split": "validation",
+          "targets": 18051,
+          "loss": 6.240957586846255,
+          "perplexity": 513.3498527205638,
+          "elapsed_seconds": 0.1871
+        },
+        "test": {
+          "split": "test",
+          "targets": 13460,
+          "loss": 6.288304756017178,
+          "perplexity": 538.2401069335774,
+          "elapsed_seconds": 0.1365
+        }
+      },
+      "generations": [
+        {
+          "prompt": "Consider two quantities, 12 and 8.",
+          "completion": "}{ \\). is , of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfrac \n\n for of \n\n,s\\ of}s\\ the fors of,s to}{}. \n\n for the. to \\dfracs \n\ndfrac"
+        },
+        {
+          "prompt": "A rectangle measures 5 meters by 4 meters.",
+          "completion": "}{ \\}. is , of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfracdfrac for of \n\n,s{ of}s\\ the fors of3s to\\}., for the. to \\dfracsedfrac"
+        },
+        {
+          "prompt": "The arithmetic mean",
+          "completion": "}{e). is,, of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfrac \n\n for of \n\n,s\\ of}s\\ the fors of3s to}{}. \n\n for the. to \\dfracs \n\ndfrac"
+        },
+        {
+          "prompt": "Solve 3x + 4 = 19.",
+          "completion": "}{ \\). is , of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfrac \n\n for of \n\n,s\\ of}s\\ the fors of3s to}{}. \n\n for the. to \\dfracsedfrac"
+        },
+        {
+          "prompt": "Python is",
+          "completion": "}{ \\}. is The, of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfracdfrac for of \n\n,s\\ of}s\\ the for3 of3s to}{}. \n\n for the. to \\dfracsedfrac"
+        },
+        {
+          "prompt": "What is machine learning?",
+          "completion": "}{e). is The, of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfrac \n\n for of \n\n,s\\ of}s\\ the fors of3s to\\}. \n\n for the. to \\dfracs \n\ndfrac"
+        },
+        {
+          "prompt": "Hello, how are you?",
+          "completion": " \n\n \\). is The, of{3 \n\n)dfrac \n\n,., The \n\n}}{ totextittextit. \n\n{ \\,{ for \\dfrac \n\n for of \n\n,s\\ of}s\\ the for3 of3s to}{}. \n\n for the. to \\dfracs \n\ndfrac"
+        }
+      ]
+    }
+  },
+  "selected_checkpoint": "best",
+  "test_set_used_for_training": false,
+  "synthetic": false,
+  "production_ready": false,
+  "private_research_assessment": {
+    "scope": "personal non-commercial academic research; private artifacts only",
+    "coherence": "failed: sampled completions are incoherent fragments and mathematical markup",
+    "factual_and_conceptual_capability": "not demonstrated; outputs did not provide usable explanations or solutions",
+    "memorization_check": {
+      "method": "normalized contiguous 12-word matches against training documents",
+      "sampled_completions": 7,
+      "completions_with_match": 0,
+      "limitation": "small sample; not proof of absence of memorization"
+    },
+    "generalization": "held-out likelihood improved; useful language generalization was not demonstrated",
+    "evaluation_independence": "different books held out; all books belong to the same series, not independent publishers",
+    "training_capacity": "17,538 tokens; 52,224 sampled token exposures over 102 updates",
+    "decision": "preserve checkpoint as failed-capability research result; do not scale or deploy on this evidence"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "project": "YouTubeGPT",
+  "experiment": "adult_local_v1",
+  "seed": 42,
+  "dataset": {
+    "input": "data/natural/adult_local_v1/source/eligible.jsonl",
+    "output_directory": "data/natural/adult_local_v1/prepared",
+    "require_training_ready": true,
+    "group_disjoint": true,
+    "train_fraction": 0.9,
+    "validation_fraction": 0.05,
+    "test_fraction": 0.05
+  },
+  "tokenizer": {
+    "type": "byte_level_bpe",
+    "vocab_size": 1024,
+    "min_frequency": 2,
+    "output_directory": "tokenizer/natural/adult_local_v1",
+    "special_tokens": [
+      "<pad>",
+      "<unk>",
+      "<bos>",
+      "<eos>"
+    ]
+  },
+  "model": {
+    "block_size": 128,
+    "vocab_size": 1024,
+    "n_layer": 2,
+    "n_head": 4,
+    "n_embd": 64,
+    "dropout": 0.1,
+    "bias": true
+  },
+  "training": {
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "micro_batch_size": 4,
+    "gradient_accumulation_steps": 1,
+    "learning_rate": 0.0003,
+    "min_learning_rate": 3e-05,
+    "weight_decay": 0.1,
+    "gradient_clip": 1.0,
+    "max_steps": 0,
+    "warmup_steps": 0,
+    "eval_interval": 25,
+    "checkpoint_interval": 50,
+    "early_stopping_patience": 3
+  },
+  "synthetic": false,
+  "budget": {
+    "max_token_passes": 3,
+    "max_steps_resolved_after_tokenization": true,
+    "status": "eligible_capacity_pending_tokenization"
+  },
+  "governance_policy": "local_research_source_evidence_v1",
+  "research_policy": "configs/natural/academic_research_v1.json",
+  "isolated_paths": {
+    "checkpoints": "checkpoints/natural/adult_local_v1",
+    "reports": "reports/natural/adult_local_v1",
+    "logs": "logs/natural/adult_local_v1"
+  }
+}

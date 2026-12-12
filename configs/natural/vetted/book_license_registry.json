@@ -1,0 +1,60 @@
+{
+    "project": "YouTubeGPT",
+    "phase": "3.9.4",
+    "sources": [
+        {
+            "file_id": 2,
+            "title": "Adult Literacy Fundamental Mathematics Book 1",
+            "authors": ["Wendy Tagami", "Liz Girard"],
+            "publisher": "BCcampus",
+            "license": "CC-BY-4.0",
+            "source_url": "https://opentextbc.ca/alfm1/",
+            "status": "candidate"
+        },
+        {
+            "file_id": 3,
+            "title": "Adult Literacy Fundamental Mathematics Book 2",
+            "authors": ["Wendy Tagami", "Liz Girard"],
+            "publisher": "BCcampus",
+            "license": "CC-BY-4.0",
+            "source_url": "https://opentextbc.ca/alfm2/",
+            "status": "candidate"
+        },
+        {
+            "file_id": 4,
+            "title": "Adult Literacy Fundamental Mathematics Book 6",
+            "authors": ["Liz Girard", "Wendy Tagami"],
+            "publisher": "BCcampus",
+            "license": "CC-BY-4.0",
+            "source_url": "https://opentextbc.ca/alfm6/",
+            "status": "candidate"
+        },
+        {
+            "file_id": 6,
+            "title": "Database Design",
+            "authors": ["Adrienne Watt", "Nelson Eng"],
+            "license": "CC-BY-4.0",
+            "source_url": "https://opentextbc.ca/dbdesign01/",
+            "status": "hold",
+            "reason": "Third-party licensing exceptions"
+        },
+        {
+            "file_id": 22,
+            "title": "Understanding Linear Algebra",
+            "authors": ["David Austin"],
+            "license": "CC-BY-4.0",
+            "source_url": "https://understandinglinearalgebra.org/",
+            "status": "candidate"
+        }
+    ],
+    "policy": {
+        "preserve_attribution": true,
+        "exclude_third_party_material": true,
+        "exclude_images": true,
+        "edition_verification_required": true,
+        "content_suitability_required": true,
+        "privacy_screening_required": true,
+        "automatic_promotion": false,
+        "training_ready": false
+    }
+}

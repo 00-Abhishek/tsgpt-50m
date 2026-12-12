@@ -1,0 +1,24 @@
+﻿[
+    {
+        "source":  "tudelft_linear_algebra",
+        "repository":  "https://github.com/TUDelft-PRIME-Books/Linear-Algebra.git",
+        "revision":  "7c01d9742082b1f25fb8bd46284f976fe90fcd62",
+        "local_path":  "<project-root>\\YouTubeGPT\\data\\natural\\raw\\bulk\\tudelft_linear_algebra",
+        "candidate_files":  57,
+        "candidate_bytes":  1393719,
+        "license_approval":  "pending",
+        "content_approval":  "pending",
+        "training_ready":  false
+    },
+    {
+        "source":  "open_logic",
+        "repository":  "https://github.com/OpenLogicProject/OpenLogic.git",
+        "revision":  "2e19d0957dca5effe1e739efb13018573bbc41ce",
+        "local_path":  "<project-root>\\YouTubeGPT\\data\\natural\\raw\\bulk\\open_logic",
+        "candidate_files":  843,
+        "candidate_bytes":  3499229,
+        "license_approval":  "pending",
+        "content_approval":  "pending",
+        "training_ready":  false
+    }
+]

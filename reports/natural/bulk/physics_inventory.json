@@ -1,0 +1,539 @@
+﻿{
+    "project":  "YouTubeGPT",
+    "phase":  "3.3.9",
+    "repository":  "openstax/osbooks-physics",
+    "revision":  "56e71824e73e371c0d20eb68a77611aa438b5f89",
+    "tree_sha":  "05830c1ba3c069e9bf08a7b415cee966c5e6f704",
+    "default_branch":  "main",
+    "declared_license":  "CC-BY-4.0",
+    "candidate_files":  103,
+    "candidate_bytes":  4676480,
+    "license_files":  [
+                          {
+                              "path":  "LICENSE",
+                              "size":  19104,
+                              "sha":  "b86697438e367d72c708340ff03d1229e94d0530"
+                          }
+                      ],
+    "documents":  [
+                      {
+                          "path":  "META-INF/books.xml",
+                          "size":  209,
+                          "sha":  "82cc78a8f3f673927e4aa7e52e72ce64f57e5982"
+                      },
+                      {
+                          "path":  "README.md",
+                          "size":  697,
+                          "sha":  "33341216475c1b3fd574a6650f67e528e207d7e3"
+                      },
+                      {
+                          "path":  "collections/physics.collection.xml",
+                          "size":  7792,
+                          "sha":  "78034515ce095056233802d758fd4269abf0cb72"
+                      },
+                      {
+                          "path":  "modules/m54057/index.cnxml",
+                          "size":  56898,
+                          "sha":  "c21f14d8e56ba99d1d2817e15ea09fad84820531"
+                      },
+                      {
+                          "path":  "modules/m54081/index.cnxml",
+                          "size":  16357,
+                          "sha":  "cbb83e42eac82f2eb457fa5676bb232746b470d7"
+                      },
+                      {
+                          "path":  "modules/m54082/index.cnxml",
+                          "size":  2818,
+                          "sha":  "1cf731a6aba46320f904b29220a1ba57ae15e2c4"
+                      },
+                      {
+                          "path":  "modules/m54083/index.cnxml",
+                          "size":  34869,
+                          "sha":  "d37ce78af85a9ef8e446fde2c45e6babbf3bc7eb"
+                      },
+                      {
+                          "path":  "modules/m54094/index.cnxml",
+                          "size":  54538,
+                          "sha":  "7b338bf1ed1c9272dc4fb1130eba5ea128f83a93"
+                      },
+                      {
+                          "path":  "modules/m54097/index.cnxml",
+                          "size":  3771,
+                          "sha":  "2f18b9908c6012037d5e2a7c2a03009552d2d74e"
+                      },
+                      {
+                          "path":  "modules/m54104/index.cnxml",
+                          "size":  44586,
+                          "sha":  "0f6efdf885fe714c846b3620270e2ae2721b3ff9"
+                      },
+                      {
+                          "path":  "modules/m54108/index.cnxml",
+                          "size":  55553,
+                          "sha":  "9ba8d4805e5f85d0b3d821edd1b2ab257860096b"
+                      },
+                      {
+                          "path":  "modules/m54110/index.cnxml",
+                          "size":  45936,
+                          "sha":  "25a0a25be6ee437df57ff269a3cede1722e980cf"
+                      },
+                      {
+                          "path":  "modules/m54116/index.cnxml",
+                          "size":  79372,
+                          "sha":  "0eb7cb42f12ced6bb060b526c44365021b5f72ad"
+                      },
+                      {
+                          "path":  "modules/m54119/index.cnxml",
+                          "size":  4829,
+                          "sha":  "a4817a4f76bd7b62ab0bb6b99b2c144795e86f5d"
+                      },
+                      {
+                          "path":  "modules/m54123/index.cnxml",
+                          "size":  46373,
+                          "sha":  "11fdd0478d2781b0d9add7a220d94e92ec07df74"
+                      },
+                      {
+                          "path":  "modules/m54131/index.cnxml",
+                          "size":  54994,
+                          "sha":  "1455817b6429330e3c04bd75507a51bfc7bd411e"
+                      },
+                      {
+                          "path":  "modules/m54135/index.cnxml",
+                          "size":  26977,
+                          "sha":  "8bb09f83898312d6c945b12ab2c76c55c16facd5"
+                      },
+                      {
+                          "path":  "modules/m54138/index.cnxml",
+                          "size":  36455,
+                          "sha":  "46c337026983c697e2dcbf3960ac1d77e2b895db"
+                      },
+                      {
+                          "path":  "modules/m54142/index.cnxml",
+                          "size":  56099,
+                          "sha":  "b45eae0f7cedf564e1a9a64537962660251de771"
+                      },
+                      {
+                          "path":  "modules/m54144/index.cnxml",
+                          "size":  2663,
+                          "sha":  "521956a755c5e1a660e04d5f7cbf76f6f44b11ae"
+                      },
+                      {
+                          "path":  "modules/m54145/index.cnxml",
+                          "size":  2897,
+                          "sha":  "45dc8b638acf386ffe7fba12f5d10aecd8c2f8a2"
+                      },
+                      {
+                          "path":  "modules/m54147/index.cnxml",
+                          "size":  103416,
+                          "sha":  "61cdba97607ee78bdedc00137122c2ffb4f1cf7a"
+                      },
+                      {
+                          "path":  "modules/m54154/index.cnxml",
+                          "size":  54244,
+                          "sha":  "948d6a023ff1c2e39a5e0e4f0943ebc2a5a483f4"
+                      },
+                      {
+                          "path":  "modules/m54159/index.cnxml",
+                          "size":  80558,
+                          "sha":  "c19135dced54c6e0c13b4083bf58723c26873d88"
+                      },
+                      {
+                          "path":  "modules/m54162/index.cnxml",
+                          "size":  92709,
+                          "sha":  "9952385650e1a126adf53124395d38ea18ad595d"
+                      },
+                      {
+                          "path":  "modules/m54165/index.cnxml",
+                          "size":  56463,
+                          "sha":  "3bbebc7697ec786c2859f574aed8ab1c45c5d771"
+                      },
+                      {
+                          "path":  "modules/m54173/index.cnxml",
+                          "size":  2177,
+                          "sha":  "5c64f9fd92d3dd5971be324e411267f990294000"
+                      },
+                      {
+                          "path":  "modules/m54176/index.cnxml",
+                          "size":  50417,
+                          "sha":  "7379bda035340d033c189330817c89bd5a83ff6a"
+                      },
+                      {
+                          "path":  "modules/m54180/index.cnxml",
+                          "size":  62369,
+                          "sha":  "5374ec659e339e2f06e3d83a846046c27614b733"
+                      },
+                      {
+                          "path":  "modules/m54181/index.cnxml",
+                          "size":  53785,
+                          "sha":  "4a402d17583ee6f9038ce49c7ce192e997d50d1d"
+                      },
+                      {
+                          "path":  "modules/m54189/index.cnxml",
+                          "size":  68975,
+                          "sha":  "0e6028d4bb518ecdbd9a426a48618211f95a4733"
+                      },
+                      {
+                          "path":  "modules/m54192/index.cnxml",
+                          "size":  66631,
+                          "sha":  "04523a18b5800bf3ddca24a23d0cbcb24613f20a"
+                      },
+                      {
+                          "path":  "modules/m54196/index.cnxml",
+                          "size":  3151,
+                          "sha":  "feda768a554a5f50c49fdd677be2566184bf1622"
+                      },
+                      {
+                          "path":  "modules/m54202/index.cnxml",
+                          "size":  33490,
+                          "sha":  "e228455c480fd632ad0664781a1ec2a6aa3cdac9"
+                      },
+                      {
+                          "path":  "modules/m54209/index.cnxml",
+                          "size":  87413,
+                          "sha":  "ff0c75ea3f560a1202aec3fd1fdf45d3c500edfc"
+                      },
+                      {
+                          "path":  "modules/m54212/index.cnxml",
+                          "size":  2980,
+                          "sha":  "5ba6a51c1dfd200f783d871d9324144bc95a44de"
+                      },
+                      {
+                          "path":  "modules/m54215/index.cnxml",
+                          "size":  60965,
+                          "sha":  "16d1544286baf805cded6c75fcd804491ec5c3de"
+                      },
+                      {
+                          "path":  "modules/m54268/index.cnxml",
+                          "size":  3328,
+                          "sha":  "cf7cfbd94b81a25bf743b84fa46fa8af13cbf688"
+                      },
+                      {
+                          "path":  "modules/m54271/index.cnxml",
+                          "size":  51017,
+                          "sha":  "dc6e734dbdeaf011c7396e21a01a9e560f77b930"
+                      },
+                      {
+                          "path":  "modules/m54273/index.cnxml",
+                          "size":  45534,
+                          "sha":  "21782e7e0775bebb56c1384e3f6f9496b71dd44b"
+                      },
+                      {
+                          "path":  "modules/m54274/index.cnxml",
+                          "size":  67423,
+                          "sha":  "634f061f640b84a0fab8832bde86a9c860e090e8"
+                      },
+                      {
+                          "path":  "modules/m54277/index.cnxml",
+                          "size":  5392,
+                          "sha":  "f92e0e2a6d95eb85aa42500f267062bb7b98bfa5"
+                      },
+                      {
+                          "path":  "modules/m54280/index.cnxml",
+                          "size":  57200,
+                          "sha":  "04f2627293c5ddc389a4f91b3aeb780aabc53cdb"
+                      },
+                      {
+                          "path":  "modules/m54282/index.cnxml",
+                          "size":  91879,
+                          "sha":  "8e6e995607f08274aff2820e2a3a2a36caa477e5"
+                      },
+                      {
+                          "path":  "modules/m54283/index.cnxml",
+                          "size":  2813,
+                          "sha":  "d6fb72ce0b0f340cd732ee8a4ad25b33f309eba1"
+                      },
+                      {
+                          "path":  "modules/m54287/index.cnxml",
+                          "size":  41410,
+                          "sha":  "02fda81398625caa2821afb5bf180197e7a66b97"
+                      },
+                      {
+                          "path":  "modules/m54290/index.cnxml",
+                          "size":  54242,
+                          "sha":  "a039941d9c1a8f33e840a6deb3f71263e150a598"
+                      },
+                      {
+                          "path":  "modules/m54292/index.cnxml",
+                          "size":  51308,
+                          "sha":  "afb84c0ef430d7716facb184ee7191e4731044a6"
+                      },
+                      {
+                          "path":  "modules/m54300/index.cnxml",
+                          "size":  4494,
+                          "sha":  "f3963cca809187746c25e1afc0bb33a521b003e7"
+                      },
+                      {
+                          "path":  "modules/m54302/index.cnxml",
+                          "size":  18455,
+                          "sha":  "7da4a0fc5edb6d34ba07915290f08dca9efcde38"
+                      },
+                      {
+                          "path":  "modules/m54305/index.cnxml",
+                          "size":  60659,
+                          "sha":  "9fdbafa9da18e84313e22d224a14a8600a592603"
+                      },
+                      {
+                          "path":  "modules/m54306/index.cnxml",
+                          "size":  35962,
+                          "sha":  "2b995f1d71ed6ccf244cb21e53309bee1b9acbde"
+                      },
+                      {
+                          "path":  "modules/m54307/index.cnxml",
+                          "size":  52547,
+                          "sha":  "6627127edd99e08f14a08392796b77fab424a635"
+                      },
+                      {
+                          "path":  "modules/m54312/index.cnxml",
+                          "size":  2203,
+                          "sha":  "6241be3a16609f29ec819a6e4017f21dcfe3aece"
+                      },
+                      {
+                          "path":  "modules/m54314/index.cnxml",
+                          "size":  28766,
+                          "sha":  "cb96d7c26bba31910e8c325cfbaedcf2a2315ba3"
+                      },
+                      {
+                          "path":  "modules/m54318/index.cnxml",
+                          "size":  35225,
+                          "sha":  "0eb95d9ee45637532061c8513f84ad859ddb5f1d"
+                      },
+                      {
+                          "path":  "modules/m54321/index.cnxml",
+                          "size":  42055,
+                          "sha":  "7051d20a5f7aad35efa58dd1be2c1b3d74d35d89"
+                      },
+                      {
+                          "path":  "modules/m54327/index.cnxml",
+                          "size":  2678,
+                          "sha":  "f8cfbc455460ceb17577ae119fa3b5b3a903f49b"
+                      },
+                      {
+                          "path":  "modules/m54331/index.cnxml",
+                          "size":  40513,
+                          "sha":  "e1f72affecc85b0a00889fc18c9679b49e99fb02"
+                      },
+                      {
+                          "path":  "modules/m54333/index.cnxml",
+                          "size":  49026,
+                          "sha":  "eb83b9cc474c8d6e27f7c3c1754d65f9041b2078"
+                      },
+                      {
+                          "path":  "modules/m54334/index.cnxml",
+                          "size":  38898,
+                          "sha":  "1b9925546199be738265bb7a7d2242cfa8fb5fd7"
+                      },
+                      {
+                          "path":  "modules/m54335/index.cnxml",
+                          "size":  53054,
+                          "sha":  "3c03b72f59bd63c6b6c44a1775c8e492b5ca0146"
+                      },
+                      {
+                          "path":  "modules/m54336/index.cnxml",
+                          "size":  3254,
+                          "sha":  "9a13d9ca2b07c95fdcf939190bb581075cacf013"
+                      },
+                      {
+                          "path":  "modules/m54342/index.cnxml",
+                          "size":  65216,
+                          "sha":  "1df27cceb1c36435f4c4e07ac5b9cbd16b62a806"
+                      },
+                      {
+                          "path":  "modules/m54346/index.cnxml",
+                          "size":  55911,
+                          "sha":  "0558997d6c40170c219ed5ba70c2a186f4b3ba6d"
+                      },
+                      {
+                          "path":  "modules/m54357/index.cnxml",
+                          "size":  66237,
+                          "sha":  "684faf9966aa53d37072c3c52f36e1a849724a5a"
+                      },
+                      {
+                          "path":  "modules/m54361/index.cnxml",
+                          "size":  80972,
+                          "sha":  "8aed6b9664ace51732cee5ab456af5e49c0399f6"
+                      },
+                      {
+                          "path":  "modules/m54365/index.cnxml",
+                          "size":  71815,
+                          "sha":  "1056f1fc94f6da0f18a4c7602f6984c4c83903de"
+                      },
+                      {
+                          "path":  "modules/m54366/index.cnxml",
+                          "size":  4980,
+                          "sha":  "34e8ce64649519b8faea9a504e38963f33802edf"
+                      },
+                      {
+                          "path":  "modules/m54369/index.cnxml",
+                          "size":  62813,
+                          "sha":  "19edeb4d3a19afd10bc73408fa70b7dd063fa3dd"
+                      },
+                      {
+                          "path":  "modules/m54371/index.cnxml",
+                          "size":  65606,
+                          "sha":  "bdd17e9e436bcb46a49daa71d23967a7f826aa60"
+                      },
+                      {
+                          "path":  "modules/m54376/index.cnxml",
+                          "size":  4363,
+                          "sha":  "67366122e141afae59008c7ce0a51185614c001d"
+                      },
+                      {
+                          "path":  "modules/m54410/index.cnxml",
+                          "size":  90232,
+                          "sha":  "525154e130a28f77f68ed6915942370022d4d8f0"
+                      },
+                      {
+                          "path":  "modules/m54414/index.cnxml",
+                          "size":  55822,
+                          "sha":  "e64b8040c00b24d628c41d20f3d6328bcc227fda"
+                      },
+                      {
+                          "path":  "modules/m54417/index.cnxml",
+                          "size":  5350,
+                          "sha":  "da8434eb393981eea21d3ef79d86012c23807363"
+                      },
+                      {
+                          "path":  "modules/m54426/index.cnxml",
+                          "size":  81256,
+                          "sha":  "6b73541c638215c4c9c4294c414cc7c998056e8c"
+                      },
+                      {
+                          "path":  "modules/m54428/index.cnxml",
+                          "size":  48191,
+                          "sha":  "e3ca686951fcc9f8edc59352eeef01f535694b79"
+                      },
+                      {
+                          "path":  "modules/m54435/index.cnxml",
+                          "size":  75960,
+                          "sha":  "509829044ee58dc74029156a64884d81c8ad94a9"
+                      },
+                      {
+                          "path":  "modules/m54437/index.cnxml",
+                          "size":  59274,
+                          "sha":  "2825d2ad3c73a0ea48c9fb97016b15b6f378365c"
+                      },
+                      {
+                          "path":  "modules/m54442/index.cnxml",
+                          "size":  85504,
+                          "sha":  "19359caa450af2993c0ec5ae087fae440d089bd0"
+                      },
+                      {
+                          "path":  "modules/m54446/index.cnxml",
+                          "size":  53236,
+                          "sha":  "727e737c273985df70967f737e9df6acbd0c733b"
+                      },
+                      {
+                          "path":  "modules/m54450/index.cnxml",
+                          "size":  2340,
+                          "sha":  "bf849f9b46f57c451613d8317805058018e48a14"
+                      },
+                      {
+                          "path":  "modules/m54456/index.cnxml",
+                          "size":  62982,
+                          "sha":  "2f8e4ed023c8e76e7f12432570eefbffa0d9b288"
+                      },
+                      {
+                          "path":  "modules/m54460/index.cnxml",
+                          "size":  2462,
+                          "sha":  "7099189fbde635cd9be170430aa8893c0e8fff5a"
+                      },
+                      {
+                          "path":  "modules/m54465/index.cnxml",
+                          "size":  88295,
+                          "sha":  "0e9bedd14efab785a654e820733a2cd8cea22bf3"
+                      },
+                      {
+                          "path":  "modules/m54467/index.cnxml",
+                          "size":  55582,
+                          "sha":  "a1b45a7c27067e950a112a3746b911c5a620c01c"
+                      },
+                      {
+                          "path":  "modules/m54552/index.cnxml",
+                          "size":  51014,
+                          "sha":  "513ce4d859fe365a1d95dba0ab4273c4031d7494"
+                      },
+                      {
+                          "path":  "modules/m54559/index.cnxml",
+                          "size":  57772,
+                          "sha":  "1bc0d33da10cabdc6fad59ccda046c344024cd8f"
+                      },
+                      {
+                          "path":  "modules/m54562/index.cnxml",
+                          "size":  3948,
+                          "sha":  "c76a85d0cf8f16186cede19251237f86c759e0d2"
+                      },
+                      {
+                          "path":  "modules/m54566/index.cnxml",
+                          "size":  56637,
+                          "sha":  "f8dde144568067acee23f1bd8b5565c4abdf3800"
+                      },
+                      {
+                          "path":  "modules/m54574/index.cnxml",
+                          "size":  54670,
+                          "sha":  "7604593076e0cd5166bbb9968062c62436e9da89"
+                      },
+                      {
+                          "path":  "modules/m54578/index.cnxml",
+                          "size":  33077,
+                          "sha":  "7412f663009b7f863f657fbdac7c3eb383bee2ff"
+                      },
+                      {
+                          "path":  "modules/m54580/index.cnxml",
+                          "size":  64232,
+                          "sha":  "b3387ec74efacfba4009377c3ef6504314fd4aa7"
+                      },
+                      {
+                          "path":  "modules/m54582/index.cnxml",
+                          "size":  99329,
+                          "sha":  "403ff0d00f846b3affcd2092f4214c864f306454"
+                      },
+                      {
+                          "path":  "modules/m54583/index.cnxml",
+                          "size":  2028,
+                          "sha":  "cc4a45293447b27c2bb984f1f93cee69355807dc"
+                      },
+                      {
+                          "path":  "modules/m54584/index.cnxml",
+                          "size":  4736,
+                          "sha":  "b20d3e5f41863f497a984c5feb7df8af495c08ae"
+                      },
+                      {
+                          "path":  "modules/m54588/index.cnxml",
+                          "size":  42896,
+                          "sha":  "b935122928873169ed866db78df84f00b738a907"
+                      },
+                      {
+                          "path":  "modules/m54593/index.cnxml",
+                          "size":  63763,
+                          "sha":  "793a45d8ee62e050f701cd19c67a0223b377ec1b"
+                      },
+                      {
+                          "path":  "modules/m54595/index.cnxml",
+                          "size":  79876,
+                          "sha":  "88999ce7940cb0046cc93ec658185138a4185a0c"
+                      },
+                      {
+                          "path":  "modules/m54599/index.cnxml",
+                          "size":  153433,
+                          "sha":  "5facebd3f40dafa848833b30d55cb84f30880178"
+                      },
+                      {
+                          "path":  "modules/m54602/index.cnxml",
+                          "size":  96045,
+                          "sha":  "44706ae16cac9d378b9e4446bf9dad755e8297b5"
+                      },
+                      {
+                          "path":  "modules/m63179/index.cnxml",
+                          "size":  76274,
+                          "sha":  "adba003579288d86a8572b76f7489056886d33f2"
+                      },
+                      {
+                          "path":  "modules/m63183/index.cnxml",
+                          "size":  38590,
+                          "sha":  "fb5a2dd2ba500c395aa1a9ebad66c81b9598038f"
+                      }
+                  ],
+    "inventory_complete":  true,
+    "license_approval":  "pending",
+    "content_approval":  "pending",
+    "training_ready":  false
+}

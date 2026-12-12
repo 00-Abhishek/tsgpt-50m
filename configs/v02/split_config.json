@@ -1,0 +1,25 @@
+{
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.6",
+  "seed": 42,
+  "splitting": {
+    "strategy": "channel_disjoint",
+    "balance_by": "word_count",
+    "train_ratio": 0.90,
+    "validation_ratio": 0.05,
+    "test_ratio": 0.05,
+    "maximum_ratio_deviation": 0.01
+  },
+  "validation": {
+    "require_unique_document_ids": true,
+    "require_zero_channel_overlap": true,
+    "require_document_conservation": true,
+    "require_word_conservation": true
+  },
+  "policy": {
+    "synthetic_test_only": true,
+    "allow_unapproved_corpus": false,
+    "allow_training_promotion": false
+  }
+}

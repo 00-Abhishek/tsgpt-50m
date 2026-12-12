@@ -1,0 +1,59 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.4.2",
+  "sources": [
+    {
+      "dataset": "common-pile/libretexts_filtered",
+      "revision": "70388bca52b4a93515e14b1d56618fd7944988fd",
+      "card_sha256": "306cfd058fc6ea87dc8420c99b6c050f14ddf7d8668d3fe6568fc81528258ce4",
+      "card_bytes": 2413,
+      "data_files": [
+        {
+          "path": "libretexts-0000.json.gz",
+          "bytes": 115037937
+        }
+      ],
+      "compressed_bytes": 115037937,
+      "card_path": "<project-root>\\YouTubeGPT\\data\\natural\\provenance\\bulk\\dataset_cards\\common-pile_libretexts_filtered_README.md",
+      "license_approval": "pending",
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "dataset": "common-pile/pressbooks_filtered",
+      "revision": "1a1d3b50d77f834370f8eb4c0d174668dd1676bb",
+      "card_sha256": "22799fad76ded1bf8a2cbe698528d9dfee4bdb66de25b1964bba9e87c22d7af5",
+      "card_bytes": 2323,
+      "data_files": [
+        {
+          "path": "pressbooks-0000.json.gz",
+          "bytes": 191725499
+        }
+      ],
+      "compressed_bytes": 191725499,
+      "card_path": "<project-root>\\YouTubeGPT\\data\\natural\\provenance\\bulk\\dataset_cards\\common-pile_pressbooks_filtered_README.md",
+      "license_approval": "pending",
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "dataset": "common-pile/oercommons_filtered",
+      "revision": "506b6159dadcbc0dc67611cea024eedb04232fb2",
+      "card_sha256": "7e46c1eec8ab97d69bdcda1e99473828d4cad8296ec71cfbf890ac84705535aa",
+      "card_bytes": 2487,
+      "data_files": [
+        {
+          "path": "oercommons-0000.json.gz",
+          "bytes": 17028282
+        }
+      ],
+      "compressed_bytes": 17028282,
+      "card_path": "<project-root>\\YouTubeGPT\\data\\natural\\provenance\\bulk\\dataset_cards\\common-pile_oercommons_filtered_README.md",
+      "license_approval": "pending",
+      "content_approval": "pending",
+      "training_ready": false
+    }
+  ],
+  "total_compressed_bytes": 323791718,
+  "training_ready": false
+}

@@ -1,0 +1,52 @@
+{
+  "documents": 39331,
+  "words": 132200756,
+  "channels": 1878,
+  "partitions": {
+    "train": {
+      "documents": 33376,
+      "words": 118981437,
+      "channels": 1542,
+      "target_ratio": 0.9,
+      "actual_word_ratio": 0.900005723114019,
+      "absolute_ratio_deviation": 5.723114019029474e-06
+    },
+    "validation": {
+      "documents": 2973,
+      "words": 6609831,
+      "channels": 168,
+      "target_ratio": 0.05,
+      "actual_word_ratio": 0.04999843571242513,
+      "absolute_ratio_deviation": 1.5642875748761442e-06
+    },
+    "test": {
+      "documents": 2982,
+      "words": 6609488,
+      "channels": 168,
+      "target_ratio": 0.05,
+      "actual_word_ratio": 0.04999584117355577,
+      "absolute_ratio_deviation": 4.158826444229657e-06
+    }
+  },
+  "integrity": {
+    "document_conservation": true,
+    "word_conservation": true,
+    "document_identity_preserved": true,
+    "zero_channel_overlap": true,
+    "zero_document_overlap": true
+  },
+  "maximum_ratio_deviation": 5.723114019029474e-06,
+  "ratio_target_met": true,
+  "synthetic_test_only": true,
+  "training_ready": false,
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.6",
+  "seed": 42,
+  "processing_seconds": 0.1087,
+  "documents_per_second": 361958.93,
+  "deterministic": true,
+  "partition_sha256": "83582408098f96c0d807f8d29031460f863ff27cf1dcc72ebba86fcc1cc9b150",
+  "config_sha256": "39c8b8c5e63a713f16bd8d9cfcd16e64d5b31001bd04e493ffff036e8a9100b7",
+  "script_sha256": "014628de851cb1029118df9276eb127ae13571c467c46057e59a3a3e80712e35"
+}

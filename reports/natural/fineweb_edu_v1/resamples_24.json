@@ -1,0 +1,609 @@
+{
+  "checkpoint": "<project-root>\\YouTubeGPT\\checkpoints\\natural\\fineweb_edu_v1\\latest.pt",
+  "checkpoint_step": 15265,
+  "checkpoint_sha256": "5ceca3aa674602881f58b36fb764c9d41fb2e95faf7044e9bf75bc52016382b1",
+  "tokenizer_sha256": "572049d97d12252885672f54f856d5ea6efa2f8691a6cdd21311150adbe5e393",
+  "device": "cuda",
+  "precision": "BF16 forward, FP32 decoding logits",
+  "penalty_scope": "all prompt and generated token IDs; sign-aware repetition penalty; no-repeat ngrams include prompt",
+  "fixed_train_slice_evaluation": {
+    "slice": "first 1,000,000 training token IDs; offsets [0,1000000)",
+    "slice_sha256_uint16_le": "a9c6bcd89e3ac4d2fe8c988cf7ca3c40d783c575d945b610fe69756ff4678c7a",
+    "scored_targets": 999999,
+    "train_loss": 3.295519659792731,
+    "train_perplexity": 26.99143679051028,
+    "full_fineweb_validation_loss": 3.3126090072252654,
+    "full_fineweb_validation_perplexity": 27.456666747395246,
+    "validation_minus_train_loss": 0.017089347432534208,
+    "method": "eval mode; nonoverlapping 512-token contexts; BF16 forward and FP32 cross-entropy, same method as full validation"
+  },
+  "samples": [
+    {
+      "prompt_index": 1,
+      "prompt": "The water in the shallow dish slowly disappeared because",
+      "setting": "A",
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": null,
+      "repetition_penalty": 1.15,
+      "no_repeat_ngram_size": 0,
+      "greedy": false,
+      "seed": 42,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " the liquid that had been left was liquid.\nAccording to a recent article by the National Geographic Society, there are several reasons why the dish might not be water in the deep dish, including the possibility of contamination by the condensate and other contaminants.\n1. There is no risk of contamination from liquids that have dissolved in the water.\n2. Water will often mix with water to form liquids that are then leached out.\n3. A low level of drinking water can lead to overflow of the water as well as failure of the system.\n4. Toxicity can occur when water molecules or solids in the water do not interact with the water in the dish.\n5. An imbalance in the"
+    },
+    {
+      "prompt_index": 1,
+      "prompt": "The water in the shallow dish slowly disappeared because",
+      "setting": "B",
+      "temperature": 0.7,
+      "top_p": null,
+      "top_k": 40,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": false,
+      "seed": 42,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " the water level was too high.\nThe water in a dish, like the water in the dish, is considered to be an essential part of the meal.\nWater in the dish is dissolved in water, which is referred to as the taste.\nThe taste is the type of dish that comes from the water in a water dish.\nThe dish in the dish will taste the water in water, like the food in the dish.\nAn unpleasant taste is the kind of dish that is usually found in the dish that is found in the water.\nThe food in the kitchen that people are often referred to as dish.\nSome dish to do is the type that is considered to consist of ingredients that are used in the dish to"
+    },
+    {
+      "prompt_index": 1,
+      "prompt": "The water in the shallow dish slowly disappeared because",
+      "setting": "C",
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": true,
+      "seed": null,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " of the presence of a large amount of water.\nThe water in a dish was then heated to a high temperature and then cooled to a high level. The water was then heated again to a high degree.\nThe temperature of the water was then measured by a computer. The water in the dish was then measured to be the same as the temperature of the dish.\nThe dish was then placed in a tank with a high temperature. The water inside the tank was then heated and then coolered to a high pressure.\nThe heat of the water in the tank was measured to be a high level of the water.\nIn the dish, the water inside the dish was heated to a low level. The temperature of the food was then"
+    },
+    {
+      "prompt_index": 2,
+      "prompt": "A student compared two plants that received different amounts of sunlight.",
+      "setting": "A",
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": null,
+      "repetition_penalty": 1.15,
+      "no_repeat_ngram_size": 0,
+      "greedy": false,
+      "seed": 43,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": "\n- Plants were either photosynthesized or fully converted to carbon dioxide and photosynthetic nitrogen (NHP). The plant was able to produce carbon dioxide from the air, and it had an amazing ability to survive in a greenhouse with less than 1% CO2.\n- An important reason for the success of the experiment is its high energy efficiency. When they were put on a field trip to the lab, they could take advantage of the electricity generated by their plants.\nThe experiment was a big step towards identifying the best way to plant a plant in the future.\nFor example, you might want to study how to grow your own hybrid plants as a whole, then select plants based on the amount of sunlight being applied. This"
+    },
+    {
+      "prompt_index": 2,
+      "prompt": "A student compared two plants that received different amounts of sunlight.",
+      "setting": "B",
+      "temperature": 0.7,
+      "top_p": null,
+      "top_k": 40,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": false,
+      "seed": 43,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": "\n- Plants that received the same amount of light as the other plants received the same amounts of light as plants received the lower amount of sunlight. They did not receive the same amount as the other plant.\n- The plants that received the higher amounts of light received the higher amount of light received.\n- Some plants that received more than the higher amounts were higher in shade in a sunny or semi-dish forest.\n- Plant that received the lower amounts of light that was used because of a lower amount of light.\n- Another plant that received the highest amount of light that had received the lower levels of light. It also received the lowest amount of light it received.\nThe difference between the two plant types was based on the"
+    },
+    {
+      "prompt_index": 2,
+      "prompt": "A student compared two plants that received different amounts of sunlight.",
+      "setting": "C",
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": true,
+      "seed": null,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": "\nThe researchers found that the plants were more likely to be exposed to the sun, and that the plants had higher levels of vitamin D.\nThe study was published in the journal Nature.\nThe research was published in Nature.\n\"We found that the sun was more likely to have a higher vitamin D level than the plants, and that vitamin D levels were higher in the plants,\" said Dr. Katharine K. Kumar, a professor of plant and environmental sciences at the University of California, San Diego.\nThe findings were published in the Journal of the American Chemical Society.\nThe results were published in Nature, the journal of the American Society of Biological Sciences.\nThe scientists found that the plant had higher levels in"
+    },
+    {
+      "prompt_index": 3,
+      "prompt": "When a computer stores a file,",
+      "setting": "A",
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": null,
+      "repetition_penalty": 1.15,
+      "no_repeat_ngram_size": 0,
+      "greedy": false,
+      "seed": 44,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " it sends the data to another computer or it stores the data. This is called file-sharing.\nThe file-sharing system takes the information from the files and tries to locate them using a special method known as reusable memory (RM). The RM uses RAM to store the data and it can read or write the data in a number of ways, making it more easily accessible. This technique allows for more efficient processing and retrieval of files.\nReplication with RM is possible by using the following methods:\n- Rehearsal the RMS from an RMS (integrated disk drives)\n- Recursive DVDs\n- Decomposition of the RMS from R"
+    },
+    {
+      "prompt_index": 3,
+      "prompt": "When a computer stores a file,",
+      "setting": "B",
+      "temperature": 0.7,
+      "top_p": null,
+      "top_k": 40,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": false,
+      "seed": 44,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " it sends the data to the computer or it stores the data into the computer’s memory. That data is stored in computer’s environment. A computer will store the data to be stored in memory. This data is stored there. When a computer is not storing a file, the data is stored.\nThe computer has its own unique file system, and a number of other files are stored in the computer’ ss file. The computer is not being used to store data. The computer will use the file system, which is the files used to store the data.\nThe operating system uses the file system to store and store the data for the computer. When a file is stored in the ss file, the computer is not using any"
+    },
+    {
+      "prompt_index": 3,
+      "prompt": "When a computer stores a file,",
+      "setting": "C",
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": true,
+      "seed": null,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " it can be used to store a file.\n- The file is stored in the file.\nThe file is stored as a file. The file is a file. It is stored as an object.\n- A file is stored on the computer.\n- It is stored in a file. A file is a collection of files.\n- An object is a collection.\n- This object is a file that is stored as the object.\nThe object is stored as object.\nA file is a data. It is a collection that is stored in an object. It is the data.\n- There are two types of data.\nThe first type is the data type.\nThe second type is the type.\n- Data"
+    },
+    {
+      "prompt_index": 4,
+      "prompt": "The main reason people measure the same quantity several times is",
+      "setting": "A",
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": null,
+      "repetition_penalty": 1.15,
+      "no_repeat_ngram_size": 0,
+      "greedy": false,
+      "seed": 45,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " because they are not measuring the same thing.\nWhen it comes to the different types of measurements, there is no reason that people have a different kind of measurement than people do in the past. You can use them in different ways and they will be able to compare their measurements with those from others.\nHowever, if you want to know how much your measurements are accurate, then you need to take into consideration the fact that many factors are measured too. The first factor is the length of time each person has used to weigh a particular number. If you use an average measurement like this, then it’s impossible to understand what the total number of people is and what the measurement is. If you calculate the total, then your measurements are typically at"
+    },
+    {
+      "prompt_index": 4,
+      "prompt": "The main reason people measure the same quantity several times is",
+      "setting": "B",
+      "temperature": 0.7,
+      "top_p": null,
+      "top_k": 40,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": false,
+      "seed": 45,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " because they are not measuring the same thing.\nWhen it comes to the different types of people, the most common use of these measurements is the measurement of the volume of water in a gallon or more.\nThis is commonly referred to as the standard measure of water in the United States.\nThe measurement of volume is based on the amount of water that is added to a gallon of water.\nIn the United States, water is usually measured in inches or inches.\nHowever, it is more commonly called the standard measure.\nIf you use the standard measurement of water, you will often find that it is not always measured as the standard measurement.\nIf the standard measurement is not measured as standard, it is usually measured as the"
+    },
+    {
+      "prompt_index": 4,
+      "prompt": "The main reason people measure the same quantity several times is",
+      "setting": "C",
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": true,
+      "seed": null,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " that they measure the same amount of time.\nThe first thing that is important is that the amount of time that a person takes to measure the same number of times is the same as the amount of money that they have spent.\nThe second thing is that the person who has spent the money is the same amount that they have had.\nThe third thing is that people who have spent the money are the same amount they have spent on.\nThe fourth thing is that they have not spent the money.\nThe fifth thing is that when people have spent the time they spend on the money, they have spent the amount they have had to spend on the other things.\nThe last thing is that if people have spent their money on the other"
+    },
+    {
+      "prompt_index": 5,
+      "prompt": "A village built a bridge across the river. Before construction began,",
+      "setting": "A",
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": null,
+      "repetition_penalty": 1.15,
+      "no_repeat_ngram_size": 0,
+      "greedy": false,
+      "seed": 46,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " a ditch was placed on the river and covered with a snow-covered tree. Then the bridge was added to a large paved area in the middle of the stream. The remaining wooden structures were not destroyed until they were crushed.\nThe ditches were small in size and were designed to hold water for drinking purposes. The larger ditches were used as storage areas for shipwrecks. They were constructed of different materials. Pavements are made of sand or ash. This sand was mixed with limestone or other material. The water from the paving was mixed with water to form a granite rock. There were no pits in the river.\nThe ditches were constructed of varying thicknesses, some of which"
+    },
+    {
+      "prompt_index": 5,
+      "prompt": "A village built a bridge across the river. Before construction began,",
+      "setting": "B",
+      "temperature": 0.7,
+      "top_p": null,
+      "top_k": 40,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": false,
+      "seed": 46,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " a bridge was constructed between the villages. The bridge was built on the eastern side of the river. From there, a bridge started at the center of the village and on the north side of the town. At the center of a bridge was a bridge of two buildings. The first was a high tower located in the middle of the village. The second was a tower located in a tower inside the village. This tower was erected on the north edge of the village, and on the south side of the village was a tower with a stone tower located on the south edge. A tower was added in the middle.\nThe bridge was built in the middle area. At the time of construction, the village was only used for residential purposes, some of which"
+    },
+    {
+      "prompt_index": 5,
+      "prompt": "A village built a bridge across the river. Before construction began,",
+      "setting": "C",
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": true,
+      "seed": null,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " the bridge was a wooden bridge. The bridge was built in the early 1900s. The bridge is a wooden bridge with a wooden bridge and a wooden bridge, a wooden bridge that was built in 1906. The bridge has a wooden bridge in the middle of the river. The bridge, which was built in 1925, was built in 1931. The bridge had a wooden bridge at the end of the river and a wooden wooden bridge at its end. The bridge used to be a bridge. The wooden bridge was built on the river.\nThe bridge was built by the German engineer, who was a German engineer. The bridge in the river was built in 1933. The bridge that was constructed in the early 1930s was built in a German"
+    },
+    {
+      "prompt_index": 6,
+      "prompt": "Photosynthesis is the process by which",
+      "setting": "A",
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": null,
+      "repetition_penalty": 1.15,
+      "no_repeat_ngram_size": 0,
+      "greedy": false,
+      "seed": 47,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " plants produce carbon dioxide, which can be used to create energy in photosynthesis. In this way, the oxygen-carrying power of photosynthesis is called as carbon capture and allows plants to use more energy than they do.\nThe process of converting carbon dioxide into electricity is known as photosynthesis. When carbon dioxide is burned, it becomes a gas that is used for plant growth, food production and processing. The heat generated from photosynthesis can then be used for fertilizing crops. It is also known as photosynthetic agriculture.\nHow Photosynthesis Works?\nCarbon capture and storage (CLC) is an important part of any industrial farming system, because it helps to store and transport oxygen in the Earth’s atmosphere. It"
+    },
+    {
+      "prompt_index": 6,
+      "prompt": "Photosynthesis is the process by which",
+      "setting": "B",
+      "temperature": 0.7,
+      "top_p": null,
+      "top_k": 40,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": false,
+      "seed": 47,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " plants produce carbon dioxide, which can be used for photosynthesis.\nOne of the most important things to note here is that it is not only the composition of plants but also the carbonation of plants as well. So, how do you know if you are using plants in your garden? When you are using them, it is likely that you will be using them in your garden, or even your garden. It is important for you to know what kind of plants you use in your garden.\n2. Plant Daisies\nDaisies are not very good at planting. They are important things to keep in mind when using them. In addition to doing well in your garden and doing good work, you can also use them in your own"
+    },
+    {
+      "prompt_index": 6,
+      "prompt": "Photosynthesis is the process by which",
+      "setting": "C",
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": true,
+      "seed": null,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " plants and animals produce sugars.\nThe process of converting sugars into sugars is called photosynthesis.\nPhotosynthesis is a process by which the plants and animals use photosynthesis to produce sugars. Photosynthesis is the conversion of sugars into sugars.\nPhotosynthetic processes are the process by the plants and Animals.\nPhotosystems are the process of converging sugars into sugars, which are then converted into sugars. Photosystems are plants and animals that use photosynthesis. Photosystem is the process of conversion of sugars to sugars.\nPotential uses of photosystems\nPhotosystem is the production of sugars.\nIn the process of photosynthesis, plants and animals convert sugars into sugars and other nutrients.\nPhotobiore"
+    },
+    {
+      "prompt_index": 7,
+      "prompt": "The Roman Empire declined because",
+      "setting": "A",
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": null,
+      "repetition_penalty": 1.15,
+      "no_repeat_ngram_size": 0,
+      "greedy": false,
+      "seed": 48,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " of the empire’s economic and social prosperity. The Romans also sought to improve the social life of their country. In a time when the empire was at war with Russia, the Church was still fighting against the enemies of the rulers.\nRoman religion had a very strong influence on this period. This is evident from the fact that in many ways this was the case. The Roman emperor was a man named Antoninus who encouraged Christianity. When he died in Rome, he was executed by his father. Antoninus was an important person for many reasons, including his religious beliefs. He was given many gifts such as gold, silver, gold, etc.\nDuring this period, the Roman Emperor first became the emperor and was in charge of"
+    },
+    {
+      "prompt_index": 7,
+      "prompt": "The Roman Empire declined because",
+      "setting": "B",
+      "temperature": 0.7,
+      "top_p": null,
+      "top_k": 40,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": false,
+      "seed": 48,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " of the empire’s economic and social prosperity. The Roman Empire was a powerful and powerful nation.\nSex, a social institution, was the most important factor in the expansion of Roman society. Roman society was founded by the Roman people. However, the Church in Rome was not the primary purpose of the Roman society. Instead, it was a centralized and controlled system.\nThe Roman Empire had an economic structure with a centralized system. It had a special structure. The centralized system was the central government. The central government was divided into the main sections. The central control was based on the central government, the central government was the central authority.\nThe central government was controlled by the central government in the Roman Empire. The central"
+    },
+    {
+      "prompt_index": 7,
+      "prompt": "The Roman Empire declined because",
+      "setting": "C",
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": true,
+      "seed": null,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " of the decline of the Roman Empire. The Roman Empire was a major power in the Roman Empire, and the Roman Empire was the most powerful power in the world.\nThe Roman Empire was also the most powerful in the world, and it was the most important power in the entire world. It was the most influential in the world and it was also the largest power in the history of the world. It is the most powerful of all the world’s great powers.\nThe Romans were the most powerful people in the world at the time. They were the most important people in the history and it was a great power in the ancient world.\nIt was the most significant power in the Ancient world. It had a great impact on the world and"
+    },
+    {
+      "prompt_index": 8,
+      "prompt": "To change a flat tire, first",
+      "setting": "A",
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": null,
+      "repetition_penalty": 1.15,
+      "no_repeat_ngram_size": 0,
+      "greedy": false,
+      "seed": 49,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " determine the length of your tire’s length. For example, if you are running in an airplane with a running tire, it would be 1/2 inch (50-500 mm) across.\nWhen making a flat tire, make sure you check that you have exactly one end of your tire to see which side of your car is at fault. If this is the same side of your tire, make sure that you have exactly one end of your tire. If you were using a flat tire, then set the end of each of those endings and start moving forward, turning right backward. Then move on to the other end and turn left again.\nAfter you have done this, rotate your hose until you get the"
+    },
+    {
+      "prompt_index": 8,
+      "prompt": "To change a flat tire, first",
+      "setting": "B",
+      "temperature": 0.7,
+      "top_p": null,
+      "top_k": 40,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": false,
+      "seed": 49,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": " determine the length of the tire and then check the pressure on the tire to determine the pressure on it. Then, check the pressure of the tire to see if the pressure on one or more tires has been changed to the pressure of other tires. Finally, check the tire pressure when you have a tire with a pressure of about 15.\nPutting the tire back straight is a good way to reduce your tire pressure. The tire pressure must be set or the pressure must be adjusted with respect to the pressure. The more the pressure, the better the tire pressure.\nCheck the pressure on a tire that has a lot of tire pressure. Push the tire back with the tire pressure to the pressure to determine the amount of tire pressure needed to"
+    },
+    {
+      "prompt_index": 8,
+      "prompt": "To change a flat tire, first",
+      "setting": "C",
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 4,
+      "greedy": true,
+      "seed": null,
+      "max_new_tokens": 150,
+      "generated_tokens": 150,
+      "finish_reason": "max_new_tokens",
+      "completion": ", you need to make sure that the tire is not too heavy.\n- If you are using a flat tire with a flat tire that is too heavy, you need a flat tire.\n- You should make sure that you are using the flat tire. This will help you to keep the tire in the correct position.\n- The flat tire should be made of a rubber or plastic material.\n- It should be made with a rubber or rubber material.\nIf you are using flat tire, you should make sure you are using it.\n- When you are using your flat tire, make sure that it is made of a plastic material. This will make it easier to use.\n- Make sure that you have a flat tire made"
+    }
+  ],
+  "resume_audit": {
+    "sampler": "NumPy PCG64 random token-window starts with replacement",
+    "restored_field": "train_rng.bit_generator.state",
+    "sequential_document_cursor": null,
+    "offsets_logged_during_original_run": false,
+    "offsets_logged_during_resumed_run": false,
+    "reconstruction": "Saved update-12000 state advanced by 500*32 batches of 4 starts matches saved update-12500 state exactly",
+    "step_12501_reconstructed_token_offsets_by_microbatch": [
+      [
+        121593171,
+        105862825,
+        330965287,
+        83819259
+      ],
+      [
+        352541834,
+        381373910,
+        818090820,
+        671770378
+      ],
+      [
+        62470928,
+        896892361,
+        85935461,
+        852397447
+      ],
+      [
+        787890840,
+        452056393,
+        804975067,
+        276081127
+      ],
+      [
+        6472492,
+        624012465,
+        322312226,
+        410383426
+      ],
+      [
+        221547621,
+        381702876,
+        843342782,
+        304644989
+      ],
+      [
+        184959222,
+        757185629,
+        171169474,
+        940686735
+      ],
+      [
+        730130318,
+        652331463,
+        820951474,
+        706854953
+      ],
+      [
+        507038332,
+        357426199,
+        460256972,
+        449614926
+      ],
+      [
+        466984705,
+        579432865,
+        661187112,
+        552822021
+      ],
+      [
+        367243944,
+        678381410,
+        754879595,
+        966873520
+      ],
+      [
+        913296542,
+        257968113,
+        277903224,
+        169673370
+      ],
+      [
+        592724920,
+        964522349,
+        472143988,
+        742813321
+      ],
+      [
+        509319195,
+        956487213,
+        589127765,
+        461749444
+      ],
+      [
+        773643181,
+        792405509,
+        837221335,
+        743163328
+      ],
+      [
+        435463597,
+        650449340,
+        664836846,
+        298115526
+      ],
+      [
+        171187106,
+        602180768,
+        14842302,
+        510329935
+      ],
+      [
+        635671140,
+        7766040,
+        214031020,
+        773962836
+      ],
+      [
+        196872975,
+        341912615,
+        661512524,
+        82441767
+      ],
+      [
+        583959616,
+        233587304,
+        446008255,
+        282004971
+      ],
+      [
+        817043377,
+        65653859,
+        224826469,
+        266364929
+      ],
+      [
+        781600585,
+        761394458,
+        779036930,
+        100158841
+      ],
+      [
+        215717096,
+        161583306,
+        670680939,
+        432871916
+      ],
+      [
+        927474830,
+        178931592,
+        795652146,
+        334704438
+      ],
+      [
+        432950491,
+        760976687,
+        865714793,
+        399055805
+      ],
+      [
+        314114005,
+        852505338,
+        927388295,
+        440337353
+      ],
+      [
+        605746770,
+        13131776,
+        757587998,
+        654505918
+      ],
+      [
+        954396417,
+        557222575,
+        334768840,
+        934800883
+      ],
+      [
+        478567304,
+        334214569,
+        422162639,
+        574063495
+      ],
+      [
+        505627340,
+        859189951,
+        161966213,
+        93817344
+      ],
+      [
+        700741117,
+        977115566,
+        90206294,
+        490364544
+      ],
+      [
+        76195494,
+        50163307,
+        293148896,
+        771913702
+      ]
+    ],
+    "offsets_sha256_int64_le": "b71d8fd8d3b318d139ff4672b3670bea84b1c878db975b0f42922ec64ef712e3"
+  }
+}

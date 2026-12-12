@@ -1,0 +1,349 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.9.3",
+  "created_utc": "2026-11-27T14:30:06.783539+00:00",
+  "selected_books": 9,
+  "books_inspected": 9,
+  "books_excluded": 14,
+  "total_pdf_pages": 2988,
+  "total_epub_spine_items": 446,
+  "books": [
+    {
+      "file_id": 2,
+      "filename": "Adult-Literacy-Fundamental-Mathematics-Book-1-2nd-Edition-1792531179.epub",
+      "format": ".epub",
+      "sha256": "015581d77f6d86464fb4bbcdbd1b793778d6067c9068c21fa197b083baef5f4a",
+      "file_integrity_verified": true,
+      "official_source": "https://opentextbc.ca/alfm1/",
+      "publisher_license": "CC-BY-4.0",
+      "details": {
+        "metadata": {
+          "title": [
+            "Adult Literacy Fundamental Mathematics: Book 1 - 2nd Edition"
+          ],
+          "language": [
+            "en-ca"
+          ],
+          "identifier": [
+            "978-1-77420-118-3"
+          ],
+          "creator": [
+            "Wendy Tagami",
+            "Liz Girard"
+          ],
+          "publisher": [
+            "BCcampus"
+          ],
+          "date": [
+            "2021-09-22"
+          ]
+        },
+        "spine_items": 33,
+        "html_files": 34,
+        "html_uncompressed_bytes": 452312,
+        "archive_members": 775,
+        "archive_uncompressed_bytes": 8081927,
+        "encryption_manifest_present": false
+      },
+      "edition_verified": false,
+      "license_exceptions_reviewed": false,
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "file_id": 3,
+      "filename": "Adult-Literacy-Fundamental-Mathematics-Book-2-–-2nd-Edition-1758233156.epub",
+      "format": ".epub",
+      "sha256": "ccc4d4dcf5faa29c59cfd4ff553dcc411876faec7ed6e82b172817c0e9f5a346",
+      "file_integrity_verified": true,
+      "official_source": "https://opentextbc.ca/alfm2/",
+      "publisher_license": "CC-BY-4.0",
+      "details": {
+        "metadata": {
+          "title": [
+            "Adult Literacy Fundamental Mathematics: Book 2 – 2nd Edition"
+          ],
+          "language": [
+            "en-ca"
+          ],
+          "identifier": [
+            "978-1-77420-195-4"
+          ],
+          "creator": [
+            "Wendy Tagami",
+            "Liz Girard"
+          ],
+          "publisher": [
+            "BCcampus"
+          ],
+          "date": [
+            "2022-11-01"
+          ]
+        },
+        "spine_items": 43,
+        "html_files": 44,
+        "html_uncompressed_bytes": 920660,
+        "archive_members": 1451,
+        "archive_uncompressed_bytes": 7997357,
+        "encryption_manifest_present": false
+      },
+      "edition_verified": false,
+      "license_exceptions_reviewed": false,
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "file_id": 4,
+      "filename": "Adult-Literacy-Fundamental-Mathematics-Book-6-2nd-Edition-1771609902.epub",
+      "format": ".epub",
+      "sha256": "03928c941a410caea7234e4097a5065ab3a3a85adb7ca94078659f394e37cc81",
+      "file_integrity_verified": true,
+      "official_source": "https://opentextbc.ca/alfm6/",
+      "publisher_license": "CC-BY-4.0",
+      "details": {
+        "metadata": {
+          "title": [
+            "Adult Literacy Fundamental Mathematics: Book 6 - 2nd Edition"
+          ],
+          "language": [
+            "en-ca"
+          ],
+          "identifier": [
+            "978-1-77420-152-7"
+          ],
+          "creator": [
+            "Liz Girard",
+            "Wendy Tagami"
+          ],
+          "rights": [
+            "Copyright ©\n\t\t\t\t\t\t\t\t\t2022\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tby Liz Girard and Wendy Tagami\n\t\t\t\t\n\t\t\t\tAdult Literacy Fundamental Mathematics: Book 6 - 2nd Edition Copyright © 2022 by Liz Girard and Wendy Tagami is licensed under a Creative Commons Attribution 4.0 International License, except where otherwise noted."
+          ],
+          "publisher": [
+            "BCcampus"
+          ],
+          "date": [
+            "2022-02-17"
+          ]
+        },
+        "spine_items": 36,
+        "html_files": 37,
+        "html_uncompressed_bytes": 452780,
+        "archive_members": 813,
+        "archive_uncompressed_bytes": 7515008,
+        "encryption_manifest_present": false
+      },
+      "edition_verified": false,
+      "license_exceptions_reviewed": false,
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "file_id": 6,
+      "filename": "CS403-1.10-Database-Design-2nd-Edition-CCBY.pdf",
+      "format": ".pdf",
+      "sha256": "b042c9e58c263e55dc86d4146de2041a706c4c203fd4fe70a85cffc026489159",
+      "file_integrity_verified": true,
+      "official_source": "https://opentextbc.ca/dbdesign01/",
+      "publisher_license": "CC-BY-4.0",
+      "details": {
+        "metadata": {
+          "title": "Database Design - 2nd Edition",
+          "author": null,
+          "subject": null,
+          "format": "%PDF-1.4",
+          "creationDate": null,
+          "modDate": null
+        },
+        "page_count": 136,
+        "table_of_contents_entries": 26,
+        "encrypted": false
+      },
+      "edition_verified": false,
+      "license_exceptions_reviewed": false,
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "file_id": 9,
+      "filename": "Introduction-to-Oceanography-1561999128.epub",
+      "format": ".epub",
+      "sha256": "054674e42defb4a61c97f33907e696fc325fe1ec7663b600dbef0978701f53a2",
+      "file_integrity_verified": true,
+      "official_source": "https://collection.bccampus.ca/textbook/g8M4WVaf/",
+      "publisher_license": "CC-BY-4.0",
+      "details": {
+        "metadata": {
+          "title": [
+            "Introduction to Oceanography"
+          ],
+          "language": [
+            "en"
+          ],
+          "identifier": [
+            "https://rwu.pressbooks.pub/webboceanography"
+          ],
+          "creator": [
+            "Paul Webb"
+          ],
+          "rights": [
+            "Copyright © 2019 by Paul Webb. Introduction to Oceanography by Paul Webb is licensed under a Creative Commons Attribution 4.0 International License, except where otherwise noted."
+          ]
+        },
+        "spine_items": 109,
+        "html_files": 109,
+        "html_uncompressed_bytes": 814018,
+        "archive_members": 397,
+        "archive_uncompressed_bytes": 83806562,
+        "encryption_manifest_present": false
+      },
+      "edition_verified": false,
+      "license_exceptions_reviewed": false,
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "file_id": 11,
+      "filename": "NIST e-Handbook of Statistical Methods.pdf",
+      "format": ".pdf",
+      "sha256": "c0d71c6fc65eb0a44bbb11107799cd36ceae1c4d81f0d143c439c3d1849eadda",
+      "file_integrity_verified": true,
+      "official_source": "https://www.itl.nist.gov/div898/handbook/toolaids/cd.htm",
+      "publisher_license": "NIST-specific reuse terms",
+      "details": {
+        "metadata": {
+          "title": "1. Exploratory Data Analysis",
+          "author": null,
+          "subject": null,
+          "format": "%PDF-1.6",
+          "creationDate": "D:20120627140017-04'00'",
+          "modDate": "D:20120628110611-04'00'"
+        },
+        "page_count": 2333,
+        "table_of_contents_entries": 18,
+        "encrypted": false
+      },
+      "edition_verified": false,
+      "license_exceptions_reviewed": false,
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "file_id": 14,
+      "filename": "Physical-Geology-2nd-Edition-1774381471.epub",
+      "format": ".epub",
+      "sha256": "5b6fb6dca0c1fb14e08454fc98fd3ddcb2d59e55281325a2be085deb08ea0a4f",
+      "file_integrity_verified": true,
+      "official_source": "https://opentextbc.ca/physicalgeology2ed/",
+      "publisher_license": "CC-BY-4.0",
+      "details": {
+        "metadata": {
+          "title": [
+            "Physical Geology - 2nd Edition"
+          ],
+          "language": [
+            "en-ca"
+          ],
+          "identifier": [
+            "978-1-77420-028-5"
+          ],
+          "creator": [
+            "Steven Earle"
+          ],
+          "rights": [
+            "Copyright ©\n\t\t\t\t\t\t\t\t\t2019\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tby Steven Earle\n\t\t\t\t\n\t\t\t\tPhysical Geology - 2nd Edition Copyright © 2019 by Steven Earle is licensed under a Creative Commons Attribution 4.0 International License, except where otherwise noted."
+          ],
+          "publisher": [
+            "BCcampus"
+          ],
+          "date": [
+            "2019-09-23"
+          ]
+        },
+        "spine_items": 165,
+        "html_files": 166,
+        "html_uncompressed_bytes": 2046364,
+        "archive_members": 897,
+        "archive_uncompressed_bytes": 208284360,
+        "encryption_manifest_present": false
+      },
+      "edition_verified": false,
+      "license_exceptions_reviewed": false,
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "file_id": 20,
+      "filename": "Technical-Writing-Essentials-1794329871.epub",
+      "format": ".epub",
+      "sha256": "235d9debee12dce4fa825b9776e94d7afcc2907cda4c18b37c5ff07a44b09e1e",
+      "file_integrity_verified": true,
+      "official_source": "https://pressbooks.bccampus.ca/technicalwriting/",
+      "publisher_license": "CC-BY-4.0",
+      "details": {
+        "metadata": {
+          "title": [
+            "Technical Writing Essentials"
+          ],
+          "language": [
+            "en-ca"
+          ],
+          "identifier": [
+            "9781550586657"
+          ],
+          "creator": [
+            "Suzan Last"
+          ],
+          "rights": [
+            "Copyright ©\n\t\t\t\t\t\t\t\t\t2019\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tby Suzan Last\n\t\t\t\t\n\t\t\t\tTechnical Writing Essentials Copyright © 2019 by Suzan Last is licensed under a Creative Commons Attribution 4.0 International License, except where otherwise noted."
+          ],
+          "publisher": [
+            "University of Victoria"
+          ],
+          "date": [
+            "2019-01-01"
+          ]
+        },
+        "spine_items": 60,
+        "html_files": 61,
+        "html_uncompressed_bytes": 798939,
+        "archive_members": 132,
+        "archive_uncompressed_bytes": 12992741,
+        "encryption_manifest_present": false
+      },
+      "edition_verified": false,
+      "license_exceptions_reviewed": false,
+      "content_approval": "pending",
+      "training_ready": false
+    },
+    {
+      "file_id": 22,
+      "filename": "Understanding Linear Algebra.pdf",
+      "format": ".pdf",
+      "sha256": "f1cfa1739a480303144442bcb7d68f53a5e7e572b5ffdebd6e93d81f1dc2866c",
+      "file_integrity_verified": true,
+      "official_source": "https://understandinglinearalgebra.org/",
+      "publisher_license": "CC-BY-4.0",
+      "details": {
+        "metadata": {
+          "title": "Understanding Linear Algebra",
+          "author": "David Austin",
+          "subject": null,
+          "format": "%PDF-1.6",
+          "creationDate": "D:20260820193226-03'00'",
+          "modDate": "D:20260825083917-07'00'"
+        },
+        "page_count": 519,
+        "table_of_contents_entries": 21,
+        "encrypted": false
+      },
+      "edition_verified": false,
+      "license_exceptions_reviewed": false,
+      "content_approval": "pending",
+      "training_ready": false
+    }
+  ],
+  "errors": [],
+  "elapsed_seconds": 1.248,
+  "text_extraction_completed": false,
+  "training_ready": false
+}

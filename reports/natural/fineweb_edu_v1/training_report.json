@@ -1,0 +1,301 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.15",
+  "experiment": "fineweb_edu_v1",
+  "created_utc": "2026-12-04T04:11:07.411997+00:00",
+  "device": "NVIDIA GeForce RTX 4060 Ti",
+  "parameters": 50202880,
+  "model_config": {
+    "vocab_size": 16384,
+    "block_size": 512,
+    "n_layer": 8,
+    "n_head": 10,
+    "n_embd": 640,
+    "dropout": 0.0,
+    "bias": true
+  },
+  "completed_steps": 15265,
+  "maximum_steps": 15265,
+  "tokens_per_step": 65536,
+  "total_token_exposures": 1000407040,
+  "training_corpus_tokens": 1000428344,
+  "approximate_corpus_passes": 0.9999787051215334,
+  "best_validation_loss": 3.324799370765686,
+  "best_validation_perplexity": 27.79342191030377,
+  "early_stopping": false,
+  "training_completed": true,
+  "elapsed_seconds": 16528.807,
+  "session_peak_allocated_mib": 1636.67,
+  "session_peak_reserved_mib": 1748.0,
+  "best_checkpoint": "<project-root>\\YouTubeGPT\\checkpoints\\natural\\fineweb_edu_v1\\best.pt",
+  "latest_checkpoint": "<project-root>\\YouTubeGPT\\checkpoints\\natural\\fineweb_edu_v1\\latest.pt",
+  "best_checkpoint_sha256": "71acde4a664aec0b9299ef955dcd7377ce65f8a7dc251fa13a689299a6ea9565",
+  "latest_checkpoint_sha256": "5ceca3aa674602881f58b36fb764c9d41fb2e95faf7044e9bf75bc52016382b1",
+  "tokenizer_sha256": "572049d97d12252885672f54f856d5ea6efa2f8691a6cdd21311150adbe5e393",
+  "dataset_manifest_sha256": "b9eef8cd34f3e8ce5a5e43edc6bb9a7eb928bf63140318626a76ba10b42d0e16",
+  "evaluation_history": [
+    {
+      "step": 0,
+      "train_loss": 9.857969665527344,
+      "validation_loss": 9.860704040527343
+    },
+    {
+      "step": 200,
+      "train_loss": 6.238337826728821,
+      "validation_loss": 6.161119365692139,
+      "validation_perplexity": 473.95831068804716
+    },
+    {
+      "step": 500,
+      "train_loss": 5.196282482147216,
+      "validation_loss": 5.165604448318481,
+      "validation_perplexity": 175.1432916513938
+    },
+    {
+      "step": 1000,
+      "train_loss": 4.277695560455323,
+      "validation_loss": 4.3140990972518924,
+      "validation_perplexity": 74.74625399620328
+    },
+    {
+      "step": 1500,
+      "train_loss": 3.9996832251548766,
+      "validation_loss": 4.056237900257111,
+      "validation_perplexity": 57.756615690797545
+    },
+    {
+      "step": 2000,
+      "train_loss": 3.8604825377464294,
+      "validation_loss": 3.935239565372467,
+      "validation_perplexity": 51.1744081044232,
+      "human_evaluation": {
+        "split": "human",
+        "targets": 40891,
+        "loss": 3.9676118423302578,
+        "perplexity": 52.85814639902666,
+        "elapsed_seconds": 0.7694,
+        "step": 2000,
+        "scope": "human-authored out-of-distribution Alice holdout"
+      }
+    },
+    {
+      "step": 2500,
+      "train_loss": 3.769162392616272,
+      "validation_loss": 3.847344386577606,
+      "validation_perplexity": 46.86843337969957
+    },
+    {
+      "step": 3000,
+      "train_loss": 3.6982168555259705,
+      "validation_loss": 3.775205612182617,
+      "validation_perplexity": 43.606473416200316
+    },
+    {
+      "step": 3500,
+      "train_loss": 3.636433959007263,
+      "validation_loss": 3.724132251739502,
+      "validation_perplexity": 41.435261763890935
+    },
+    {
+      "step": 4000,
+      "train_loss": 3.5949276804924013,
+      "validation_loss": 3.6802398204803466,
+      "validation_perplexity": 39.65590323004287,
+      "human_evaluation": {
+        "split": "human",
+        "targets": 40891,
+        "loss": 3.7722298394808376,
+        "perplexity": 43.476903344143516,
+        "elapsed_seconds": 0.7118,
+        "step": 4000,
+        "scope": "human-authored out-of-distribution Alice holdout"
+      }
+    },
+    {
+      "step": 4500,
+      "train_loss": 3.563787591457367,
+      "validation_loss": 3.6481120347976685,
+      "validation_perplexity": 38.40209574502045
+    },
+    {
+      "step": 5000,
+      "train_loss": 3.529783284664154,
+      "validation_loss": 3.6135777592658997,
+      "validation_perplexity": 37.09854532462748
+    },
+    {
+      "step": 5500,
+      "train_loss": 3.5047057390213014,
+      "validation_loss": 3.5869194626808167,
+      "validation_perplexity": 36.1226272523933
+    },
+    {
+      "step": 6000,
+      "train_loss": 3.4857034564018248,
+      "validation_loss": 3.5625624775886537,
+      "validation_perplexity": 35.25341759430811,
+      "human_evaluation": {
+        "split": "human",
+        "targets": 40891,
+        "loss": 3.675214310104722,
+        "perplexity": 39.457112008962596,
+        "elapsed_seconds": 0.3716,
+        "step": 6000,
+        "scope": "human-authored out-of-distribution Alice holdout"
+      }
+    },
+    {
+      "step": 6500,
+      "train_loss": 3.4566598892211915,
+      "validation_loss": 3.5381633639335632,
+      "validation_perplexity": 34.403674100857515
+    },
+    {
+      "step": 7000,
+      "train_loss": 3.4332133293151856,
+      "validation_loss": 3.5159513115882874,
+      "validation_perplexity": 33.64792236163461
+    },
+    {
+      "step": 7500,
+      "train_loss": 3.4123713254928587,
+      "validation_loss": 3.4961141467094423,
+      "validation_perplexity": 32.987019866473204
+    },
+    {
+      "step": 8000,
+      "train_loss": 3.3963783144950868,
+      "validation_loss": 3.4780755758285524,
+      "validation_perplexity": 32.397315869368285,
+      "human_evaluation": {
+        "split": "human",
+        "targets": 40891,
+        "loss": 3.5988451660645833,
+        "perplexity": 36.55599395563508,
+        "elapsed_seconds": 0.7152,
+        "step": 8000,
+        "scope": "human-authored out-of-distribution Alice holdout"
+      }
+    },
+    {
+      "step": 8500,
+      "train_loss": 3.373620164394379,
+      "validation_loss": 3.463134467601776,
+      "validation_perplexity": 31.916862259274062
+    },
+    {
+      "step": 9000,
+      "train_loss": 3.3568379402160646,
+      "validation_loss": 3.445102107524872,
+      "validation_perplexity": 31.346483995160746
+    },
+    {
+      "step": 9500,
+      "train_loss": 3.3377200961112976,
+      "validation_loss": 3.435398006439209,
+      "validation_perplexity": 31.043765725702475
+    },
+    {
+      "step": 10000,
+      "train_loss": 3.3280367851257324,
+      "validation_loss": 3.4171069622039796,
+      "validation_perplexity": 30.48110435263707,
+      "human_evaluation": {
+        "split": "human",
+        "targets": 40891,
+        "loss": 3.5346996722231054,
+        "perplexity": 34.28471651519617,
+        "elapsed_seconds": 0.7208,
+        "step": 10000,
+        "scope": "human-authored out-of-distribution Alice holdout"
+      }
+    },
+    {
+      "step": 10500,
+      "train_loss": 3.3059099316596985,
+      "validation_loss": 3.4009337544441225,
+      "validation_perplexity": 29.99209222585706
+    },
+    {
+      "step": 11000,
+      "train_loss": 3.2934111833572386,
+      "validation_loss": 3.3888426423072815,
+      "validation_perplexity": 29.631638013062016
+    },
+    {
+      "step": 11500,
+      "train_loss": 3.2855746030807493,
+      "validation_loss": 3.3761195659637453,
+      "validation_perplexity": 29.257020616775222
+    },
+    {
+      "step": 12000,
+      "train_loss": 3.2731425881385805,
+      "validation_loss": 3.3648929476737974,
+      "validation_perplexity": 28.930400066645046,
+      "human_evaluation": {
+        "split": "human",
+        "targets": 40891,
+        "loss": 3.5267454827745177,
+        "perplexity": 34.01309109698474,
+        "elapsed_seconds": 0.6993,
+        "step": 12000,
+        "scope": "human-authored out-of-distribution Alice holdout"
+      }
+    },
+    {
+      "step": 12500,
+      "train_loss": 3.2662017345428467,
+      "validation_loss": 3.3558982849121093,
+      "validation_perplexity": 28.671347665505813
+    },
+    {
+      "step": 13000,
+      "train_loss": 3.2569130539894102,
+      "validation_loss": 3.3490583181381224,
+      "validation_perplexity": 28.475905770124516
+    },
+    {
+      "step": 13500,
+      "train_loss": 3.2501762390136717,
+      "validation_loss": 3.342524266242981,
+      "validation_perplexity": 28.290449275063146
+    },
+    {
+      "step": 14000,
+      "train_loss": 3.2413076400756835,
+      "validation_loss": 3.3334943652153015,
+      "validation_perplexity": 28.03613924330481,
+      "human_evaluation": {
+        "split": "human",
+        "targets": 40891,
+        "loss": 3.4886737431764097,
+        "perplexity": 32.74249394116428,
+        "elapsed_seconds": 0.3606,
+        "step": 14000,
+        "scope": "human-authored out-of-distribution Alice holdout"
+      }
+    },
+    {
+      "step": 14500,
+      "train_loss": 3.2353966355323793,
+      "validation_loss": 3.327620530128479,
+      "validation_perplexity": 27.871942289923897
+    },
+    {
+      "step": 15000,
+      "train_loss": 3.2320693850517275,
+      "validation_loss": 3.325504744052887,
+      "validation_perplexity": 27.813033563634235
+    },
+    {
+      "step": 15265,
+      "train_loss": 3.231703352928162,
+      "validation_loss": 3.324799370765686,
+      "validation_perplexity": 27.79342191030377
+    }
+  ],
+  "test_set_used": false,
+  "synthetic": false,
+  "production_ready": false
+}

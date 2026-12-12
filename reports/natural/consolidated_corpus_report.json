@@ -1,0 +1,67 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.11.1",
+  "created_utc": "2026-11-29T05:41:58.466447+00:00",
+  "seed": 42,
+  "sources": {
+    "mathematics": {
+      "input_documents": 508,
+      "input_tokens": 447232,
+      "retained_documents": 363,
+      "retained_words": 133682,
+      "retained_characters": 690364,
+      "retained_tokens": 309384,
+      "privacy_quarantined": 145
+    },
+    "technical": {
+      "input_documents": 79,
+      "input_tokens": 267356,
+      "retained_documents": 70,
+      "retained_words": 69644,
+      "retained_characters": 513400,
+      "retained_tokens": 237300,
+      "quality_rejected": 9
+    },
+    "textbooks": {
+      "input_documents": 616,
+      "input_tokens": 1648433,
+      "retained_documents": 598,
+      "retained_words": 401818,
+      "retained_characters": 3095176,
+      "retained_tokens": 1573660,
+      "quality_rejected": 17,
+      "near_duplicates": 1
+    }
+  },
+  "totals": {
+    "input_documents": 1203,
+    "input_tokens": 2363021,
+    "retained_documents": 1031,
+    "retained_words": 605144,
+    "retained_characters": 4298940,
+    "retained_tokens": 2120344,
+    "privacy_quarantined": 145,
+    "quality_rejected": 26,
+    "near_duplicates": 1
+  },
+  "reference_tokenizer_sha256": "cd4256dc3bea4b85e8bf4eddbbdc5db1b03ba744af3c4931c5f6115aa1d3f6c5",
+  "deduplication": {
+    "method": "minhash_lsh_jaccard",
+    "num_perm": 128,
+    "shingle_size": 5,
+    "lsh_threshold": 0.75,
+    "jaccard_threshold": 0.85,
+    "approximate_candidate_search": true
+  },
+  "output": "<project-root>\\YouTubeGPT\\data\\natural\\corpus\\candidates\\consolidated_corpus.jsonl",
+  "output_bytes": 5701915,
+  "output_sha256": "36690acd2e05b24a4b9e0160f8f356dcb75d0f129863fee67bdf962c79bf45ad",
+  "quarantine_path": "<project-root>\\YouTubeGPT\\data\\natural\\corpus\\quarantine\\consolidation_quarantine.jsonl",
+  "quarantine_sha256": "e019d9e359f310fec409dd1eaf06d7509c9519e6f84639352a6be413c0eb64a7",
+  "elapsed_seconds": 6.605,
+  "document_conservation_verified": true,
+  "privacy_heuristics_completed": true,
+  "content_screening_completed": false,
+  "approved_training_tokens": 0,
+  "training_ready": false
+}

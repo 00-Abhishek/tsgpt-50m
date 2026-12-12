@@ -1,0 +1,77 @@
+{
+  "project": "YouTubeGPT",
+  "version": "v0.2",
+  "phase": "2.4",
+  "models_inspected": 2,
+  "successful_inspections": 2,
+  "failed_inspections": 0,
+  "models": [
+    {
+      "model_id": "unitary/toxic-bert",
+      "revision": "4d6c22e74ba2fdd26bc4f7238f50766b045a0d94",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-classification",
+      "library_name": "transformers",
+      "model_type": "bert",
+      "architectures": [
+        "BertForSequenceClassification"
+      ],
+      "problem_type": "multi_label_classification",
+      "hidden_size": 768,
+      "num_hidden_layers": 12,
+      "max_position_embeddings": 512,
+      "labels": {
+        "0": "toxic",
+        "1": "severe_toxic",
+        "2": "obscene",
+        "3": "threat",
+        "4": "insult",
+        "5": "identity_hate"
+      },
+      "label_count": 6,
+      "safetensors_available": true,
+      "safetensors_files": [
+        "model.safetensors"
+      ],
+      "safetensors_size_mib": 417.69,
+      "custom_auto_map": null,
+      "weights_downloaded": false
+    },
+    {
+      "model_id": "KoalaAI/Text-Moderation",
+      "revision": "838ade0edb66dcffc5532d08ff6ed5c899abfb5c",
+      "license": "openrail",
+      "pipeline_tag": "text-classification",
+      "library_name": "transformers",
+      "model_type": "deberta",
+      "architectures": [
+        "DebertaForSequenceClassification"
+      ],
+      "problem_type": null,
+      "hidden_size": 768,
+      "num_hidden_layers": 12,
+      "max_position_embeddings": 512,
+      "labels": {
+        "0": "H",
+        "1": "H2",
+        "2": "HR",
+        "3": "OK",
+        "4": "S",
+        "5": "S3",
+        "6": "SH",
+        "7": "V",
+        "8": "V2"
+      },
+      "label_count": 9,
+      "safetensors_available": true,
+      "safetensors_files": [
+        "model.safetensors"
+      ],
+      "safetensors_size_mib": 531.03,
+      "custom_auto_map": null,
+      "weights_downloaded": false
+    }
+  ],
+  "weights_downloaded": false,
+  "training_ready": false
+}

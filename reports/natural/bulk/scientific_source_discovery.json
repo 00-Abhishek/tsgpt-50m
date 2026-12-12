@@ -1,0 +1,42 @@
+﻿[
+    {
+        "repository":  "openstax/osbooks-astronomy",
+        "available":  true,
+        "default_branch":  "main",
+        "size_kib":  193781,
+        "license":  "NOASSERTION",
+        "updated_at":  "2026-07-21T19:12:31Z",
+        "url":  "https://github.com/openstax/osbooks-astronomy",
+        "training_ready":  false
+    },
+    {
+        "repository":  "openstax/osbooks-college-physics",
+        "available":  true,
+        "default_branch":  "main",
+        "size_kib":  403456,
+        "license":  "NOASSERTION",
+        "updated_at":  "2026-10-23T05:10:19Z",
+        "url":  "https://github.com/openstax/osbooks-college-physics-bundle",
+        "training_ready":  false
+    },
+    {
+        "repository":  "openstax/osbooks-university-physics",
+        "available":  true,
+        "default_branch":  "main",
+        "size_kib":  208494,
+        "license":  "NOASSERTION",
+        "updated_at":  "2026-10-25T04:08:19Z",
+        "url":  "https://github.com/openstax/osbooks-university-physics-bundle",
+        "training_ready":  false
+    },
+    {
+        "repository":  "openstax/osbooks-physics",
+        "available":  true,
+        "default_branch":  "main",
+        "size_kib":  58605,
+        "license":  "CC-BY-4.0",
+        "updated_at":  "2026-10-13T14:02:51Z",
+        "url":  "https://github.com/openstax/osbooks-physics",
+        "training_ready":  false
+    }
+]

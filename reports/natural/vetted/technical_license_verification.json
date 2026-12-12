@@ -1,0 +1,60 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.7.3",
+  "notices_verified": 6,
+  "all_hashes_verified": true,
+  "all_sizes_verified": true,
+  "results": [
+    {
+      "source": "pytorch/tutorials",
+      "revision": "5277794075fd393cf24f139ac978f96bc06b5aa3",
+      "notice": "LICENSE",
+      "sha256": "5703fcbe2d5dfcc48d486d26e4b9d2e48255c24602e1bd0270b60b8978116f86",
+      "hash_verified": true,
+      "size_verified": true
+    },
+    {
+      "source": "huggingface/course",
+      "revision": "8b893f0ede6c781045692a7f892f25a0c92b4805",
+      "notice": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "hash_verified": true,
+      "size_verified": true
+    },
+    {
+      "source": "scikit-learn/scikit-learn",
+      "revision": "9deb6ca850767192f78281d451c35620365910e4",
+      "notice": "COPYING",
+      "sha256": "50d6a9d340f19ab355609917993114daf5f47e3161067bcf34955bbd05cd9cb0",
+      "hash_verified": true,
+      "size_verified": true
+    },
+    {
+      "source": "rust-lang/book",
+      "revision": "c976903459e37407cfa6964530ea3469957b3549",
+      "notice": "COPYRIGHT",
+      "sha256": "5acc946020b533f2ebfbbc87a35e56ab05dd48c269675cf20e289e0357e27fe8",
+      "hash_verified": true,
+      "size_verified": true
+    },
+    {
+      "source": "rust-lang/book",
+      "revision": "c976903459e37407cfa6964530ea3469957b3549",
+      "notice": "LICENSE-MIT",
+      "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720",
+      "hash_verified": true,
+      "size_verified": true
+    },
+    {
+      "source": "rust-lang/book",
+      "revision": "c976903459e37407cfa6964530ea3469957b3549",
+      "notice": "LICENSE-APACHE",
+      "sha256": "0f2763086f981043fb18879abfa15e75ecfc188219ef9eba4483f45ce7438e1c",
+      "hash_verified": true,
+      "size_verified": true
+    }
+  ],
+  "document_license_approval": "pending",
+  "content_approval": "pending",
+  "training_ready": false
+}

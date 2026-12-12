@@ -1,0 +1,64 @@
+{
+    "project": "YouTubeGPT",
+    "phase": "3.9.2",
+    "seed": 42,
+    "input_directory": "data/natural/vetted/raw/books",
+    "inventory": "reports/natural/vetted/book_inventory.json",
+    "output_directory": "data/natural/vetted/processed/books",
+    "provenance_directory": "data/natural/vetted/provenance/books",
+    "selection": {
+        "priority_candidate_ids": [
+            2, 3, 4, 6, 9, 11, 14, 20, 22
+        ],
+        "official_replacement_required_ids": [
+            10, 13, 21
+        ],
+        "license_hold_ids": [
+            1, 5, 7, 8, 12, 15, 16, 17, 18, 19
+        ],
+        "excluded_project_document_ids": [
+            23
+        ]
+    },
+    "extraction": {
+        "pdf_engine": "pypdf",
+        "epub_engine": "ebooklib",
+        "preferred_format": "epub",
+        "execute_embedded_code": false,
+        "load_external_resources": false,
+        "ocr_enabled": false,
+        "preserve_chapter_boundaries": true,
+        "preserve_attribution": true,
+        "preserve_mathematical_notation": true,
+        "remove_navigation": true
+    },
+    "quality": {
+        "language": "en",
+        "unicode_normalization": "NFC",
+        "minimum_document_words": 100,
+        "minimum_document_characters": 200,
+        "minimum_alpha_ratio": 0.5,
+        "maximum_repeated_trigram_ratio": 0.3,
+        "exact_deduplication": true,
+        "near_duplicate_removal_required": true
+    },
+    "token_accounting": {
+        "reference_tokenizer": "tokenizer/tokenizer.json",
+        "reference_vocabulary": 8192,
+        "production_vocabulary": 16384,
+        "measure_actual_token_count": true
+    },
+    "resource_limits": {
+        "workers": 4,
+        "minimum_free_disk_gib": 20,
+        "maximum_book_size_mib": 512
+    },
+    "approval": {
+        "verify_original_file_hash": true,
+        "license_verification_required": true,
+        "content_suitability_required": true,
+        "privacy_screening_required": true,
+        "automatic_promotion": false,
+        "training_ready": false
+    }
+}

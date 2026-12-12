@@ -1,0 +1,4400 @@
+{
+  "project": "YouTubeGPT",
+  "phase": "3.7.2",
+  "created_utc": "2026-11-27T13:31:45.064098+00:00",
+  "sources_requested": 4,
+  "sources_inspected": 4,
+  "total_candidate_files": 424,
+  "total_candidate_bytes": 6123561,
+  "sources": [
+    {
+      "name": "pytorch_tutorials",
+      "repository": "pytorch/tutorials",
+      "revision": "5277794075fd393cf24f139ac978f96bc06b5aa3",
+      "repository_tree_sha": "5277794075fd393cf24f139ac978f96bc06b5aa3",
+      "expected_license": "BSD-3-Clause",
+      "license_evidence": [
+        {
+          "path": "LICENSE",
+          "source_url": "https://raw.githubusercontent.com/pytorch/tutorials/5277794075fd393cf24f139ac978f96bc06b5aa3/LICENSE",
+          "local_path": "<project-root>\\YouTubeGPT\\data\\natural\\vetted\\provenance\\technical\\pytorch_tutorials\\LICENSE",
+          "size_bytes": 1525,
+          "sha256": "5703fcbe2d5dfcc48d486d26e4b9d2e48255c24602e1bd0270b60b8978116f86",
+          "git_blob_sha1": "338dffbfe74250782ba30466dc9f6a7aed0f3187",
+          "integrity_verified": true
+        }
+      ],
+      "additional_license_notice_paths": [],
+      "repository_files": 779,
+      "candidate_files": 167,
+      "candidate_bytes": 2434119,
+      "candidates": [
+        {
+          "path": "advanced_source/coding_ddpg.py",
+          "size_bytes": 44219,
+          "git_blob_sha1": "90ea4565dab884b76c6e2eb2c78d29a1e0839eba",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/cpp_autograd.rst",
+          "size_bytes": 17260,
+          "git_blob_sha1": "51e5e0b358fcd18a03efd1a6a21555ff6fae3c5d",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/cpp_custom_ops.rst",
+          "size_bytes": 37455,
+          "git_blob_sha1": "c19a815f43a61e12d3e35dd1f19111029aff02f0",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/cpp_custom_ops_sycl.rst",
+          "size_bytes": 10980,
+          "git_blob_sha1": "90a17e15c1cab5950f6d8be60ef7290f827d9ccf",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/cpp_frontend.rst",
+          "size_bytes": 55234,
+          "git_blob_sha1": "968afa01b239872d30a3b4acbdcc753eb8c1fbfc",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/cuda_graph_annotations_tutorial.py",
+          "size_bytes": 31013,
+          "git_blob_sha1": "0068d17a894e5fcc771c7707f7bd73e62c87dcf7",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/custom_class_pt2.rst",
+          "size_bytes": 8895,
+          "git_blob_sha1": "229a94f2ce9e8f67116c342fd9439f288ecacc2e",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/custom_classes.rst",
+          "size_bytes": 9241,
+          "git_blob_sha1": "014bac2eebf031307ef7fa8f99683a02ff4d3b4e",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/custom_classes/custom_class_project/custom_test.py",
+          "size_bytes": 1816,
+          "git_blob_sha1": "1deda4453103d9a22f2d60e214d480e0e19d04d9",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/custom_ops_landing_page.rst",
+          "size_bytes": 3184,
+          "git_blob_sha1": "8065e560a35f556e2a8462ad63e95a75d3faa8cc",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/dispatcher.rst",
+          "size_bytes": 19217,
+          "git_blob_sha1": "4b03803c15b53a570fe63af0f0c987803fd7f3e1",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/extend_dispatcher.rst",
+          "size_bytes": 19942,
+          "git_blob_sha1": "12f15355f5fd86ad77c9eee229248013799e045e",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/generic_join.rst",
+          "size_bytes": 18899,
+          "git_blob_sha1": "0fb0d5528d227be4c06eed0c4b36cb3553b1fb84",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/neural_style_tutorial.py",
+          "size_bytes": 19575,
+          "git_blob_sha1": "b4ab10ef01d7ea9e3ca9d1926d19c2f5346db98f",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/numpy_extensions_tutorial.py",
+          "size_bytes": 4671,
+          "git_blob_sha1": "8ccd92d3765c655737a89604ad808c604380c1d1",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/pendulum.py",
+          "size_bytes": 35789,
+          "git_blob_sha1": "3084fe8312bedbb9e790ed5efa8c9690e40d2abd",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/privateuseone.rst",
+          "size_bytes": 12989,
+          "git_blob_sha1": "4336ee23d1947849633ae9f576100500c8bc2948",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/python_custom_ops.rst",
+          "size_bytes": 6836,
+          "git_blob_sha1": "aab35e9240d9ddd27738f156f42e7fe5a10d9044",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/python_custom_ops_functional.py",
+          "size_bytes": 6643,
+          "git_blob_sha1": "50d4597e93b934bd0fe7fcddb7ea1fa9ae69f2c4",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/python_custom_ops_mutable.py",
+          "size_bytes": 5984,
+          "git_blob_sha1": "5deaa7afe9431323d5ab73fbb3640534c1f7046c",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/python_custom_ops_registrations.py",
+          "size_bytes": 4547,
+          "git_blob_sha1": "abe16876d7b53d7ae1b68362262ffdfba869164f",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/semi_structured_sparse.py",
+          "size_bytes": 26669,
+          "git_blob_sha1": "e4bca79b9af318ce6390bb52bb1ad5620f09803e",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/sharding.rst",
+          "size_bytes": 19610,
+          "git_blob_sha1": "7dfeeb88bf156458be6538fab095019a43efd5fb",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "advanced_source/usb_semisup_learn.py",
+          "size_bytes": 10462,
+          "git_blob_sha1": "4ea6f621ab7216c60df0df27cdce2d0137b5d817",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/basics/autogradqs_tutorial.py",
+          "size_bytes": 9894,
+          "git_blob_sha1": "8eff127ddeef86bf96fcde5a0e03c431bf158ec6",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/basics/buildmodel_tutorial.py",
+          "size_bytes": 7380,
+          "git_blob_sha1": "5cbaf60602475e6d2fe1e597405a8d93214dd368",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/basics/data_tutorial.py",
+          "size_bytes": 9159,
+          "git_blob_sha1": "c49f25a587a35faae282de98cab52e2df439624d",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/basics/intro.py",
+          "size_bytes": 2465,
+          "git_blob_sha1": "b41bc94eaeeb3ee2b7ac9f2b5cdc16882e6e43f8",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/basics/optimization_tutorial.py",
+          "size_bytes": 9182,
+          "git_blob_sha1": "88eace400980ea93d5c0153a7662ab8e247f48bb",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/basics/quickstart_tutorial.py",
+          "size_bytes": 8752,
+          "git_blob_sha1": "0cf469f31fd7e9de05d9adb6c3315cfcce035462",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/basics/saveloadrun_tutorial.py",
+          "size_bytes": 3424,
+          "git_blob_sha1": "e80d32a6eaade8dda9f9fa29b3cde711b1934725",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/basics/tensorqs_tutorial.py",
+          "size_bytes": 7826,
+          "git_blob_sha1": "7e5cf6e9a6eca31d286fb16f3eb43f0690720c29",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/basics/transforms_tutorial.py",
+          "size_bytes": 3283,
+          "git_blob_sha1": "03ebbeee737c9549294daf2dcf9d4baa9d1183e6",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/blitz/autograd_tutorial.py",
+          "size_bytes": 12542,
+          "git_blob_sha1": "d4d0f96816e1b39fae8e3486ad3992a15b4d56f7",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/blitz/cifar10_tutorial.py",
+          "size_bytes": 12945,
+          "git_blob_sha1": "1acc4bcf220e6eb7b7824e5a352da9d6adb8a365",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/blitz/data_parallel_tutorial.py",
+          "size_bytes": 9945,
+          "git_blob_sha1": "eebca8ea52bc05114687bc056b4911e16e02c2ce",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/blitz/neural_networks_tutorial.py",
+          "size_bytes": 9815,
+          "git_blob_sha1": "ae29411beccdf8da58345de288689d2197422de9",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/blitz/tensor_tutorial.py",
+          "size_bytes": 6311,
+          "git_blob_sha1": "30e2aac9f5f9c04ca4fb3a415789839b1f5b28d0",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/chatbot_tutorial.py",
+          "size_bytes": 54381,
+          "git_blob_sha1": "520c934d965928331bfb60596c1944db2b650551",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/colab.rst",
+          "size_bytes": 3857,
+          "git_blob_sha1": "e5106a2c81a33762e3d0d57f8458332c51b8e045",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/data_loading_tutorial.py",
+          "size_bytes": 15930,
+          "git_blob_sha1": "8f21bb7bff630a55451d08df76ca7ee72a743648",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/dcgan_faces_tutorial.py",
+          "size_bytes": 30126,
+          "git_blob_sha1": "e9ac3fdd5046653250547f8ce00678f0fce8bfef",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/ddp_series_fault_tolerance.rst",
+          "size_bytes": 8202,
+          "git_blob_sha1": "27fe7e273e78c258e2b08027f627b7d68cffea18",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/ddp_series_intro.rst",
+          "size_bytes": 2466,
+          "git_blob_sha1": "9aee5d8a5df1d874dc4a9162a3075293e7658f68",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/ddp_series_multigpu.rst",
+          "size_bytes": 9770,
+          "git_blob_sha1": "41bbd54160b075b59c00d0304c1a9b3b05c0e94b",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/ddp_series_theory.rst",
+          "size_bytes": 4062,
+          "git_blob_sha1": "ade98d9f01cf1713cb9d14c4c54cb6ad384f18f2",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/deep_learning_60min_blitz.rst",
+          "size_bytes": 2241,
+          "git_blob_sha1": "6c96c4034554ea560807f0bf3765dac44e1d5448",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/dist_overview.rst",
+          "size_bytes": 5536,
+          "git_blob_sha1": "9088434bf2f23fe99650fb738aff8a72f6fb3cb9",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/distributed_training_with_ray_tutorial.py",
+          "size_bytes": 26486,
+          "git_blob_sha1": "bb7783fc2dd1a49c46ca3c98e7083db055fe1840",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/fgsm_tutorial.py",
+          "size_bytes": 18550,
+          "git_blob_sha1": "a991fe85627c7f334f6548e3a59840c4f2a530ca",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/hta_intro_tutorial.rst",
+          "size_bytes": 15701,
+          "git_blob_sha1": "dc7c8cedf9e56fa21f48d2e5e67eda76fa1c38ed",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/hta_trace_diff_tutorial.rst",
+          "size_bytes": 3228,
+          "git_blob_sha1": "608d29ea358469242b7de849b09f02e461b53307",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/hyperparameter_tuning_tutorial.py",
+          "size_bytes": 23011,
+          "git_blob_sha1": "19dac447eea3d559f0ccc649fe5fc44156e8cfb9",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/introyt/autogradyt_tutorial.py",
+          "size_bytes": 23503,
+          "git_blob_sha1": "304890ccce0d46aa8fcef7a249493333d7511407",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/introyt/captumyt.py",
+          "size_bytes": 15602,
+          "git_blob_sha1": "d08052caecc18aad68464c2b0cde887d520ec9af",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/introyt/introyt1_tutorial.py",
+          "size_bytes": 22791,
+          "git_blob_sha1": "c01befb40cc0332409bbef5b9ebfcac6588209ca",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/introyt/introyt_index.py",
+          "size_bytes": 1491,
+          "git_blob_sha1": "9ef60574dd9f2e2e735ecd9fff86231d2ff719e5",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/introyt/modelsyt_tutorial.py",
+          "size_bytes": 17149,
+          "git_blob_sha1": "3dbb38c13c29e818f23ea8041a9c873641d73d58",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/introyt/tensorboardyt_tutorial.py",
+          "size_bytes": 10725,
+          "git_blob_sha1": "5f2253db73d0f77060bc28218f8bac761f2a6aea",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/introyt/tensors_deeper_tutorial.py",
+          "size_bytes": 32357,
+          "git_blob_sha1": "817862e15daf8383eeba2cc076789ec50ad90a8c",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/introyt/trainingyt.py",
+          "size_bytes": 13134,
+          "git_blob_sha1": "8b27922127ce817cc90eac2dbc82212b4d2fa39c",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/knowledge_distillation_tutorial.py",
+          "size_bytes": 38889,
+          "git_blob_sha1": "19d1553e7a00247370cec05b0179c0dab56715d7",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/mosaic_memory_profiling_tutorial.py",
+          "size_bytes": 42486,
+          "git_blob_sha1": "db188a5e902a763e8407e572976ed04f799de5ff",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/nlp/advanced_tutorial.py",
+          "size_bytes": 15813,
+          "git_blob_sha1": "a6c6857128aea565a3550cdfe54286d143051aff",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/nlp/deep_learning_tutorial.py",
+          "size_bytes": 15701,
+          "git_blob_sha1": "49d14f6169192bb22f3258e5fed5a148d3379aa9",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/nlp/pytorch_tutorial.py",
+          "size_bytes": 9143,
+          "git_blob_sha1": "4dd966bc81338d18b06e350d4650b1e849d166ac",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/nlp/sequence_models_tutorial.py",
+          "size_bytes": 10444,
+          "git_blob_sha1": "eec811d67a17f75c462e29aa51328afd4a8a88ff",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/nlp/word_embeddings_tutorial.py",
+          "size_bytes": 14155,
+          "git_blob_sha1": "194b0a60f32050e71df328f63122b34c3fa450ad",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/nn_tutorial.py",
+          "size_bytes": 34507,
+          "git_blob_sha1": "e04815bd27ebf0475ef5684fa68322f75db18e7b",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/onnx/export_control_flow_model_to_onnx_tutorial.py",
+          "size_bytes": 5476,
+          "git_blob_sha1": "0b26d281da54d4b53397af253464ff3d38a7c19f",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/onnx/export_simple_model_to_onnx_tutorial.py",
+          "size_bytes": 9150,
+          "git_blob_sha1": "8948cbaa2c1a421941faba74c7b0300227d0a69e",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/onnx/intro_onnx.py",
+          "size_bytes": 2787,
+          "git_blob_sha1": "4c2b85008e0110e4a62d46731d90dd431d96857f",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/onnx/onnx_registry_tutorial.py",
+          "size_bytes": 10104,
+          "git_blob_sha1": "e82bc6257de14c5d54d32f582199c99ab71238e9",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/profiler.py",
+          "size_bytes": 15540,
+          "git_blob_sha1": "547740304f5040b670b271c24beb1f4187c2e5db",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/pytorch_with_examples.rst",
+          "size_bytes": 10297,
+          "git_blob_sha1": "d65a959b957a19d8b8350077ed5b2e321a5df492",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/saving_loading_models.py",
+          "size_bytes": 18970,
+          "git_blob_sha1": "d09f9ca4491dd4be029857156b4dfd30c941d2b3",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/serving_tutorial.py",
+          "size_bytes": 14071,
+          "git_blob_sha1": "5c19fb221ddc0153caf29b5dcb29c3b74b90f9d0",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/template_tutorial.py",
+          "size_bytes": 2503,
+          "git_blob_sha1": "d7fae7c4c5e47c916c7b532fd500f8624cdae360",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/transfer_learning_tutorial.py",
+          "size_bytes": 13312,
+          "git_blob_sha1": "8a344d3d88a400e06fe045420864ce277e7a3ab4",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "beginner_source/understanding_leaf_vs_nonleaf_tutorial.py",
+          "size_bytes": 15580,
+          "git_blob_sha1": "39bc0ed76f0cda0d71753348c56e09c27c7d2de9",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/FSDP1_tutorial.rst",
+          "size_bytes": 19607,
+          "git_blob_sha1": "b983879a449a81b259f9502a22fe37fc92fc62af",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/FSDP_advanced_tutorial.rst",
+          "size_bytes": 26567,
+          "git_blob_sha1": "bf22e6efb50fe3610c6650d40e52ea1068873231",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/FSDP_tutorial.rst",
+          "size_bytes": 22148,
+          "git_blob_sha1": "075480adbf0b6e4a3b33545741f6b0f355454766",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/TCPStore_libuv_backend.rst",
+          "size_bytes": 11570,
+          "git_blob_sha1": "1e285eba7c4e94bbae822e16871b67e8ae8a8e37",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/TP_tutorial.rst",
+          "size_bytes": 22029,
+          "git_blob_sha1": "6d3e7b60c6814c4911ee3a87d162cc39f15f44c6",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/autograd_saved_tensors_hooks_tutorial.py",
+          "size_bytes": 15200,
+          "git_blob_sha1": "ed581426c2e79f8b5d3f81aa69ee90305b91b3eb",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/ax_multiobjective_nas_tutorial.py",
+          "size_bytes": 19278,
+          "git_blob_sha1": "0f1ae21a556e98dad529d7a294920194c4af706e",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/char_rnn_classification_tutorial.py",
+          "size_bytes": 17473,
+          "git_blob_sha1": "04cfb16f62792765487f335cb8c3e3f5f782e40c",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/char_rnn_generation_tutorial.py",
+          "size_bytes": 14287,
+          "git_blob_sha1": "50a6afa11b7f77e04c80428d11ff8fac2eba8ddf",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/compiled_autograd_tutorial.rst",
+          "size_bytes": 10314,
+          "git_blob_sha1": "bffe73fd123bf8f97631be2cde418b12303d3413",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/custom_function_conv_bn_tutorial.py",
+          "size_bytes": 17239,
+          "git_blob_sha1": "a9fcd8838ae7057555dd4a2473a77942df342dd7",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/custom_function_double_backward_tutorial.rst",
+          "size_bytes": 10885,
+          "git_blob_sha1": "bbb7701f18565d922b1bac81e55a307422c6d475",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/ddp_series_minGPT.rst",
+          "size_bytes": 5670,
+          "git_blob_sha1": "27e63996f751098edadc10e54862b3d168c0a9fb",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/ddp_series_multinode.rst",
+          "size_bytes": 4557,
+          "git_blob_sha1": "8746eb19bbd6b55a74fd09af5c48be9f40fa2547",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/ddp_tutorial.rst",
+          "size_bytes": 16580,
+          "git_blob_sha1": "c63321ad14c7aec04b7ac82f26e107bcbfbf416e",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/debug_hangs_with_flight_recorder.rst",
+          "size_bytes": 16903,
+          "git_blob_sha1": "870ee168d36fe92dec2c7bb75c91ebfda0527243",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/dist_tuto.rst",
+          "size_bytes": 28060,
+          "git_blob_sha1": "cebc986a190fbb344845e2d6c7e7af257e7a367c",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/dqn_with_rnn_tutorial.py",
+          "size_bytes": 18205,
+          "git_blob_sha1": "bcc484f0a0060c03c26c0ba1e49b2229572f2d58",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/ensembling.py",
+          "size_bytes": 7062,
+          "git_blob_sha1": "cb2f42df68524c174cbe06ab29b80d25699c8d1a",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/forward_ad_usage.py",
+          "size_bytes": 10269,
+          "git_blob_sha1": "10965d64ab972383510f9dde24670fbf5707a68f",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/fx_profiling_tutorial.py",
+          "size_bytes": 10696,
+          "git_blob_sha1": "7f31338d002b8138f8eeda5e3d928d7312d67c0a",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/inductor_debug_cpu.py",
+          "size_bytes": 31146,
+          "git_blob_sha1": "8835a87bfecaa73de65b9cc5e89d36dd8d71ba47",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/intermediate_data_loading_tutorial.py",
+          "size_bytes": 28976,
+          "git_blob_sha1": "36e504b5e9525a35ad2b92122e4546b802d6a6b8",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/jacobians_hessians.py",
+          "size_bytes": 13559,
+          "git_blob_sha1": "b8b96c30a3e9d8fb66a2e644dffcc402859146b9",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/memory_format_tutorial.py",
+          "size_bytes": 19131,
+          "git_blob_sha1": "b3e3c04cfe2f4362f44bfc571d8ee187fbf84ce5",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/mnist_train_nas.py",
+          "size_bytes": 5590,
+          "git_blob_sha1": "4ae6d894fce840070049ec9b2d6b7d6aefb3ddc5",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/monarch_distributed_tutorial.rst",
+          "size_bytes": 17866,
+          "git_blob_sha1": "c6bdf66784b4316548e6c8ce69bc135e9759260b",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/neural_tangent_kernels.py",
+          "size_bytes": 10434,
+          "git_blob_sha1": "d70d5c5dca3b260884255b3c347048f52e926547",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/nlp_from_scratch_index.rst",
+          "size_bytes": 1757,
+          "git_blob_sha1": "95f70746cbc089979d16be3c537545b39612e893",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/optimizer_step_in_backward_tutorial.py",
+          "size_bytes": 13069,
+          "git_blob_sha1": "fd72f733c5063d2478314a586fa6d731624c57c6",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/parametrizations.py",
+          "size_bytes": 17802,
+          "git_blob_sha1": "bfd86e8b1e8bfde8e07df2723a95749c8c71459b",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/per_sample_grads.py",
+          "size_bytes": 8878,
+          "git_blob_sha1": "a5ece9303fc49151b1c9704511d481f78700f630",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/pinmem_nonblock.py",
+          "size_bytes": 31606,
+          "git_blob_sha1": "19ac2ce3f4153a4a389a74c84cddd5c791c82334",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/pipelining_tutorial.rst",
+          "size_bytes": 10620,
+          "git_blob_sha1": "63170e6064d421e91725252e007ffca496b17144",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/process_group_cpp_extension_tutorial.rst",
+          "size_bytes": 12327,
+          "git_blob_sha1": "3c72a9e319bb9e9a5302b91612ee91c68b70edf7",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/pruning_tutorial.py",
+          "size_bytes": 17049,
+          "git_blob_sha1": "346200502d525dd648ae2e6ac57088cfd86d7144",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/realtime_rpi.rst",
+          "size_bytes": 13574,
+          "git_blob_sha1": "2e00b68d2f1c0985f5fd47282907be208ae82d6f",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/reinforcement_ppo.py",
+          "size_bytes": 31593,
+          "git_blob_sha1": "c707c0ebb194da0b855f8c74a855431a6def893c",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/reinforcement_q_learning.py",
+          "size_bytes": 18073,
+          "git_blob_sha1": "1e50fcb3673168220f69dbf6b9cc6918b563d1de",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/scaled_dot_product_attention_tutorial.py",
+          "size_bytes": 17232,
+          "git_blob_sha1": "35b1ba7be4eef30afdda3c7e5fe067b87675a009",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/spatial_transformer_tutorial.py",
+          "size_bytes": 8560,
+          "git_blob_sha1": "99efe41b39bab0491ae7690bc966f79b684d2c39",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/tensorboard_tutorial.rst",
+          "size_bytes": 14586,
+          "git_blob_sha1": "d599dd098c5122b25eda4f2764be2eb9bc27d2a9",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/torch_compile_conv_bn_fuser.py",
+          "size_bytes": 10973,
+          "git_blob_sha1": "e057d1454997446a8b76cf366863fb9a9f7a8ce3",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/torch_compile_full_example.py",
+          "size_bytes": 8600,
+          "git_blob_sha1": "84e8f74e7672f1ddc2b9b0dcc534c7a23a1aceef",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/torch_compile_tutorial.py",
+          "size_bytes": 14553,
+          "git_blob_sha1": "7f88437a3c8abebda94238a22d37c4f6ee30ab31",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/torch_export_tutorial.py",
+          "size_bytes": 49831,
+          "git_blob_sha1": "3c2fa67bb91ffda9a07658111ff3bcdf840196ea",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/torchrec_intro_tutorial.py",
+          "size_bytes": 38520,
+          "git_blob_sha1": "81b7663c110b0bf25428d05764a676757868feb5",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/torchvision_tutorial.py",
+          "size_bytes": 20664,
+          "git_blob_sha1": "a19d393043666f85b8215942fd15eb3370a6ed79",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/transformer_building_blocks.py",
+          "size_bytes": 34242,
+          "git_blob_sha1": "decaf0602f76ffee40ebf5fa35d3cfed1be5061f",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/variable_length_attention_tutorial.py",
+          "size_bytes": 13996,
+          "git_blob_sha1": "7c452b954645c0346fe12a09c51d10daf7e8285f",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "intermediate_source/visualizing_gradients_tutorial.py",
+          "size_bytes": 10680,
+          "git_blob_sha1": "ff78fa3f01a6943e79312bae5b302e8092fe9bd2",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/compiling_optimizer.rst",
+          "size_bytes": 2870,
+          "git_blob_sha1": "951495ca4fa08e7d4447540b4d83c2b054273c55",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/compiling_optimizer_lr_scheduler.py",
+          "size_bytes": 4000,
+          "git_blob_sha1": "c04027294034acb2187a5d227b5ac320d951e945",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/debug_mode_tutorial.py",
+          "size_bytes": 9288,
+          "git_blob_sha1": "bfcc8a0540569d3671e231ca143e02d19fe42dfe",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/distributed_async_checkpoint_recipe.rst",
+          "size_bytes": 18059,
+          "git_blob_sha1": "a3a39faa1e8fe136fc67c6054bc46d8412be70c9",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/distributed_checkpoint_recipe.rst",
+          "size_bytes": 13907,
+          "git_blob_sha1": "de31d430402d3026b33196c64ecac9cad4aa2d9b",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/distributed_comm_debug_mode.rst",
+          "size_bytes": 7567,
+          "git_blob_sha1": "dc1a6e3e56509c0e73caa4864e6908978669aef4",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/distributed_device_mesh.rst",
+          "size_bytes": 8071,
+          "git_blob_sha1": "3a04b8de4bfbd51e9a06af9be9222bc61017f656",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/foreach_map.py",
+          "size_bytes": 7472,
+          "git_blob_sha1": "0225a77e279fbef8726c22072e4a4d9ec7f08521",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/profile_with_itt.rst",
+          "size_bytes": 10592,
+          "git_blob_sha1": "566fd614f22e6ef1f32ed1009f4cc48c0a813084",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/Captum_Recipe.py",
+          "size_bytes": 7177,
+          "git_blob_sha1": "11fdc24429c703d66daa0a7cb49882c1b19e9842",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/amp_recipe.py",
+          "size_bytes": 16261,
+          "git_blob_sha1": "91ce19a93a963250802f6e3e3c74e55b9e514fdc",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/benchmark.py",
+          "size_bytes": 34840,
+          "git_blob_sha1": "96fdf109bde91763dcc35622db7020c7d47609c9",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/changing_default_device.py",
+          "size_bytes": 1409,
+          "git_blob_sha1": "103560fd743e5d84f1a29f47bd1d2ad9db852088",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/defining_a_neural_network.py",
+          "size_bytes": 6106,
+          "git_blob_sha1": "da58a1c57526ba8a691c72ab718031a15ec312c1",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/module_load_state_dict_tips.py",
+          "size_bytes": 7881,
+          "git_blob_sha1": "70e9830cb3c2ac5a4e9541722df30e6b5858c9da",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/profiler_recipe.py",
+          "size_bytes": 23397,
+          "git_blob_sha1": "ef0471e75def56e674e8889d5a3adac216e56cdc",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/reasoning_about_shapes.py",
+          "size_bytes": 2707,
+          "git_blob_sha1": "12c85dcb44753f5ff37c11791828a63e61aa0c5b",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/swap_tensors.py",
+          "size_bytes": 11451,
+          "git_blob_sha1": "d3b90c6ebea47b844e8766f1a624dfacf823029d",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/tensorboard_with_pytorch.py",
+          "size_bytes": 4006,
+          "git_blob_sha1": "aa0e557bd3fa70c95eaa3267686e3d0c0637ecd5",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/timer_quick_start.py",
+          "size_bytes": 15471,
+          "git_blob_sha1": "d6b79e094c7de5afd5edc1125b163f5d9ee8082d",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/tuning_guide.py",
+          "size_bytes": 30677,
+          "git_blob_sha1": "dd13b47a6ddcb2be6b0aed445dfdbf27b4adf589",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/warmstarting_model_using_parameters_from_a_different_model.py",
+          "size_bytes": 4423,
+          "git_blob_sha1": "a0752bfc67de936cdeb8e6100d97a0670ed34d0f",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/what_is_state_dict.py",
+          "size_bytes": 4277,
+          "git_blob_sha1": "bd9b1d31b62970d6e079fa18f8efac6f619c2cce",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/recipes/zeroing_out_gradients.py",
+          "size_bytes": 6656,
+          "git_blob_sha1": "a4f80354961c3bbba97b78c825344d0573c6bc6f",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/regional_aot.py",
+          "size_bytes": 9202,
+          "git_blob_sha1": "cee8465d9bcf5def6f1748a61042d25d757b278b",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/regional_compilation.py",
+          "size_bytes": 6803,
+          "git_blob_sha1": "0a665e04b52de7bf772bb5841880d68053954450",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/torch_compile_caching_configuration_tutorial.rst",
+          "size_bytes": 5517,
+          "git_blob_sha1": "21565d0562d32fcec4ce7110b607c402677ab2fe",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/torch_compile_caching_tutorial.rst",
+          "size_bytes": 5290,
+          "git_blob_sha1": "e846817cbc08bbb2dfdbe0b26f737ce59f6378fa",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/torch_compile_torch_function_modes.py",
+          "size_bytes": 2781,
+          "git_blob_sha1": "7808579563e326eaec107239e1fd024c2a1a3d08",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/torch_compile_user_defined_triton_kernel_tutorial.py",
+          "size_bytes": 13122,
+          "git_blob_sha1": "5131068b99d6a3e666f8412146666471d63cd52b",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/torch_compiler_set_stance_tutorial.py",
+          "size_bytes": 7320,
+          "git_blob_sha1": "56b338db801a2f3c7b296bf0425352ba04b0cc04",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/torch_export_aoti_python.py",
+          "size_bytes": 11405,
+          "git_blob_sha1": "c0cbb7e2800ed42d7037694bd8d89fc61ec78e08",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/torch_export_challenges_solutions.rst",
+          "size_bytes": 16145,
+          "git_blob_sha1": "afc1b1d75874d14822a8c4741603ff7a8badd315",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/torch_logs.py",
+          "size_bytes": 2948,
+          "git_blob_sha1": "b5c3f0bd8ac8ae10db0647f899883cf5a16c5341",
+          "extension": ".py",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/xeon_run_cpu.rst",
+          "size_bytes": 15134,
+          "git_blob_sha1": "9ff14be08e35f5df4ba3f74a246fcf5675c4d65b",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "recipes_source/zero_redundancy_optimizer.rst",
+          "size_bytes": 6521,
+          "git_blob_sha1": "bfc076d58e708a69aaca42c3e1c2732ffe0d8fdf",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        }
+      ],
+      "document_contents_downloaded": false,
+      "document_license_verified": false,
+      "content_screening_completed": false,
+      "privacy_screening_completed": false,
+      "training_ready": false
+    },
+    {
+      "name": "huggingface_course",
+      "repository": "huggingface/course",
+      "revision": "8b893f0ede6c781045692a7f892f25a0c92b4805",
+      "repository_tree_sha": "8b893f0ede6c781045692a7f892f25a0c92b4805",
+      "expected_license": "Apache-2.0",
+      "license_evidence": [
+        {
+          "path": "LICENSE",
+          "source_url": "https://raw.githubusercontent.com/huggingface/course/8b893f0ede6c781045692a7f892f25a0c92b4805/LICENSE",
+          "local_path": "<project-root>\\YouTubeGPT\\data\\natural\\vetted\\provenance\\technical\\huggingface_course\\LICENSE",
+          "size_bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "git_blob_sha1": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "integrity_verified": true
+        }
+      ],
+      "additional_license_notice_paths": [],
+      "repository_files": 1444,
+      "candidate_files": 104,
+      "candidate_bytes": 1310689,
+      "candidates": [
+        {
+          "path": "chapters/en/chapter0/1.mdx",
+          "size_bytes": 6028,
+          "git_blob_sha1": "40e21bf91c206d501e6c948c0e5e5c97a373fc09",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter1/1.mdx",
+          "size_bytes": 21652,
+          "git_blob_sha1": "9294f9af1060cde6f4e018cab34f6ba7bc9054df",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter1/10.mdx",
+          "size_bytes": 3519,
+          "git_blob_sha1": "b5d646a3cfca2e4935e88bbe25f9133c1c0580a3",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter1/11.mdx",
+          "size_bytes": 617,
+          "git_blob_sha1": "dddddf2717b22743aad1157e9f1c8e6503b1e08f",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter1/2.mdx",
+          "size_bytes": 4733,
+          "git_blob_sha1": "ebfb179a46bd1e22d7b4673482aa7117b452d14e",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter1/3.mdx",
+          "size_bytes": 19203,
+          "git_blob_sha1": "7efc4ef8ed2868321fd9a576b9f51193129804fa",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter1/4.mdx",
+          "size_bytes": 19030,
+          "git_blob_sha1": "7500f6376ecaa95a98a31b9c14c469133732c6c1",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter1/5.mdx",
+          "size_bytes": 23916,
+          "git_blob_sha1": "f00f6643b44a9746ec2df0df491312ef3ab548a7",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter1/6.mdx",
+          "size_bytes": 13108,
+          "git_blob_sha1": "08e306e434a679cac3953c0cf66d7c4dbc06cd6d",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter1/7.mdx",
+          "size_bytes": 8782,
+          "git_blob_sha1": "ae770eaca92a60067c5ed73c538a24f5e98b86f1",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter1/8.mdx",
+          "size_bytes": 15487,
+          "git_blob_sha1": "6be1cb515da779c658e5e00d238f48dcb0c06a58",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter1/9.mdx",
+          "size_bytes": 2245,
+          "git_blob_sha1": "13f448a32b52cc92afcd58a495e67ca5aea6f045",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter10/1.mdx",
+          "size_bytes": 1612,
+          "git_blob_sha1": "4301620ccd46d7207ddbfaf384edbb85a5eda865",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter10/2.mdx",
+          "size_bytes": 2711,
+          "git_blob_sha1": "447ef04aab41dd7e6c77b585c0bc8c93acd03932",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter10/3.mdx",
+          "size_bytes": 5065,
+          "git_blob_sha1": "be70cc4693a5610432438fb51073e58ef7765981",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter10/4.mdx",
+          "size_bytes": 3399,
+          "git_blob_sha1": "59c845502952eb9931372f0b5f05b112a92b78cb",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter10/5.mdx",
+          "size_bytes": 2793,
+          "git_blob_sha1": "7a3b01f1b74fab5e1b81082115a05d6240b64238",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter10/6.mdx",
+          "size_bytes": 827,
+          "git_blob_sha1": "a65b9e3c83179bbf5461520002876c67fafec7c6",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter10/7.mdx",
+          "size_bytes": 6591,
+          "git_blob_sha1": "39214ed70d35922cc52ef09b32d076302dc46729",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter11/1.mdx",
+          "size_bytes": 2805,
+          "git_blob_sha1": "e6da9f28d30668ae15187dd4f55aac7ea841fda7",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter11/2.mdx",
+          "size_bytes": 9757,
+          "git_blob_sha1": "08b03f700c34663814a9afbbb3850244d93fc6c0",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter11/3.mdx",
+          "size_bytes": 16389,
+          "git_blob_sha1": "2967f7bbccd6fca66398e729ae2537bd049d8c9e",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter11/4.mdx",
+          "size_bytes": 9124,
+          "git_blob_sha1": "838cfff7500b183f6d9f53819590c8a98cad00e0",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter11/5.mdx",
+          "size_bytes": 13233,
+          "git_blob_sha1": "47952169889ca0e7e6bf6fa7773b0730983c6be9",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter11/6.mdx",
+          "size_bytes": 944,
+          "git_blob_sha1": "093de47d6b445d5f47557f6b219f90e80bc5da2a",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter11/7.mdx",
+          "size_bytes": 955,
+          "git_blob_sha1": "0e644ed8b41af40ab39da4f835a609e8b1ddfd8a",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter12/1.mdx",
+          "size_bytes": 4442,
+          "git_blob_sha1": "773f2c8088a470a9fd939efa7a6f4e9143f6fee9",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter12/2.mdx",
+          "size_bytes": 15230,
+          "git_blob_sha1": "0d47439679ad5e29dc0d6cbf82c04b525934f2c7",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter12/3.mdx",
+          "size_bytes": 19614,
+          "git_blob_sha1": "fd9d5583d8f72e592934431662c8e68da36ab345",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter12/3b.mdx",
+          "size_bytes": 20114,
+          "git_blob_sha1": "a849c0b9d6cbe7f484dfef2b7a50ef5c296fceb9",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter12/4.mdx",
+          "size_bytes": 8374,
+          "git_blob_sha1": "769bb561cbb13852c645327a48a9ff2177647745",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter12/5.mdx",
+          "size_bytes": 8537,
+          "git_blob_sha1": "a00b205cde54dfcdeaa6557d2e033443b14e913a",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter12/6.mdx",
+          "size_bytes": 12131,
+          "git_blob_sha1": "7a60ea6e9f1440e8eac995de42bba0459db45431",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter12/7.mdx",
+          "size_bytes": 696,
+          "git_blob_sha1": "32dfc2067e64904d7e50b984b932b8ae1fd2be03",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter2/1.mdx",
+          "size_bytes": 2578,
+          "git_blob_sha1": "a298aecc82c5d775a455ff3ccffe72664128b984",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter2/2.mdx",
+          "size_bytes": 12245,
+          "git_blob_sha1": "b47928a1c17d2c8a42a218f71cf7ebf621f6ea88",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter2/3.mdx",
+          "size_bytes": 12533,
+          "git_blob_sha1": "cf6309eb11345e5349e74d78fab6bb4dd9fd5b2b",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter2/4.mdx",
+          "size_bytes": 13205,
+          "git_blob_sha1": "024af4860737841b4e219096d93478bd31e4b9b9",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter2/5.mdx",
+          "size_bytes": 8815,
+          "git_blob_sha1": "8040813e6220160950b9f25a271e06aeae353cb6",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter2/6.mdx",
+          "size_bytes": 5721,
+          "git_blob_sha1": "3a0dac876f3fb827f0c43ad3fa8a239c414e4478",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter2/7.mdx",
+          "size_bytes": 886,
+          "git_blob_sha1": "657aa28e959a721e5eba374446de68ec80375389",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter2/8.mdx",
+          "size_bytes": 26649,
+          "git_blob_sha1": "84436e81b26daddd0ffb9d7a86d7ea0dd0a87676",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter2/9.mdx",
+          "size_bytes": 8801,
+          "git_blob_sha1": "1a375422a28bc53b4f6e6227479bfcbe56b9cb6e",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter3/1.mdx",
+          "size_bytes": 2364,
+          "git_blob_sha1": "2776eb1c251010847e693620123d3c9a0c96c0f0",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter3/2.mdx",
+          "size_bytes": 22986,
+          "git_blob_sha1": "232441b846c5836b0b7fb76138e9b307d2cd6839",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter3/3.mdx",
+          "size_bytes": 17905,
+          "git_blob_sha1": "20c47152cc61c32e639b2e1bfbe68d81fe907ff1",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter3/4.mdx",
+          "size_bytes": 22896,
+          "git_blob_sha1": "2bbcb8e574f52ae666632d0e562f2d1af4b810dc",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter3/5.mdx",
+          "size_bytes": 19961,
+          "git_blob_sha1": "c402879c422f62edfe77609a93861a294595270b",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter3/6.mdx",
+          "size_bytes": 2770,
+          "git_blob_sha1": "cb05477c1450885f5621d284f88cf2ed54c1287d",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter3/7.mdx",
+          "size_bytes": 844,
+          "git_blob_sha1": "ffb970e4031b067d37728f501976a581be45b798",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter4/1.mdx",
+          "size_bytes": 1904,
+          "git_blob_sha1": "783b32bf09d7a03fb9994638ffced444508c48aa",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter4/2.mdx",
+          "size_bytes": 5131,
+          "git_blob_sha1": "e1fe5bebbfff1921b221813f83f3a4db74ea482d",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter4/3.mdx",
+          "size_bytes": 26448,
+          "git_blob_sha1": "586cf03f094ff15cf69bb82120a09e588486ee79",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter4/4.mdx",
+          "size_bytes": 5879,
+          "git_blob_sha1": "15a38ecbb83df1d69e704eae25a9beeebfbfc860",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter4/5.mdx",
+          "size_bytes": 906,
+          "git_blob_sha1": "ca86827164828197ba1e12530a6a342cb235ce92",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter4/6.mdx",
+          "size_bytes": 6938,
+          "git_blob_sha1": "f52d064ebe70190ffd6eaaa6ae16ffd3c9a8f26d",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter5/1.mdx",
+          "size_bytes": 1141,
+          "git_blob_sha1": "4a1751fa6653cc0a4f258a92791219c25e1341c9",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter5/2.mdx",
+          "size_bytes": 8609,
+          "git_blob_sha1": "ba7471279eaa56fb5e7e603a73ea2d4b0af51407",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter5/3.mdx",
+          "size_bytes": 34908,
+          "git_blob_sha1": "88faf83e30cf64a245352851aa104d424a1ec9e6",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter5/4.mdx",
+          "size_bytes": 16915,
+          "git_blob_sha1": "1fdd4e031804f382214b303fb1f22c44fc96bd25",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter5/5.mdx",
+          "size_bytes": 24175,
+          "git_blob_sha1": "aae856d22ab28488bd616d0dcd3a576fedfa6d14",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter5/6.mdx",
+          "size_bytes": 21712,
+          "git_blob_sha1": "e7dfbbf49b784854149f76a655f65492d11499ca",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter5/7.mdx",
+          "size_bytes": 1018,
+          "git_blob_sha1": "50ccc65bec80fc583a373ab640b01ea2da0aa5f8",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter5/8.mdx",
+          "size_bytes": 8813,
+          "git_blob_sha1": "27addf6b6402f16c1c63c2697136e4579d899af9",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter6/1.mdx",
+          "size_bytes": 1804,
+          "git_blob_sha1": "ce50bfd4e804b230a208b62d603a0398afa751f5",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter6/10.mdx",
+          "size_bytes": 11053,
+          "git_blob_sha1": "e1d55634d9a6a10bc39bacd54a29a642110560d3",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter6/2.mdx",
+          "size_bytes": 15166,
+          "git_blob_sha1": "cd50a0c85e6758bae4ad895b4829019c02fee230",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter6/3.mdx",
+          "size_bytes": 22873,
+          "git_blob_sha1": "e3e5ee182119b2eb4d7e184b1f96cef6e586291b",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter6/3b.mdx",
+          "size_bytes": 24086,
+          "git_blob_sha1": "4fbdea5c1cc440361707c579f2559b716421ba29",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter6/4.mdx",
+          "size_bytes": 8101,
+          "git_blob_sha1": "5008699c6979a3ef73d137ec399affef6c89046f",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter6/5.mdx",
+          "size_bytes": 14057,
+          "git_blob_sha1": "e8375d2c9203cb590dd10522ebc9e313de2563ca",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter6/6.mdx",
+          "size_bytes": 15044,
+          "git_blob_sha1": "96957b7637c57b7e616b5e6da0c2d0b1d8c36af5",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter6/7.mdx",
+          "size_bytes": 18459,
+          "git_blob_sha1": "deb1c9ee4cec69089a49a1124f96dfcf09d35118",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter6/8.mdx",
+          "size_bytes": 23708,
+          "git_blob_sha1": "71bcafbe287c300323430cef0e1f0d4737ac4a3e",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter6/9.mdx",
+          "size_bytes": 603,
+          "git_blob_sha1": "288c4864bd468a52206290610e0aea9f08cf9148",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter7/1.mdx",
+          "size_bytes": 2396,
+          "git_blob_sha1": "068cc90aeef56227367946d8ca322922baac07f5",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter7/2.mdx",
+          "size_bytes": 44342,
+          "git_blob_sha1": "65845cbb0db7eabb90febe5988ac1b4673eff95f",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter7/3.mdx",
+          "size_bytes": 50933,
+          "git_blob_sha1": "1707e7113b19e40fc3c1a228dbbdde554e540b23",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter7/4.mdx",
+          "size_bytes": 44468,
+          "git_blob_sha1": "9414cf34d23019358b75d5e7fccf60016bda5393",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter7/5.mdx",
+          "size_bytes": 59313,
+          "git_blob_sha1": "869c65e44e73217a1370951e5afd18abf7adc474",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter7/6.mdx",
+          "size_bytes": 39301,
+          "git_blob_sha1": "ebe5c1863cc6ff30079d921b6b4f5323cb26c887",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter7/7.mdx",
+          "size_bytes": 58138,
+          "git_blob_sha1": "b708071f37469e459c5dd5b9eade3c7934052f36",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter7/8.mdx",
+          "size_bytes": 2441,
+          "git_blob_sha1": "1b1850d8403f9a4400a2e9da5945d0cbb43c1ad9",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter7/9.mdx",
+          "size_bytes": 11924,
+          "git_blob_sha1": "cb517efbf7d24247aee45524ed6a790d2f692900",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter8/1.mdx",
+          "size_bytes": 1061,
+          "git_blob_sha1": "6abff60afd8eb249586725b0673d2ae0adf715b4",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter8/2.mdx",
+          "size_bytes": 19917,
+          "git_blob_sha1": "0eebe3b233bc43e7fc5e274585df9c0242d40a46",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter8/3.mdx",
+          "size_bytes": 12772,
+          "git_blob_sha1": "b9a9aab46d91f1bf27a4ef2e7acb29fb688f292d",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter8/4.mdx",
+          "size_bytes": 34353,
+          "git_blob_sha1": "888073f40302bccc0ffaeeb2c87fc7b2a71ffe94",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter8/4_tf.mdx",
+          "size_bytes": 32520,
+          "git_blob_sha1": "9358bcba9ee6d62e0d4b7c209c44838c569e85e1",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter8/5.mdx",
+          "size_bytes": 7022,
+          "git_blob_sha1": "d6220fd04793bc50694d00317f4d698de7f30f3c",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter8/6.mdx",
+          "size_bytes": 632,
+          "git_blob_sha1": "f4c088714cc3a43ff1403ed14e97305f3b6c48b0",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter8/7.mdx",
+          "size_bytes": 8849,
+          "git_blob_sha1": "42b075e7a972e8dfbfa452c6bded83e65f409020",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter9/1.mdx",
+          "size_bytes": 3856,
+          "git_blob_sha1": "e75ab7f0ff8608d696030a7c4aac6467f2cdaa7a",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter9/2.mdx",
+          "size_bytes": 6448,
+          "git_blob_sha1": "82081783d9b292ecbf6e835d89fac55021edd1e6",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter9/3.mdx",
+          "size_bytes": 9162,
+          "git_blob_sha1": "ac62b2dc4ac0b180c7bacfc0083a3729d9319f96",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter9/4.mdx",
+          "size_bytes": 9651,
+          "git_blob_sha1": "912d5986d9ec66dffbb9fe9503ec43a85f24c586",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter9/5.mdx",
+          "size_bytes": 4998,
+          "git_blob_sha1": "4e1797c7aaecadfe2efea562eb63416c7cf55074",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter9/6.mdx",
+          "size_bytes": 5876,
+          "git_blob_sha1": "e47d255415b08c281abbf098a064c0b1e1e48ca8",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter9/7.mdx",
+          "size_bytes": 14515,
+          "git_blob_sha1": "c315c979a8e027d98f22b8afbd14e8da8bada67c",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter9/8.mdx",
+          "size_bytes": 1280,
+          "git_blob_sha1": "4b5e5d9241efd65d598241ce363c7048044852f5",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/chapter9/9.mdx",
+          "size_bytes": 7408,
+          "git_blob_sha1": "f222df4ecd2fbb4d18a612d5f867db58c0a95d75",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/events/1.mdx",
+          "size_bytes": 1633,
+          "git_blob_sha1": "a4ef96fd7a624479b6ce51f87f484144b31715bf",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/events/2.mdx",
+          "size_bytes": 10148,
+          "git_blob_sha1": "076a7e7345e220ba7490c58d72255ddb1b191eed",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "chapters/en/events/3.mdx",
+          "size_bytes": 1059,
+          "git_blob_sha1": "2f7e69063c6e92be328f9981e03dcd559cce850c",
+          "extension": ".mdx",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        }
+      ],
+      "document_contents_downloaded": false,
+      "document_license_verified": false,
+      "content_screening_completed": false,
+      "privacy_screening_completed": false,
+      "training_ready": false
+    },
+    {
+      "name": "scikit_learn",
+      "repository": "scikit-learn/scikit-learn",
+      "revision": "9deb6ca850767192f78281d451c35620365910e4",
+      "repository_tree_sha": "9deb6ca850767192f78281d451c35620365910e4",
+      "expected_license": "BSD-3-Clause",
+      "license_evidence": [
+        {
+          "path": "COPYING",
+          "source_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/9deb6ca850767192f78281d451c35620365910e4/COPYING",
+          "local_path": "<project-root>\\YouTubeGPT\\data\\natural\\vetted\\provenance\\technical\\scikit_learn\\COPYING",
+          "size_bytes": 1532,
+          "sha256": "50d6a9d340f19ab355609917993114daf5f47e3161067bcf34955bbd05cd9cb0",
+          "git_blob_sha1": "3d7ee432c15b685eaa654b6abe8f8e3ea8126a8d",
+          "integrity_verified": true
+        }
+      ],
+      "additional_license_notice_paths": [
+        "build_tools/wheels/LICENSE_linux.txt",
+        "build_tools/wheels/LICENSE_macos.txt",
+        "build_tools/wheels/LICENSE_windows.txt",
+        "sklearn/externals/array_api_compat/LICENSE",
+        "sklearn/externals/array_api_extra/LICENSE",
+        "sklearn/svm/src/liblinear/COPYRIGHT"
+      ],
+      "repository_files": 1896,
+      "candidate_files": 44,
+      "candidate_bytes": 1158146,
+      "candidates": [
+        {
+          "path": "doc/modules/array_api.rst",
+          "size_bytes": 21362,
+          "git_blob_sha1": "422670aaea49ef778a8ac8a7dd4590cc545c8870",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/biclustering.rst",
+          "size_bytes": 11773,
+          "git_blob_sha1": "41c2316c753adac9ee045374b35c5c55a32f3a1c",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/calibration.rst",
+          "size_bytes": 19452,
+          "git_blob_sha1": "3ff09cdaa9806de6f276047d343bdda27f7cc9ab",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/classification_threshold.rst",
+          "size_bytes": 8759,
+          "git_blob_sha1": "48f4d04c08f28eb308e9f60c7004c543d37424cd",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/clustering.rst",
+          "size_bytes": 94684,
+          "git_blob_sha1": "d6138c08301cd68e006d28dfe60200b869ad74a6",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/compose.rst",
+          "size_bytes": 24760,
+          "git_blob_sha1": "6c5943b82d2a7d7f3aa8a788298d6380c2bce354",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/covariance.rst",
+          "size_bytes": 14729,
+          "git_blob_sha1": "98c5b7a8d88a6d798e32c9990f5435c5303d9def",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/cross_decomposition.rst",
+          "size_bytes": 8913,
+          "git_blob_sha1": "01722cbd07ab6c57eacc2481d660d129dfd92a5f",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/cross_validation.rst",
+          "size_bytes": 42081,
+          "git_blob_sha1": "24478cf7ecf5f26445c72bf9e6122daa5f098f2b",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/decomposition.rst",
+          "size_bytes": 47000,
+          "git_blob_sha1": "e2051725596bc35bd6ee950041a3d4cd05c9d539",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/density.rst",
+          "size_bytes": 7865,
+          "git_blob_sha1": "8c8c0b78c199092174c5628d4803cb09587c59df",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/df_output_transform.rst",
+          "size_bytes": 5663,
+          "git_blob_sha1": "a3d35adb93a1901388f747c3039e8f2771d613c4",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/ensemble.rst",
+          "size_bytes": 74753,
+          "git_blob_sha1": "8efaee48b9fbb362af837acb20ecea1fe4204010",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/feature_extraction.rst",
+          "size_bytes": 44990,
+          "git_blob_sha1": "e3b4a9bfb75b69a92d790db4df24dd2b45eabeb4",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/feature_selection.rst",
+          "size_bytes": 14761,
+          "git_blob_sha1": "92e8df332887d78f1778e564db09595e9e0f1474",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/gaussian_process.rst",
+          "size_bytes": 25323,
+          "git_blob_sha1": "62b5f6f10201446101000e3008a1cb71710713d0",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/grid_search.rst",
+          "size_bytes": 34748,
+          "git_blob_sha1": "d85c47dd9fa2001fcc98ca30afacadd138ab26e5",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/impute.rst",
+          "size_bytes": 18898,
+          "git_blob_sha1": "4dc54414fe75dde64b88be8bb38485c6724cc3af",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/isotonic.rst",
+          "size_bytes": 1400,
+          "git_blob_sha1": "50fbdb24e72c734434b320d02f6e0810fd51c070",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/kernel_approximation.rst",
+          "size_bytes": 14098,
+          "git_blob_sha1": "334aecc9ac7f630ed6848108b0121e171d9726e3",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/kernel_ridge.rst",
+          "size_bytes": 3337,
+          "git_blob_sha1": "64267f4233a53ba961c12fa4e84991b6bde12859",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/lda_qda.rst",
+          "size_bytes": 12558,
+          "git_blob_sha1": "70f92d76497bcb0572840831c637cf5d18c7af75",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/learning_curve.rst",
+          "size_bytes": 8087,
+          "git_blob_sha1": "6dca0a29af7cb24684d8998d520843dc327520aa",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/linear_model.rst",
+          "size_bytes": 97071,
+          "git_blob_sha1": "33eb999eca66d2dae142ccd51aba924072dd5d6f",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/manifold.rst",
+          "size_bytes": 32279,
+          "git_blob_sha1": "e04ef6b9187f03040a65dbc822f5a34c97425163",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/metrics.rst",
+          "size_bytes": 7696,
+          "git_blob_sha1": "f65d86a758b0394a931e01cbbbf0428b5b243c1d",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/mixture.rst",
+          "size_bytes": 16214,
+          "git_blob_sha1": "694bde784d61eb5054d12432df2a93a64b4fd21f",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/model_evaluation.rst",
+          "size_bytes": 136525,
+          "git_blob_sha1": "d3a0fce5d1f8345251e8c68bc75d088ae74c78e6",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/multiclass.rst",
+          "size_bytes": 26897,
+          "git_blob_sha1": "94ef1a4c7b6a5be0494c100ee9ea77e1f3148ea0",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/naive_bayes.rst",
+          "size_bytes": 11446,
+          "git_blob_sha1": "423c6fc8ae12653d1676a0133b68a8b94844c0ea",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/neighbors.rst",
+          "size_bytes": 38743,
+          "git_blob_sha1": "1f095383499b2f421bf4f1a2cf6e52b26586e0d0",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/neural_networks_supervised.rst",
+          "size_bytes": 15495,
+          "git_blob_sha1": "7f5560d147bef79d58fdb4a13208218e5d175a30",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/neural_networks_unsupervised.rst",
+          "size_bytes": 6382,
+          "git_blob_sha1": "7f6c0016d183be06b023a987c1a73c7821acd791",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/outlier_detection.rst",
+          "size_bytes": 19382,
+          "git_blob_sha1": "01f95df28f4bcf2bd806e24f5c9d1b9cf39d48b1",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/partial_dependence.rst",
+          "size_bytes": 13111,
+          "git_blob_sha1": "842f28baec5739dc06c13f6b0fa7d6ed5963562f",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/permutation_importance.rst",
+          "size_bytes": 10612,
+          "git_blob_sha1": "80bb5ef0eb6507e6004a570f4431009b80e75793",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/preprocessing.rst",
+          "size_bytes": 54361,
+          "git_blob_sha1": "4851a52933104a7d4a9037ee6c0929862a2f17c0",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/preprocessing_targets.rst",
+          "size_bytes": 3602,
+          "git_blob_sha1": "c0d3769b69263ed35219412eedf6d24a4b0fb4bc",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/random_projection.rst",
+          "size_bytes": 7834,
+          "git_blob_sha1": "ec437c60c7d4c72c9bb187c719b6a37a038ae151",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/semi_supervised.rst",
+          "size_bytes": 6739,
+          "git_blob_sha1": "aa11d8e06800825f0cd173288f3235904a959603",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/sgd.rst",
+          "size_bytes": 25457,
+          "git_blob_sha1": "8f6043521b82e1b0c567b5134e3108c77eefd8ef",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/svm.rst",
+          "size_bytes": 34882,
+          "git_blob_sha1": "3518962603ab145f98169231df1d06e426d99cb2",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/tree.rst",
+          "size_bytes": 31482,
+          "git_blob_sha1": "a1df8bf94dbca54fe6ba57adec8444825376d1d7",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "doc/modules/unsupervised_reduction.rst",
+          "size_bytes": 1942,
+          "git_blob_sha1": "12f3647454861aca1f530f61703b7b51aab08cb0",
+          "extension": ".rst",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        }
+      ],
+      "document_contents_downloaded": false,
+      "document_license_verified": false,
+      "content_screening_completed": false,
+      "privacy_screening_completed": false,
+      "training_ready": false
+    },
+    {
+      "name": "rust_book",
+      "repository": "rust-lang/book",
+      "revision": "c976903459e37407cfa6964530ea3469957b3549",
+      "repository_tree_sha": "c976903459e37407cfa6964530ea3469957b3549",
+      "expected_license": "MIT OR Apache-2.0",
+      "license_evidence": [
+        {
+          "path": "COPYRIGHT",
+          "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/COPYRIGHT",
+          "local_path": "<project-root>\\YouTubeGPT\\data\\natural\\vetted\\provenance\\technical\\rust_book\\COPYRIGHT",
+          "size_bytes": 219,
+          "sha256": "5acc946020b533f2ebfbbc87a35e56ab05dd48c269675cf20e289e0357e27fe8",
+          "git_blob_sha1": "0fc3ea43fea6a7d57b309ed05efc0804aee1d2a8",
+          "integrity_verified": true
+        },
+        {
+          "path": "LICENSE-MIT",
+          "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/LICENSE-MIT",
+          "local_path": "<project-root>\\YouTubeGPT\\data\\natural\\vetted\\provenance\\technical\\rust_book\\LICENSE-MIT",
+          "size_bytes": 1071,
+          "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720",
+          "git_blob_sha1": "25597d5838fa4cd7ff5c3c2bb1d1b4c3731eda7f",
+          "integrity_verified": true
+        },
+        {
+          "path": "LICENSE-APACHE",
+          "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/LICENSE-APACHE",
+          "local_path": "<project-root>\\YouTubeGPT\\data\\natural\\vetted\\provenance\\technical\\rust_book\\LICENSE-APACHE",
+          "size_bytes": 10847,
+          "sha256": "0f2763086f981043fb18879abfa15e75ecfc188219ef9eba4483f45ce7438e1c",
+          "git_blob_sha1": "38634daab005dcffd47d8a68bd958c809fe2b59a",
+          "integrity_verified": true
+        }
+      ],
+      "additional_license_notice_paths": [
+        "packages/trpl/LICENSE-APACHE",
+        "packages/trpl/LICENSE-MIT"
+      ],
+      "repository_files": 2654,
+      "candidate_files": 109,
+      "candidate_bytes": 1220607,
+      "candidates": [
+        {
+          "path": "src/SUMMARY.md",
+          "size_bytes": 7350,
+          "git_blob_sha1": "74584668186dcc85ac1df982480e650dfd1f8aa7",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/appendix-01-keywords.md",
+          "size_bytes": 5268,
+          "git_blob_sha1": "5d4716b934828fd2ba10107a70c5c1cbdab30d08",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/appendix-02-operators.md",
+          "size_bytes": 22595,
+          "git_blob_sha1": "e938b5e531234fedff2c469fabd634fd0ad25d0b",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/appendix-03-derivable-traits.md",
+          "size_bytes": 9870,
+          "git_blob_sha1": "1bcc1de9319bbae11f9b5922b42967d8fff76734",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/appendix-04-useful-development-tools.md",
+          "size_bytes": 5335,
+          "git_blob_sha1": "6719eaa26d6b51340b4c61b0f010eeb68ebda7f5",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/appendix-05-editions.md",
+          "size_bytes": 3075,
+          "git_blob_sha1": "ef210ce6a49dca1b496740b6a6c9b9631a4ce65d",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/appendix-06-translation.md",
+          "size_bytes": 1991,
+          "git_blob_sha1": "09339077579866b82b26eeff249b16a229302946",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/appendix-07-nightly-rust.md",
+          "size_bytes": 9050,
+          "git_blob_sha1": "7108441fa330cc02e359f88b373d6938c396cd56",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch00-00-introduction.md",
+          "size_bytes": 10839,
+          "git_blob_sha1": "4dfa272fcc54d5c3707735fdf5ac1dc174f19704",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch01-01-installation.md",
+          "size_bytes": 6660,
+          "git_blob_sha1": "a9e03f534aec9791f6b8200068376fa5678a576c",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch01-02-hello-world.md",
+          "size_bytes": 7690,
+          "git_blob_sha1": "a70b2db6d39201822c1e77379dca127d19e446d2",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch01-03-hello-cargo.md",
+          "size_bytes": 11025,
+          "git_blob_sha1": "70898e1180cd0c7a5af47e81809bee08b358bb49",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch02-00-guessing-game-tutorial.md",
+          "size_bytes": 40398,
+          "git_blob_sha1": "f118eb5455f20aa14128056733a0182869d816d8",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch03-00-common-programming-concepts.md",
+          "size_bytes": 1183,
+          "git_blob_sha1": "722a95fb11c24f6bb1b1e2f2f80cc00041ae13cd",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch03-01-variables-and-mutability.md",
+          "size_bytes": 9435,
+          "git_blob_sha1": "ed15afc0fd46a011578cdf41b3e4f03a5e3257fc",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch03-02-data-types.md",
+          "size_bytes": 17272,
+          "git_blob_sha1": "b95f01913d25096145df62f13cd67b903fa2d11b",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch03-03-how-functions-work.md",
+          "size_bytes": 10772,
+          "git_blob_sha1": "5f9e512da29756cecd3cc61ce8e4d2f653a75a43",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch03-04-comments.md",
+          "size_bytes": 1529,
+          "git_blob_sha1": "fdcdbd48a1f6b3fe2764f1ee3828dbbaf3acc6d8",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch03-05-control-flow.md",
+          "size_bytes": 17064,
+          "git_blob_sha1": "6bde6748fe27baf0aafcfb70b82b99ca340b06c7",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch04-01-what-is-ownership.md",
+          "size_bytes": 25352,
+          "git_blob_sha1": "aa8fc61b00c415da53ce62396ee2ff49c4cb2bb6",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch04-02-references-and-borrowing.md",
+          "size_bytes": 10608,
+          "git_blob_sha1": "8c37601d57cfe6cd1c9c4fe51c48dee18cf2c711",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch04-03-slices.md",
+          "size_bytes": 13237,
+          "git_blob_sha1": "7f145baf1d943371c460b46996621b28418d9736",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch05-00-structs.md",
+          "size_bytes": 859,
+          "git_blob_sha1": "4c0f7d35b9ffd406cf16fcc52542c49ad1991d22",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch05-01-defining-structs.md",
+          "size_bytes": 13693,
+          "git_blob_sha1": "66da9389568e8505e5cfd2611a087d251e7e273b",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch05-02-example-structs.md",
+          "size_bytes": 11585,
+          "git_blob_sha1": "fe59bb402e7a1d62f94c272adbb9987ecd8e2779",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch05-03-method-syntax.md",
+          "size_bytes": 12204,
+          "git_blob_sha1": "fe0c7e3a2fea2340c79d557b198cb07fa94ae5bc",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch06-00-enums.md",
+          "size_bytes": 670,
+          "git_blob_sha1": "982e62c2b4bc689d22535cdf4780fa21cc16d309",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch06-01-defining-an-enum.md",
+          "size_bytes": 15757,
+          "git_blob_sha1": "74e460d1e464693be3c7b9246b38d66489aa0aae",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch06-02-match.md",
+          "size_bytes": 12595,
+          "git_blob_sha1": "e96ec79ba39867da137efd4d963cdcbb33dfeda1",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch06-03-if-let.md",
+          "size_bytes": 6634,
+          "git_blob_sha1": "06b517e2ae2b72e5c9e40c5ff9aae85d6dfa84d4",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch07-00-managing-growing-projects-with-packages-crates-and-modules.md",
+          "size_bytes": 2970,
+          "git_blob_sha1": "8c6d7fb6631495ef7f6e27bc32c95bfa0345fe99",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch07-01-packages-and-crates.md",
+          "size_bytes": 3806,
+          "git_blob_sha1": "63e6d4142655c9601083608ebb31655aece3303d",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch07-02-defining-modules-to-control-scope-and-privacy.md",
+          "size_bytes": 8018,
+          "git_blob_sha1": "5dc3197e8257b951f1c7af2a72cadf0aeeb5c880",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch07-03-paths-for-referring-to-an-item-in-the-module-tree.md",
+          "size_bytes": 15311,
+          "git_blob_sha1": "d1249fc368f01c2310d834e5e7a646aa93a7d6c7",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch07-04-bringing-paths-into-scope-with-the-use-keyword.md",
+          "size_bytes": 13686,
+          "git_blob_sha1": "83820e2fee7945c9871f18c0613e4ef78d19ea1c",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch07-05-separating-modules-into-different-files.md",
+          "size_bytes": 6077,
+          "git_blob_sha1": "ed3f49f7b3246fdd3d3eb528c11cfe4152832c1d",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch08-00-common-collections.md",
+          "size_bytes": 1355,
+          "git_blob_sha1": "550ee2c0904e225aba46ba702b63dd69d46f5950",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch08-01-vectors.md",
+          "size_bytes": 11646,
+          "git_blob_sha1": "25b8f67bf76f9baf77712665f4b55e2543df291a",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch08-02-strings.md",
+          "size_bytes": 17635,
+          "git_blob_sha1": "7e73a9073e7d944474638577109eeecb116b897c",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch08-03-hash-maps.md",
+          "size_bytes": 11627,
+          "git_blob_sha1": "696216245f1274ffa97abb786235246628c5b1e2",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch09-00-error-handling.md",
+          "size_bytes": 1378,
+          "git_blob_sha1": "f32061c4ff6a2750b2b68ea768ea142f9e289663",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch09-01-unrecoverable-errors-with-panic.md",
+          "size_bytes": 8520,
+          "git_blob_sha1": "f74ad3206c0ece21e235117561c217ca9dfb590a",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch09-02-recoverable-errors-with-result.md",
+          "size_bytes": 26432,
+          "git_blob_sha1": "fa26509d7a910d71ca8080e11d87697565a37eaa",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch09-03-to-panic-or-not-to-panic.md",
+          "size_bytes": 13532,
+          "git_blob_sha1": "256c367f5fee96813bd3fee2abdc70044be4fcc7",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch10-00-generics.md",
+          "size_bytes": 5738,
+          "git_blob_sha1": "7e1055fdc6da7151589d119a142a8b9236782107",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch10-01-syntax.md",
+          "size_bytes": 14580,
+          "git_blob_sha1": "8a13a252e0ef1e5b65c50be39afe6fd7bf977483",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch10-02-traits.md",
+          "size_bytes": 18682,
+          "git_blob_sha1": "1698cda0d3eeba1fb6197887316d0fa62cab445e",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch10-03-lifetime-syntax.md",
+          "size_bytes": 30935,
+          "git_blob_sha1": "fc38d7415106494f003db0518bf8b4565c5e231a",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch11-00-testing.md",
+          "size_bytes": 1987,
+          "git_blob_sha1": "110d3d28b1b00fadb441a4a38aa9ab6fb1fb926a",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch11-01-writing-tests.md",
+          "size_bytes": 25511,
+          "git_blob_sha1": "e071b4c3295fe1689561a8236910a8b370bead09",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch11-02-running-tests.md",
+          "size_bytes": 8133,
+          "git_blob_sha1": "788ff64596763a1686478f0bb9fe5d3ff6ed3d05",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch11-03-test-organization.md",
+          "size_bytes": 12716,
+          "git_blob_sha1": "dad604f6d039e06b43c3ada875447411dfdbc476",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch12-00-an-io-project.md",
+          "size_bytes": 2497,
+          "git_blob_sha1": "67650f12de313c935c88f08b649d5e41f078c0fa",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch12-01-accepting-command-line-arguments.md",
+          "size_bytes": 6275,
+          "git_blob_sha1": "46f2f37f007f13bb2ce58740179e5abd55e4ab6f",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch12-02-reading-a-file.md",
+          "size_bytes": 2372,
+          "git_blob_sha1": "ce2eae5cc6a4741b2a04d2008acb24dea63c3a22",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch12-03-improving-error-handling-and-modularity.md",
+          "size_bytes": 25414,
+          "git_blob_sha1": "5d3db28dac75623cff6ed97d392deb9218792546",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch12-04-testing-the-librarys-functionality.md",
+          "size_bytes": 9800,
+          "git_blob_sha1": "b5b5e4d997d9998f561c02af070c0ff376270902",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch12-05-working-with-environment-variables.md",
+          "size_bytes": 9541,
+          "git_blob_sha1": "39c3dade8ac1624c43ad1afb8291445480d70efc",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch12-06-writing-to-stderr-instead-of-stdout.md",
+          "size_bytes": 4451,
+          "git_blob_sha1": "dcd55777b9ed90d04e842c23a07357a4ed2d5f83",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch13-00-functional-features.md",
+          "size_bytes": 1242,
+          "git_blob_sha1": "2ed6770a989450ecf392c5c173704ead53a317ce",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch13-01-closures.md",
+          "size_bytes": 20936,
+          "git_blob_sha1": "ecda1acff5cfecdcc955d1256c9f185e6b99dea4",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch13-02-iterators.md",
+          "size_bytes": 10151,
+          "git_blob_sha1": "cc51553dd90dd6d0b0707fc61740bf300d2c9ccc",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch13-03-improving-our-io-project.md",
+          "size_bytes": 9090,
+          "git_blob_sha1": "6bfeb97705ae85131e8813ba6d42c22ce188fda8",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch13-04-performance.md",
+          "size_bytes": 2871,
+          "git_blob_sha1": "cdc2f98fd4dde99c752d4ce636354a1a30a22628",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch14-00-more-about-cargo.md",
+          "size_bytes": 718,
+          "git_blob_sha1": "59408b8e9a616b283ee6929c993109138b5a9256",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch14-01-release-profiles.md",
+          "size_bytes": 3018,
+          "git_blob_sha1": "4bbb2d390a26d858bdaf0baaa77463216559dac5",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch14-02-publishing-to-crates-io.md",
+          "size_bytes": 21548,
+          "git_blob_sha1": "2af90dc9a1d97661731ea96c01910d1afc1b89f4",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch14-03-cargo-workspaces.md",
+          "size_bytes": 14191,
+          "git_blob_sha1": "16a1a26227eb3bca5a86c1875c08f0868bce75e4",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch14-04-installing-binaries.md",
+          "size_bytes": 2175,
+          "git_blob_sha1": "40fc633e6c4996545eb0e356d407ed6a545c365b",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch14-05-extending-cargo.md",
+          "size_bytes": 977,
+          "git_blob_sha1": "b351d7fff72aa30500d733bd91f5ac691f87278b",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch15-00-smart-pointers.md",
+          "size_bytes": 2687,
+          "git_blob_sha1": "8e0c0e89d8335a5233614edd6606b25969a5c9dc",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch15-01-box.md",
+          "size_bytes": 13269,
+          "git_blob_sha1": "723d2c9364b08b57a2f82ca0b1fdc06ca5121e4e",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch15-02-deref.md",
+          "size_bytes": 14476,
+          "git_blob_sha1": "7a8339602ae70f7075a56ddc6de32f97d89871f0",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch15-03-drop.md",
+          "size_bytes": 7158,
+          "git_blob_sha1": "58b244b77b7802b65bde6eb15e08657c762403ac",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch15-04-rc.md",
+          "size_bytes": 8911,
+          "git_blob_sha1": "9b5f7f86eb49d1937905a85ffd65922e4ba03f2a",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch15-05-interior-mutability.md",
+          "size_bytes": 18548,
+          "git_blob_sha1": "2bc04a770cbe1f4c5102dc1777c8064d5d5aa704",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch15-06-reference-cycles.md",
+          "size_bytes": 16080,
+          "git_blob_sha1": "1c11b02a4d206abe7f3d7d025528de2de2825bb7",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch16-00-concurrency.md",
+          "size_bytes": 3010,
+          "git_blob_sha1": "95b1562f1df7247d415a7a98b147f1675fe0c478",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch16-01-threads.md",
+          "size_bytes": 12564,
+          "git_blob_sha1": "6a1e3d40633dc1803a7ff5e1118695d27b746f3b",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch16-02-message-passing.md",
+          "size_bytes": 11867,
+          "git_blob_sha1": "75bb15724b89a474f3465ce4cab96ee420423b7f",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch16-03-shared-state.md",
+          "size_bytes": 12519,
+          "git_blob_sha1": "621f74b4089ac68353b5264b2ebbe098a668e8e0",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch16-04-extensible-concurrency-sync-and-send.md",
+          "size_bytes": 5153,
+          "git_blob_sha1": "a866b6174ff5d7a84eaa80c236f27634f3dea170",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch17-00-async-await.md",
+          "size_bytes": 9734,
+          "git_blob_sha1": "8564b1e41d1c701f6217c1321716625955f8c111",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch17-01-futures-and-syntax.md",
+          "size_bytes": 19958,
+          "git_blob_sha1": "4ac55c467a6174d2564abd5fd2e51423de65ef19",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch17-02-concurrency-with-async.md",
+          "size_bytes": 19550,
+          "git_blob_sha1": "783053702a2cb4b6dc584e77b7591c1fa1dbd2f2",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch17-03-more-futures.md",
+          "size_bytes": 10329,
+          "git_blob_sha1": "893385d585502a0d0e04b4fd9cfdedd639f7ecff",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch17-04-streams.md",
+          "size_bytes": 5159,
+          "git_blob_sha1": "b7cb2f543f4026744e0a419521430fbb41b574fa",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch17-05-traits-for-async.md",
+          "size_bytes": 27754,
+          "git_blob_sha1": "7f2b66bd4db768795ecd5e5c6531309efa4b51b7",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch17-06-futures-tasks-threads.md",
+          "size_bytes": 5828,
+          "git_blob_sha1": "a2d801c0f32c382613cee30fb8b4d5ab692a49cd",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch18-00-oop.md",
+          "size_bytes": 1004,
+          "git_blob_sha1": "b55c0cf0f30062ea13161654533636ca98fa92d8",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch18-01-what-is-oo.md",
+          "size_bytes": 8203,
+          "git_blob_sha1": "482c7fd756e6a63a137cf8d1230f991c78e9953f",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch18-02-trait-objects.md",
+          "size_bytes": 13160,
+          "git_blob_sha1": "aee4e1e1427cd3b749bb0168de6575cb81f0a08b",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch18-03-oo-design-patterns.md",
+          "size_bytes": 28054,
+          "git_blob_sha1": "e6e5943861596eece465934879b5793969446b84",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch19-00-patterns.md",
+          "size_bytes": 1436,
+          "git_blob_sha1": "ad6976ca77f9ecdaa50628acacd3dcd2eed6d635",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch19-01-all-the-places-for-patterns.md",
+          "size_bytes": 11039,
+          "git_blob_sha1": "1a6d21eb549669eb2bea087bb83cc101ff9630a4",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch19-02-refutability.md",
+          "size_bytes": 4380,
+          "git_blob_sha1": "8c71a330e40f8e0f85f9de5c19787659276b8be4",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch19-03-pattern-syntax.md",
+          "size_bytes": 27808,
+          "git_blob_sha1": "92a3cc40869ff5bca2a2f04d1315bd592f7364f9",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch20-00-advanced-features.md",
+          "size_bytes": 1178,
+          "git_blob_sha1": "6754bce3f198f1aa8be3af3febe18de1b3544ffe",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch20-01-unsafe-rust.md",
+          "size_bytes": 28212,
+          "git_blob_sha1": "12f9fb6f271d5f87f53847b183bfed6f135efab6",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch20-02-advanced-traits.md",
+          "size_bytes": 22062,
+          "git_blob_sha1": "a16d5c83477f68a68a9159fd4d68e05c214f321c",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch20-03-advanced-types.md",
+          "size_bytes": 14389,
+          "git_blob_sha1": "ec6ca1c348eba4f28e1ce88c306c53cd5231fff2",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch20-04-advanced-functions-and-closures.md",
+          "size_bytes": 8215,
+          "git_blob_sha1": "72aa6a25b269afaa8572d11b5722363065c3df23",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch20-05-macros.md",
+          "size_bytes": 24927,
+          "git_blob_sha1": "6d2e48f5a295d1d7d774e422eebce4def3431bca",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch21-00-final-project-a-web-server.md",
+          "size_bytes": 2123,
+          "git_blob_sha1": "32cede1cc1241ce7e52f36ad16f85e8016fae1a5",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch21-01-single-threaded.md",
+          "size_bytes": 21877,
+          "git_blob_sha1": "fabac99ca447decb6924fe165f47035dafa6f35c",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch21-02-multithreaded.md",
+          "size_bytes": 33854,
+          "git_blob_sha1": "c13249556db26aa513844dcd27b759cafce4afdf",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/ch21-03-graceful-shutdown-and-cleanup.md",
+          "size_bytes": 10563,
+          "git_blob_sha1": "cfce45283bd2beabf69b5b21ca1f4225a7c37c8b",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/foreword.md",
+          "size_bytes": 3148,
+          "git_blob_sha1": "ed7cc437df3fdf7ab78518a2eafc317eaf51c6af",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        },
+        {
+          "path": "src/title-page.md",
+          "size_bytes": 1284,
+          "git_blob_sha1": "906da968db78dc8a0994c523a0ba3a8060cf34d8",
+          "extension": ".md",
+          "document_downloaded": false,
+          "file_license_approval": "pending",
+          "content_approval": "pending",
+          "training_ready": false
+        }
+      ],
+      "document_contents_downloaded": false,
+      "document_license_verified": false,
+      "content_screening_completed": false,
+      "privacy_screening_completed": false,
+      "training_ready": false
+    }
+  ],
+  "errors": [],
+  "elapsed_seconds": 7.287,
+  "inventory_complete": true,
+  "document_contents_downloaded": false,
+  "training_ready": false
+}

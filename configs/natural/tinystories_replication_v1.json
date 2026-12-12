@@ -1,0 +1,82 @@
+{
+  "project": "YouTubeGPT",
+  "experiment": "tinystories_replication_v1",
+  "seed": 42,
+  "dataset": {
+    "repository": "roneneldan/TinyStories",
+    "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+    "training_split": "train",
+    "validation_split": "validation",
+    "preserve_official_partitions": true,
+    "preserve_document_boundaries": true,
+    "target_actual_training_tokens": 100000000,
+    "token_count_method": "trained BPE encode; no character estimates",
+    "output_directory": "data/natural/tinystories_replication_v1",
+    "input": "data/natural/tinystories_replication_v1/selection.json"
+  },
+  "tokenizer": {
+    "type": "byte_level_bpe",
+    "vocab_size": 8192,
+    "min_frequency": 2,
+    "output_directory": "tokenizer/natural/tinystories_replication_v1",
+    "special_tokens": [
+      "<pad>",
+      "<unk>",
+      "<bos>",
+      "<eos>"
+    ]
+  },
+  "model": {
+    "block_size": 256,
+    "vocab_size": 8192,
+    "n_layer": 6,
+    "n_head": 4,
+    "n_embd": 256,
+    "dropout": 0.1,
+    "bias": true
+  },
+  "training": {
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "micro_batch_size": 8,
+    "gradient_accumulation_steps": 8,
+    "learning_rate": 0.0003,
+    "min_learning_rate": 3e-05,
+    "weight_decay": 0.1,
+    "gradient_clip": 1.0,
+    "max_steps": 0,
+    "warmup_steps": 0,
+    "eval_interval": 100,
+    "checkpoint_interval": 250,
+    "early_stopping_patience": 5
+  },
+  "synthetic": true,
+  "budget": {
+    "status": "approved_pending_actual_tokenization",
+    "target_training_corpus_tokens": 100000000,
+    "max_token_passes": 1,
+    "max_steps_resolved_after_tokenization": true
+  },
+  "isolated_paths": {
+    "checkpoints": "checkpoints/natural/tinystories_replication_v1",
+    "reports": "reports/natural/tinystories_replication_v1",
+    "logs": "logs/natural/tinystories_replication_v1"
+  },
+  "benchmark_policy_proposal": {
+    "status": "accepted_by_project_owner_2026-12-03",
+    "scope": "Private adult academic TinyStories benchmark only; hybrid_v1 unchanged",
+    "synthetic_training_fraction": 1.0,
+    "official_synthetic_validation_allowed": true,
+    "fiction_reference_grounding_required": false,
+    "independent_human_evaluation": "Retain existing human-authored holdouts as separate out-of-distribution diagnostics; never label official synthetic validation human authored",
+    "retained_requirements": [
+      "licensing",
+      "privacy",
+      "source-evidence suitability",
+      "provenance",
+      "deduplication and leakage accounting"
+    ],
+    "no_data_approval_implied": true
+  },
+  "actual_parameter_count": 6901760
+}

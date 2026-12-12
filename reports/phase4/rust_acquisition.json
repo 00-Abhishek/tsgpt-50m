@@ -1,0 +1,212 @@
+{
+  "repository": "rust-lang/book",
+  "revision": "c976903459e37407cfa6964530ea3469957b3549",
+  "declared_license": "MIT OR Apache-2.0",
+  "downloaded_files": 25,
+  "educational_documents": 22,
+  "total_bytes": 235255,
+  "files": [
+    {
+      "path": "COPYRIGHT",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/COPYRIGHT",
+      "bytes": 219,
+      "sha256": "5acc946020b533f2ebfbbc87a35e56ab05dd48c269675cf20e289e0357e27fe8",
+      "git_blob_sha1": "0fc3ea43fea6a7d57b309ed05efc0804aee1d2a8",
+      "license_notice": true
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "0f2763086f981043fb18879abfa15e75ecfc188219ef9eba4483f45ce7438e1c",
+      "git_blob_sha1": "38634daab005dcffd47d8a68bd958c809fe2b59a",
+      "license_notice": true
+    },
+    {
+      "path": "LICENSE-MIT",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720",
+      "git_blob_sha1": "25597d5838fa4cd7ff5c3c2bb1d1b4c3731eda7f",
+      "license_notice": true
+    },
+    {
+      "path": "src/ch03-00-common-programming-concepts.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-00-common-programming-concepts.md",
+      "bytes": 1183,
+      "sha256": "577cfc9c38aef8a921625806872f74d15d26e6457e3f7249665ea7afef29e014",
+      "git_blob_sha1": "722a95fb11c24f6bb1b1e2f2f80cc00041ae13cd",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch03-01-variables-and-mutability.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-01-variables-and-mutability.md",
+      "bytes": 9435,
+      "sha256": "f8e3bd09891f35846d61ec183508fcd4e88ef3450da1107cb6749eeddc815f60",
+      "git_blob_sha1": "ed15afc0fd46a011578cdf41b3e4f03a5e3257fc",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch03-02-data-types.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-02-data-types.md",
+      "bytes": 17272,
+      "sha256": "edd88c0a5be94e0b804d01121bab8d70f6732d75bfc988052d855e8b44920a90",
+      "git_blob_sha1": "b95f01913d25096145df62f13cd67b903fa2d11b",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch03-03-how-functions-work.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-03-how-functions-work.md",
+      "bytes": 10772,
+      "sha256": "e7e7b8a143345a7deaf64163ea8a728526fe6d6af6e42f3a5191cd682ae0f268",
+      "git_blob_sha1": "5f9e512da29756cecd3cc61ce8e4d2f653a75a43",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch03-04-comments.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-04-comments.md",
+      "bytes": 1529,
+      "sha256": "82b0aac1db631041ec36dc64c6eb115c2a34e0deb062464ee0ed86203b044372",
+      "git_blob_sha1": "fdcdbd48a1f6b3fe2764f1ee3828dbbaf3acc6d8",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch03-05-control-flow.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-05-control-flow.md",
+      "bytes": 17064,
+      "sha256": "dcf589530b27653579874f189bf572600a3061712964f525a06844642a2defb6",
+      "git_blob_sha1": "6bde6748fe27baf0aafcfb70b82b99ca340b06c7",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch04-00-understanding-ownership.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch04-00-understanding-ownership.md",
+      "bytes": 406,
+      "sha256": "c928725db99b50317a78423e90e790868e7efa4ffb87c62062b71ad6f3b5e59f",
+      "git_blob_sha1": "52eda6a12f0a69dbbead2ac2b38818c401e25f88",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch04-01-what-is-ownership.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch04-01-what-is-ownership.md",
+      "bytes": 25352,
+      "sha256": "873724c6862ad0cc447becf0e818eb39a324c5d4bfa26ef721286aae1941c0ba",
+      "git_blob_sha1": "aa8fc61b00c415da53ce62396ee2ff49c4cb2bb6",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch04-02-references-and-borrowing.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch04-02-references-and-borrowing.md",
+      "bytes": 10608,
+      "sha256": "7d983eec6235630df6e85c7a5b4cfbdfc7c380c780f60774df65ba2fa1d05ca4",
+      "git_blob_sha1": "8c37601d57cfe6cd1c9c4fe51c48dee18cf2c711",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch04-03-slices.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch04-03-slices.md",
+      "bytes": 13237,
+      "sha256": "fb0ac90f3652f4096624bc008f2a5ade603ed1d7af078281cec7a88da66e82bb",
+      "git_blob_sha1": "7f145baf1d943371c460b46996621b28418d9736",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch05-00-structs.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch05-00-structs.md",
+      "bytes": 859,
+      "sha256": "f868f22d0149966b0d0b7191ce20318bf12981275cb0e393dbcd52caaab8b173",
+      "git_blob_sha1": "4c0f7d35b9ffd406cf16fcc52542c49ad1991d22",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch05-01-defining-structs.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch05-01-defining-structs.md",
+      "bytes": 13693,
+      "sha256": "344424e680093f9fd0291e895cd1002c5645a769d3b928de541d78148b93caa7",
+      "git_blob_sha1": "66da9389568e8505e5cfd2611a087d251e7e273b",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch05-02-example-structs.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch05-02-example-structs.md",
+      "bytes": 11585,
+      "sha256": "bebb0dfbd5dd94bfcd19f9d2f6216fcac10a9b168eef6a07a1d753ae85512557",
+      "git_blob_sha1": "fe59bb402e7a1d62f94c272adbb9987ecd8e2779",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch05-03-method-syntax.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch05-03-method-syntax.md",
+      "bytes": 12204,
+      "sha256": "7c99bde44d1cb2735239a441e1898be4cfd4b21ef6862978640491903624d06a",
+      "git_blob_sha1": "fe0c7e3a2fea2340c79d557b198cb07fa94ae5bc",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch06-00-enums.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch06-00-enums.md",
+      "bytes": 670,
+      "sha256": "efa473933293ae1d6cdca81c2efd61e9d2a602d43f4b8978b7bd145ec8e6c2c1",
+      "git_blob_sha1": "982e62c2b4bc689d22535cdf4780fa21cc16d309",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch06-01-defining-an-enum.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch06-01-defining-an-enum.md",
+      "bytes": 15757,
+      "sha256": "d0958df229fd25f89f140896449ce69bbd6f40db8398a99e4a53635dba0438f2",
+      "git_blob_sha1": "74e460d1e464693be3c7b9246b38d66489aa0aae",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch06-02-match.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch06-02-match.md",
+      "bytes": 12595,
+      "sha256": "db9a32dfa0c24d89d74362e0bbdb9e5793a6e61fe3aa487b67897b1cb3f90899",
+      "git_blob_sha1": "e96ec79ba39867da137efd4d963cdcbb33dfeda1",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch06-03-if-let.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch06-03-if-let.md",
+      "bytes": 6634,
+      "sha256": "f6fcaea8b33c8a39aedc4209b7b8bb57a389ab8c64ff051a1793f0c0e025e1da",
+      "git_blob_sha1": "06b517e2ae2b72e5c9e40c5ff9aae85d6dfa84d4",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch08-00-common-collections.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch08-00-common-collections.md",
+      "bytes": 1355,
+      "sha256": "0226216f7782e55712c8c583b06280c38483c093b9b4ef501b1c95f09eb2514a",
+      "git_blob_sha1": "550ee2c0904e225aba46ba702b63dd69d46f5950",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch08-01-vectors.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch08-01-vectors.md",
+      "bytes": 11646,
+      "sha256": "8ded9a736f59d44aa6dc9c9121b503db8ef1d3e2eae8db5be83c04180e3d618f",
+      "git_blob_sha1": "25b8f67bf76f9baf77712665f4b55e2543df291a",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch08-02-strings.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch08-02-strings.md",
+      "bytes": 17635,
+      "sha256": "c69284d04088681b53c2fd05bc87219f122414aa639d9ea68f8e2d35c7b4b2c4",
+      "git_blob_sha1": "7e73a9073e7d944474638577109eeecb116b897c",
+      "license_notice": false
+    },
+    {
+      "path": "src/ch08-03-hash-maps.md",
+      "source_url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch08-03-hash-maps.md",
+      "bytes": 11627,
+      "sha256": "2588825afb8c1fa18a4ab8b4b5ba6c49976fbda23e25d304ab916576c41b63d8",
+      "git_blob_sha1": "696216245f1274ffa97abb786235246628c5b1e2",
+      "license_notice": false
+    }
+  ],
+  "integrity_verified": true,
+  "training_ready": false
+}
