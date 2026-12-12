@@ -1,0 +1,7 @@
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+data/
+__pycache__/
+.venv/
